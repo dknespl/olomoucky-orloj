@@ -27,6 +27,9 @@ header h2{font-size:21px;margin:26px 0 10px;color:var(--gold)}
 .nika svg{fill:none;stroke:#e8c06f;stroke-width:1.1;opacity:.85}
 .rok{display:block;font-size:20px;margin-top:8px}.kdo{display:block;hyphens:auto;overflow-wrap:break-word;margin-top:3px;font-size:14px;line-height:1.3;color:#f0dcc8}
 .v:hover .rok,.v[aria-current] .rok{color:var(--gold)}.v[aria-current] .rok{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.tip{position:fixed;left:0;top:0;z-index:7;background:#faf8f3;color:#22282b;border:1px solid #8a8272;box-shadow:0 8px 28px rgba(46,38,22,.16);padding:.45rem .7rem .5rem;border-radius:8px;font-size:.92rem;line-height:1.38;pointer-events:none;width:max-content;max-width:min(19rem,100vw - 1rem);text-wrap:pretty}
+.tip b,.tip span{display:block}.tip span+span{margin-top:.25rem;font-size:.875rem;color:#5b6468}
+[data-vzhled=tmavy] .tip{background:#1c2125;color:#ece7da;border-color:#7a8489;box-shadow:0 10px 34px rgba(0,0,0,.5)}[data-vzhled=tmavy] .tip span+span{color:#a3aaa9}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}main :focus-visible,footer :focus-visible{outline-color:var(--btn)}
 .detail{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:34px 44px;scroll-margin-top:8px}
 .nazev{font-size:clamp(27px,3.4vw,36px)}main p{max-width:66ch;margin:.8rem 0 0}.pod{color:var(--mut)}
@@ -60,4 +63,19 @@ if (document.querySelector('.rada')) {
   for (const a of V) a.onclick = e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); history.replaceState(null, '', a.hash); show(a.hash.slice(1), true); };
   const go = () => { show(location.hash.slice(1), false); const a = V.find(a => a.ariaCurrent); a?.parentElement.scrollTo({ left: a.offsetLeft - a.parentElement.offsetLeft - (a.parentElement.clientWidth - a.offsetWidth) / 2 }); };
   addEventListener('hashchange', go); go();
+  // help at the pointer and with the keyboard; a finger picks the version at once and needs none
+  let tip = null, timer = 0, keys = null; const hide = () => { clearTimeout(timer); if (tip) tip.hidden = true; tip = keys = null; };
+  const tell = a => {
+    hide(); tip = document.getElementById(a.getAttribute('aria-describedby')); tip.hidden = false;
+    const n = a.querySelector('.nika').getBoundingClientRect(), v = a.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, W = R.clientWidth, H = innerHeight, m = 8, g = 10;
+    const right = n.right + g + w <= W - m, left = n.left - g - w >= m, side = right || left;      // beside the niche, never over it
+    const x = right ? n.right + g : left ? n.left - g - w : n.left + n.width / 2 - w / 2, y = side ? n.top + n.height * .3 : v.bottom + g + h <= H - m ? v.bottom + g : n.top - g - h;
+    tip.style.left = Math.round(Math.max(m, Math.min(x, W - w - m))) + 'px'; tip.style.top = Math.round(side ? Math.max(m, Math.min(y, H - h - m)) : y) + 'px';
+  };
+  for (const a of V) {
+    a.addEventListener('pointerenter', e => { if (e.pointerType !== 'mouse') return; clearTimeout(timer); timer = setTimeout(tell, tip ? 60 : 200, a); });
+    a.addEventListener('focus', () => { if (a.matches(':focus-visible')) { tell(a); keys = a; } });
+    for (const k of ['pointerleave', 'blur', 'click']) a.addEventListener(k, hide);
+  }
+  addEventListener('scroll', () => { const a = keys; if (a) { tell(a); keys = a; } else hide(); }, { passive: true, capture: true }); addEventListener('resize', hide); addEventListener('blur', hide); addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
 }</script></body></html>
