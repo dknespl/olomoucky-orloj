@@ -8,6 +8,7 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 - [barokní orloj po přestavbě z let 1746–1747](https://dknespl.github.io/olomoucky-orloj/1747/)
 - [barokní orloj po Briegelově opravě z let 1810–1811](https://dknespl.github.io/olomoucky-orloj/1811/)
+- [první Holubův projekt z roku 1866](https://dknespl.github.io/olomoucky-orloj/1866/): líc, astronomické soukolí a normální stroj
 - [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny
 - [dnešní orloj z roku 1955](https://dknespl.github.io/olomoucky-orloj/1955/), záměrně bez mozaiky, figur a kreseb na ciferníkách, které chrání autorské právo
 
