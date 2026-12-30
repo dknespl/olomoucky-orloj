@@ -4,8 +4,14 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 **[Otevřít rozcestník](https://dknespl.github.io/olomoucky-orloj/)** · [English](https://dknespl.github.io/olomoucky-orloj/en/) · [Deutsch](https://dknespl.github.io/olomoucky-orloj/de/)
 
-Návrh Jana Holuba z podzimu 1881 má [3D model v pohybu](https://dknespl.github.io/olomoucky-orloj/1881/) (asi 10 MB, stačí prohlížeč s WebGL, česky, anglicky a německy). Jde o pracovní rekonstrukci.
+3D modely v pohybu, každý asi 10 MB, stačí prohlížeč s WebGL:
+
+- [barokní orloj po přestavbě z let 1746–1747](https://dknespl.github.io/olomoucky-orloj/1747/)
+- [barokní orloj po Briegelově opravě z let 1810–1811](https://dknespl.github.io/olomoucky-orloj/1811/)
+- [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny
+
+Jde o pracovní rekonstrukce. Když najedete na část orloje myší nebo na ni na telefonu klepnete, řekne vám, co ukazuje a jak je doložená.
 
 Obrázky jsou hypotetické počítačové rekonstrukce, podobu figur a maleb z větší části vytvořil generativní model na základě textových a obrazových pramenů. Co je u které podoby doložené, říká její stránka.
 
-© 2026 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0) a knihovna [three.js](https://threejs.org/) (licence MIT).
+© 2026 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), písmo Yfrak od Yannise Haralambouse (SIL OFL 1.1) a knihovna [three.js](https://threejs.org/) (licence MIT).
