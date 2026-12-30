@@ -13,10 +13,12 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 - [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny
 - [novogotický orloj z roku 1898](https://dknespl.github.io/olomoucky-orloj/1898/)
 - [tentýž orloj po úpravě z let 1925–1927](https://dknespl.github.io/olomoucky-orloj/1926/) s malbami podle Jano Köhlera
-- [dnešní orloj z roku 1955](https://dknespl.github.io/olomoucky-orloj/1955/), záměrně bez mozaiky, figur a kreseb na ciferníkách, které chrání autorské právo
+- [dnešní orloj z roku 1955](https://dknespl.github.io/olomoucky-orloj/1955/) s mozaikou, figurami a náměstím z let 1955 až 1958
 
 Jde o pracovní rekonstrukce. Když najedete na část orloje myší nebo na ni na telefonu klepnete, řekne vám, co ukazuje a jak je doložená.
 
 Obrázky jsou hypotetické počítačové rekonstrukce, podobu figur a maleb z větší části vytvořil generativní model na základě textových a obrazových pramenů. Co je u které podoby doložené, říká její stránka.
+
+Karel Svolinský (mozaika a výzdoba), Marie Svolinská (předlohy figur): olomoucký orloj, 1955, Horní náměstí, Olomouc. Jejich dílo je chráněné autorským právem, model ho jen zobrazuje a žádná licence se na ně tady neuděluje. Obrazy ve složce `modely/obr` jsou upravené a složené z fotografií, některé z nich mají licenci CC BY-SA. Šířit se proto smějí jen pod [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) a se jmény všech autorů fotografií. Jejich seznam s odkazy a licencemi je na [stránce modelu](https://dknespl.github.io/olomoucky-orloj/1955/) v panelu Ovládání, na kartě O modelu.
 
 © 2026 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), písmo Yfrak od Yannise Haralambouse (SIL OFL 1.1) a knihovna [three.js](https://threejs.org/) (licence MIT).
