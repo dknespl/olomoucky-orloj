@@ -4,7 +4,7 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 **[Otevřít rozcestník](https://dknespl.github.io/olomoucky-orloj/)** · [English](https://dknespl.github.io/olomoucky-orloj/en/) · [Deutsch](https://dknespl.github.io/olomoucky-orloj/de/)
 
-3D modely v pohybu, každý do 10 MB, stačí prohlížeč s WebGL:
+3D modely v pohybu, každý do 15 MB, stačí prohlížeč s WebGL:
 
 - [barokní orloj po přestavbě z let 1746–1747](https://dknespl.github.io/olomoucky-orloj/1747/)
 - [barokní orloj po Briegelově opravě z let 1810–1811](https://dknespl.github.io/olomoucky-orloj/1811/)
