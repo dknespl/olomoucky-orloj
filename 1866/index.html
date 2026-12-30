@@ -83,7 +83,7 @@ aside{position:fixed;inset:auto 0 0 0;width:auto;height:min(80dvh,40rem);border:
 #pozor button{flex:none;border:0;background:none;padding:.2rem;min-height:0;width:1.9rem;height:1.9rem;backdrop-filter:none;-webkit-backdrop-filter:none}#pozor svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;display:block;margin:auto}#pozor p{margin:0;flex:1}
 #fotky{margin-top:.8rem}#fotky ul{margin:.4rem 0;padding-left:1.1rem}#fotky li{margin:.25rem 0;overflow-wrap:anywhere}#fotky p{margin:.5rem 0 0}#fotky a{color:inherit}
 #barvy{margin:.3rem 0 0}#legenda{list-style:none;margin:.7rem 0 0;padding:0;font-size:.87rem}#legenda li{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}#legenda i{flex:none;width:.95rem;height:.95rem;border-radius:3px;border:1px solid var(--cara)}
-@media(max-width:800px){#h-datum,#hud{display:none!important}/* the controls show them too */#pozor{max-width:none;margin:0 0 .5rem;padding-block:.35rem}#zastavka{min-height:9.6rem}}
+@media(max-width:800px){#h-datum,#hud{display:none!important}/* the controls show them too */#pozor{max-width:none;margin:0 0 .5rem;padding-block:.35rem}#zastavka{min-height:9.6rem}/* at most five lines and a half: a longer text scrolls and the model keeps its room */#zast-text{max-height:min(7.4rem,15dvh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 </style></head><body>
 <main id="scena"><div id="nacitam" data-t="loading" role="status"></div>
 <header id="nahore"><a id="zpet" href="../" data-t="back"></a><p class="nad" data-t="over"></p><h1 id="jmeno"></h1><p id="h-datum" style="margin:.5rem 0 0"></p>
@@ -115,36 +115,56 @@ aside{position:fixed;inset:auto 0 0 0;width:auto;height:min(80dvh,40rem);border:
 <section><h3 data-t="moves"></h3><p class="pozn" id="hyba" style="margin-top:0"></p><p class="pozn" id="stoji"></p></section>
 <section><h3 data-t="credits"></h3><p class="pozn" id="autor" style="margin-top:0"></p><div id="fotky" class="pozn" hidden><b></b><ul></ul><p></p></div><p class="pozn" data-t="lib"></p></section></div></aside>
 <dialog id="napoveda"><h2 data-t="help"></h2><dl><dt data-t="hDrag"></dt><dd data-t="hDragT"></dd><dt data-t="hWheel"></dt><dd data-t="hWheelT"></dd><dt data-t="hOver"></dt><dd data-t="hOverT"></dd><dt><kbd data-t="hSpace"></kbd></dt><dd data-t="hSpaceT"></dd><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd data-t="hArrows"></dd><dt><kbd>O</kbd></dt><dd data-t="hO"></dd><dt><kbd>F</kbd></dt><dd data-t="hF"></dd></dl><form method="dialog"><button class="hlavni" data-t="done"></button></form></dialog>
-<script type="module">window.MODEL={"base":"../modely/","version":{"1832":"edf4dc6401","1866-soukoli":"54bc4ce1ad","1866-stroj":"c7fff810e3","1866":"df020aba04","1955-stroj":"68b25a6a9e","1955":"1f17006772"},"pictures":"5af05ed3d4"};await import("../modely/app.js?v=d5e8a04eb5")</script><style>
+<script type="module">window.MODEL={"base":"../modely/","version":{"1832":"edf4dc6401","1866-soukoli":"54bc4ce1ad","1866-stroj":"c7fff810e3","1866":"df020aba04","1955-stroj":"68b25a6a9e","1955":"e4bb735f63"},"pictures":"520e07b566"};await import("../modely/app.js?v=af30759127")</script><style>
 #navod{position:absolute;z-index:3;left:50%;bottom:.7rem;transform:translateX(-50%);display:flex;align-items:center;gap:.3rem 1.3rem;padding:.55rem .5rem .55rem 1rem;border:1px solid var(--cara);border-radius:14px;background:var(--plna);box-shadow:var(--stin);width:max-content;max-width:calc(100% - 1.6rem)}
 #navod ul{display:flex;gap:.3rem 1.3rem;margin:0;padding:0;list-style:none}#navod li{display:flex;align-items:center;gap:.55rem;font-size:.87rem;line-height:1.3}#navod li b{display:block;font-size:.95rem}#navod li svg{flex:none;width:1.5rem;height:1.5rem;stroke:var(--akcent)}
 #navod svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#navod button{flex:none;border:0;background:none;padding:0;width:2.4rem;height:2.4rem;display:grid;place-items:center;backdrop-filter:none;-webkit-backdrop-filter:none}#navod button svg{width:1.15rem;height:1.15rem}
-@media(max-width:800px){#navod{bottom:.4rem;gap:.2rem;padding:.4rem .1rem .4rem .6rem;width:calc(100% - .8rem);max-width:none}#navod ul{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}#navod li{flex-direction:column;align-items:flex-start;gap:.15rem;font-size:.8rem;line-height:1.25}#navod li b{font-size:.87rem}#navod li svg{width:1.25rem;height:1.25rem}#napoveda{max-height:calc(100dvh - 2rem)}}
+#napoveda{max-width:min(46rem,calc(100% - 1.6rem))}#ovladani{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.8rem;margin:0 0 1rem;padding:0 0 1rem;border-bottom:1px solid var(--cara)}#ovladani h3{margin:0 0 .35rem;font-size:1.02rem}#ovladani dl{margin:0;gap:.25rem .8rem;align-content:start;font-size:.93rem;line-height:1.4}
+#napoveda form{position:sticky;bottom:-1.2rem;margin:0 0 -1.2rem;padding:.6rem 0 1.2rem;background:var(--plna)}
+@media(max-width:800px){#ovladani{grid-template-columns:1fr}#navod{bottom:.4rem;gap:.2rem;padding:.4rem .1rem .4rem .6rem;width:calc(100% - .8rem);max-width:none}#navod ul{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}#navod li{flex-direction:column;align-items:flex-start;gap:.15rem;font-size:.8rem;line-height:1.25}#navod li b{font-size:.87rem}#navod li svg{width:1.25rem;height:1.25rem}#napoveda{max-height:calc(100dvh - 2rem)}}
 </style>
 <script>
-// How to turn, zoom and move the model: a strip over the model until it is closed, and the first rows of the help. The same for every viewer; it needs only #scena, #napoveda and the language of the document.
+// How to turn, zoom and move the model: a strip over the model until it is closed, and the first part of the help, one box for each device. The same for every viewer; it needs only #scena, #napoveda and the language of the document.
 addEventListener('DOMContentLoaded', () => {
-  const touch = matchMedia('(pointer:coarse)').matches, L = { cs: 0, en: 1, de: 2 }, rows = [
-    ['M20 12a8 8 0 1 1-2.6-5.9M20 3v4.5h-4.5', ['Otáčení', 'Turn', 'Drehen'], ['táhněte levým tlačítkem', 'drag with the left button', 'mit der linken Taste ziehen'], ['táhněte jedním prstem', 'drag with one finger', 'mit einem Finger ziehen'],
-      ['Táhněte levým tlačítkem myši. Na dotykové obrazovce táhněte jedním prstem.', 'Drag with the left mouse button. On a touch screen, drag with one finger.', 'Mit der linken Maustaste ziehen. Auf dem Touchscreen mit einem Finger ziehen.']],
-    ['M16 16l5 5M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0zM10.5 7.5v6M7.5 10.5h6', ['Zvětšení', 'Zoom', 'Zoomen'], ['otáčejte kolečkem myši', 'use the mouse wheel', 'das Mausrad drehen'], ['roztáhněte dva prsty', 'spread two fingers', 'zwei Finger spreizen'],
-      ['Otáčejte kolečkem myši, na touchpadu posouvejte dvěma prsty. Na dotykové obrazovce dva prsty roztáhněte, zmenšíte jejich stažením.', 'Use the mouse wheel, or slide two fingers on a touchpad. On a touch screen, spread two fingers; pinch them to zoom out.', 'Das Mausrad drehen, auf dem Touchpad zwei Finger schieben. Auf dem Touchscreen zwei Finger spreizen, zum Verkleinern zusammenziehen.']],
-    ['M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5', ['Posun', 'Move', 'Verschieben'], ['táhněte pravým tlačítkem', 'drag with the right button', 'mit der rechten Taste ziehen'], ['táhněte dvěma prsty', 'drag with two fingers', 'mit zwei Fingern ziehen'],
-      ['Táhněte pravým tlačítkem myši, nebo levým se stisknutou klávesou Shift. Na dotykové obrazovce táhněte dvěma prsty.', 'Drag with the right mouse button, or with the left one while holding Shift. On a touch screen, drag with two fingers.', 'Mit der rechten Maustaste ziehen oder mit der linken bei gedrückter Umschalttaste. Auf dem Touchscreen mit zwei Fingern ziehen.']],
-    ['', ['Návrat', 'Reset', 'Zurück'], 0, 0, ['Klepněte na název zastávky pod modelem, pohled se vrátí na začátek.', 'Click the name of a stop below the model to return to its original view.', 'Auf den Namen einer Station unter dem Modell klicken, dann kehrt die Ansicht zum Anfang zurück.']]];
-  const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`, list = document.querySelector('#napoveda dl'), strip = document.createElement('div');
+  const touch = matchMedia('(pointer:coarse)').matches, L = { cs: 0, en: 1, de: 2 }, scene = document.querySelector('#scena');
+  const rows = [      // icon, name, what the strip says about a mouse and about a touch screen
+    ['M20 12a8 8 0 1 1-2.6-5.9M20 3v4.5h-4.5', ['Otáčení', 'Turn', 'Drehen'], ['táhněte levým tlačítkem', 'drag with the left button', 'mit der linken Taste ziehen'], ['táhněte jedním prstem', 'drag with one finger', 'mit einem Finger ziehen']],
+    ['M16 16l5 5M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0zM10.5 7.5v6M7.5 10.5h6', ['Zvětšení', 'Zoom', 'Zoomen'], ['otáčejte kolečkem myši', 'use the mouse wheel', 'das Mausrad drehen'], ['roztáhněte dva prsty', 'spread two fingers', 'zwei Finger spreizen']],
+    ['M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5', ['Posun', 'Move', 'Verschieben'], ['táhněte pravým tlačítkem', 'drag with the right button', 'mit der rechten Taste ziehen'], ['táhněte dvěma prsty', 'drag with two fingers', 'mit zwei Fingern ziehen']]];
+  const slide = ['Posouvejte dva prsty nahoru a dolů, nebo je roztáhněte a stáhněte.', 'Slide two fingers up and down, or spread and pinch them.', 'Zwei Finger nach oben und unten schieben oder spreizen und zusammenziehen.'],
+    shift = ['Držte klávesu Shift a táhněte stejně jako při otáčení.', 'Hold down Shift and drag as you do to turn.', 'Die Umschalttaste halten und wie beim Drehen ziehen.'];
+  const devices = [   // name, then turning, zooming and moving
+    [['Myš', 'Mouse', 'Maus'], ['Táhněte levým tlačítkem.', 'Drag with the left button.', 'Mit der linken Taste ziehen.'], ['Otáčejte kolečkem.', 'Use the wheel.', 'Das Mausrad drehen.'],
+      ['Táhněte pravým tlačítkem, nebo levým se stisknutou klávesou Shift.', 'Drag with the right button, or with the left one while holding Shift.', 'Mit der rechten Taste ziehen oder mit der linken bei gedrückter Umschalttaste.']],
+    [['Dotyková obrazovka', 'Touch screen', 'Touchscreen'], ['Táhněte jedním prstem.', 'Drag with one finger.', 'Mit einem Finger ziehen.'], ['Dva prsty roztáhněte, zmenšíte jejich stažením.', 'Spread two fingers; pinch them to zoom out.', 'Zwei Finger spreizen, zum Verkleinern zusammenziehen.'], ['Táhněte dvěma prsty.', 'Drag with two fingers.', 'Mit zwei Fingern ziehen.']],
+    [['Touchpad ve Windows', 'Touchpad on Windows', 'Touchpad unter Windows'], ['Stiskněte touchpad vlevo dole a táhněte. Nebo dvakrát klepněte, při druhém klepnutí prst nezvedejte a táhněte.', 'Press the touchpad at the bottom left and drag. Or tap twice, keep your finger down on the second tap and drag.', 'Das Touchpad links unten drücken und ziehen. Oder zweimal tippen, den Finger beim zweiten Mal liegen lassen und ziehen.'], slide, shift],
+    [['Touchpad na Macu', 'Trackpad on a Mac', 'Trackpad am Mac'], ['Stiskněte touchpad a táhněte.', 'Press the trackpad and drag.', 'Das Trackpad drücken und ziehen.'], slide, shift]];
+  if (touch) devices.unshift(devices.splice(1, 1)[0]);
+  const back = [['Návrat', 'Reset', 'Zurück'], ['Klepněte na název zastávky pod modelem, pohled se vrátí na začátek.', 'Click the name of a stop below the model to return to its original view.', 'Auf den Namen einer Station unter dem Modell klicken, dann kehrt die Ansicht zum Anfang zurück.']];
+  const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`, list = document.querySelector('#napoveda dl'), strip = document.createElement('div'), box = document.createElement('div'), said = [];
   for (let i = 0; i < 4; i++) list.firstElementChild.remove();        // the two old rows, dragging and the wheel
-  list.insertAdjacentHTML('afterbegin', rows.map(() => '<dt data-navod></dt><dd data-navod></dd>').join(''));
-  strip.id = 'navod'; strip.setAttribute('role', 'note'); strip.innerHTML = `<ul>${rows.slice(0, 3).map(r => `<li>${icon(r[0])}<span><b></b><span></span></span></li>`).join('')}</ul><button>${icon('M6 6l12 12M18 6L6 18')}</button>`;
+  const put = (parent, tag, text) => { const e = document.createElement(tag); parent.append(e); said.push([e, text]); return e; };
+  box.id = 'ovladani'; list.before(box);
+  for (const [name, ...how] of devices) { const part = box.appendChild(document.createElement('section')); put(part, 'h3', name); const dl = part.appendChild(document.createElement('dl')); how.forEach((h, i) => { put(dl, 'dt', rows[i][1]); put(dl, 'dd', h); }); }
+  const first = document.createDocumentFragment(); put(first, 'dt', back[0]); put(first, 'dd', back[1]); list.prepend(first);
+  strip.id = 'navod'; strip.setAttribute('role', 'note'); strip.innerHTML = `<ul>${rows.map(r => `<li>${icon(r[0])}<span><b></b><span></span></span></li>`).join('')}</ul><button>${icon('M6 6l12 12M18 6L6 18')}</button>`;
   const words = () => {
-    const l = L[document.documentElement.lang] || 0, help = list.querySelectorAll('[data-navod]');
-    rows.forEach((r, i) => { help[2 * i].textContent = r[1][l]; help[2 * i + 1].textContent = r[4][l]; });
+    const l = L[document.documentElement.lang] || 0;
+    for (const [e, text] of said) e.textContent = text[l];
     strip.querySelectorAll('li').forEach((e, i) => { e.querySelector('b').textContent = rows[i][1][l]; e.querySelector('span span').textContent = rows[i][touch ? 3 : 2][l]; });
     strip.querySelector('button').setAttribute('aria-label', ['Skrýt návod', 'Hide the guide', 'Anleitung ausblenden'][l]);
   };
   words(); new MutationObserver(words).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   let seen; try { seen = localStorage.navod; } catch {}
-  if (!seen) document.querySelector('#scena').append(strip);
+  if (!seen) scene.append(strip);
   strip.querySelector('button').onclick = () => { strip.remove(); try { localStorage.navod = 1; } catch {} };
+  // Safari on a Mac tells of a pinch on the trackpad by events of its own and would enlarge the whole page. The model gets the same wheel with Ctrl that the other browsers send.
+  let fingers = 0, last = 1;
+  for (const k of ['touchstart', 'touchend', 'touchcancel']) scene.addEventListener(k, e => { fingers = e.touches.length; }, { passive: true, capture: true });
+  for (const k of ['gesturestart', 'gesturechange', 'gestureend']) scene.addEventListener(k, e => {
+    if (fingers) return;        // a touch screen, the viewer reads the fingers itself
+    e.preventDefault(); const by = k === 'gesturestart' ? 1 : e.scale / last; last = k === 'gesturestart' ? 1 : e.scale;
+    if (by > 0 && by !== 1 && e.target.tagName === 'CANVAS') e.target.dispatchEvent(new WheelEvent('wheel', { deltaY: -100 * Math.log(by), ctrlKey: true, clientX: e.clientX, clientY: e.clientY, bubbles: true, cancelable: true }));
+  });
 });
 </script></body></html>
