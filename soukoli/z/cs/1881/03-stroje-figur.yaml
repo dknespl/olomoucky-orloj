@@ -1,0 +1,94 @@
+# Holub 1881, Tab. VI: stroj Smrti a mladíka (A) a stroj kotouče obrazů (B).
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Stroje figur a kotouče obrazů (návrh, Tab. VI)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [automaty]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. VI"
+
+stroj:
+  ustroji:
+    - { id: a, typ: komplikace, nazev: "A: Smrt a mladík" }
+    - { id: b, typ: komplikace, nazev: "B: pohon kotouče obrazů" }
+    - { id: c, typ: komplikace, umisteni: cifernik, pohon: odvozeny, nazev: "C: kotouč obrazů" }
+
+  prvky:
+    - { id: zavazi-a,  typ: zavazi, ustroji: a }
+    - { id: buben-a,   typ: buben, ustroji: a, pozn: "1 otáčka = jeden výjev" }
+    - { id: a-nat-60,  typ: kolo, ustroji: a, zuby: 60, roztecny_prumer: 283.7, jistota: dolozeno, doklad: "výkres", pozn: "natahovací kolo" }
+    - { id: a-nat-20,  typ: pastorek, ustroji: a, zuby: 20, roztecny_prumer: 94.6, jistota: dolozeno, doklad: "výkres" }
+    - { id: a-klika,   typ: klika, ustroji: a }
+    - { id: a-120,     typ: kolo, role: hlavni, ustroji: a, zuby: 120, roztecny_prumer: 488.2, jistota: dolozeno, doklad: "výkres" }
+    - { id: a-vacky,   typ: vacka, pocet: 7, ustroji: a, jistota: dolozeno, doklad: "výkres", pozn: "7 kotoučů; první O má 40 vln = 40 zdvihů zvonku Smrti. Tvar ostatních list nerozlišuje." }
+    - { id: a-vyrez,   typ: zaverka, druh: "závěrný kotouč", ustroji: a, jistota: dolozeno, doklad: "výkres", pozn: "kotouč s jedním výřezem: po jedné otáčce stroj zastaví" }
+    - { id: a-paky,    typ: paka, pocet: 8, ustroji: a, jistota: dolozeno, doklad: "výkres", pozn: "8 pák s kladičkami; které ženou co, list neříká" }
+    - { id: a2-15,     typ: pastorek, ustroji: a, zuby: 15, roztecny_prumer: 61.0, jistota: dolozeno, doklad: "výkres" }
+    - { id: a2-120,    typ: kolo, ustroji: a, zuby: 120, roztecny_prumer: 394.6, jistota: dolozeno, doklad: "výkres" }
+    - { id: av-12,     typ: pastorek, ustroji: a, zuby: 12, roztecny_prumer: 39.5, jistota: dolozeno, doklad: "výkres", pozn: "80 otáček na výjev" }
+    - { id: av,        typ: vetrnik, ustroji: a }
+    - { id: zavora-a,  typ: zaverna-paka, ustroji: a }
+    - { id: zvonek,    typ: zvon, pocet: 1, ustroji: a, jistota: dolozeno, doklad: "popis na listu", pozn: "zvonek Smrti" }
+    - { id: figury,    typ: indikace, druh: automat, ukazuje: "Smrt a mladík", ustroji: a }
+
+    - { id: zavazi-b,  typ: zavazi, ustroji: b }
+    - { id: buben-b,   typ: buben, ustroji: b }
+    - { id: b-nat-60,  typ: kolo, ustroji: b, zuby: 60, roztecny_prumer: 286.3, jistota: dolozeno, doklad: "výkres", pozn: "natahovací kolo" }
+    - { id: b-nat-20,  typ: pastorek, ustroji: b, zuby: 20, roztecny_prumer: 95.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-klika,   typ: klika, ustroji: b }
+    - { id: b-120,     typ: kolo, role: hlavni, ustroji: b, zuby: 120, roztecny_prumer: 483.0, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-vyrez,   typ: zaverka, druh: "závěrný kotouč", ustroji: b, jistota: dolozeno, doklad: "výkres", pozn: "kotouč se 4 výřezy: čtvrt otáčky na vypuštění" }
+    - { id: bv-15,     typ: pastorek, ustroji: b, zuby: 15, roztecny_prumer: 60.4, jistota: dolozeno, doklad: "výkres", pozn: "2 otáčky na vypuštění" }
+    - { id: bv,        typ: vetrnik, ustroji: b }
+    - { id: zavora-b,  typ: zaverna-paka, ustroji: b, jistota: predpoklad, pozn: "uvolňuje ji stroj A" }
+    - { id: b-30,      typ: kolo, ozubeni: kuzelove, ustroji: b, zuby: 30, roztecny_prumer: 157, jistota: dolozeno, doklad: "výkres", pozn: "kuželové kolo" }
+
+    - { id: c-30,      typ: kolo, ozubeni: kuzelove, ustroji: c, zuby: 30, roztecny_prumer: 157, jistota: dolozeno, doklad: "výkres", pozn: "kuželové kolo na svislé hřídeli se spojkami O1 a O2" }
+    - { id: c-60,      typ: kolo, ustroji: c, zuby: 60, roztecny_prumer: 241.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: c-240,     typ: kolo, ustroji: c, zuby: 240, roztecny_prumer: 964.4, jistota: dolozeno, doklad: "výkres", pozn: "kolo D na vřetenu F" }
+    - { id: kotouc,    typ: indikace, druh: automat, ukazuje: "kotouč obrazů", ustroji: c, jistota: dolozeno, doklad: "výkres", pozn: "16 vypuštění na otáčku" }
+
+  hridele:
+    - { id: h-a,  nese: [buben-a, a-120, a-vacky, a-vyrez, a-nat-60], perioda: "1 výjev", poloha: [-398.1, 0.0] }
+    - { id: h-an, nese: [a-nat-20, a-klika], poloha: [-587.3, 0.0] }
+    - { id: h-a2, nese: [a2-15, a2-120], perioda: "1/8 výjevu", poloha: [-123.5, 0.0] }
+    - { id: h-av, nese: [av-12, av], perioda: "1/80 výjevu", poloha: [78.6, 79.1] }
+    - { id: h-ap, nese: [a-paky], pohyb: kyvavy, poloha: [-666.1, 0.0], pozn: "společná osa osmi pák; každá kývá samostatně" }
+    - { id: h-b,  nese: [buben-b, b-120, b-vyrez, b-nat-60, b-30], perioda: "4 vypuštění", poloha: [398.1, 0.0] }
+    - { id: h-bn, nese: [b-nat-20, b-klika], poloha: [589.0, 0.0] }
+    - { id: h-bv, nese: [bv-15, bv], perioda: "1/2 vypuštění", poloha: [138.2, 79.1] }
+    - { id: h-cs, nese: [c-30, c-60], perioda: "4 vypuštění", smer: rovnobezna, azimut: 90, pozn: "svislá hřídel od stroje B ke kotouči" }
+    - { id: h-c,  nese: [c-240], perioda: "16 vypuštění", smer: rovnobezna, azimut: 90, pozn: "svislé vřeteno F kotouče ve stojanu E" }
+
+  vazby:
+    - { typ: pohon, z: zavazi-a, do: buben-a }
+    - { typ: pohon, z: buben-a, do: a-120 }
+    - { typ: zaber, z: a-120, do: a2-15 }
+    - { typ: zaber, z: a2-120, do: av-12 }
+    - { typ: zaber, z: a-nat-20, do: a-nat-60, pozn: "jen při natahování" }
+    - { typ: spousteni, z: a-vacky, do: a-paky }
+    - { typ: spousteni, z: a-paky, do: zvonek }
+    - { typ: pohani, z: a-paky, do: figury }
+    - { typ: blokuje, z: a-vyrez, do: zavora-a }
+    - { typ: blokuje, z: zavora-a, do: av }
+    - { typ: spousteni, z: a-paky, do: zavora-b, jistota: predpoklad, pozn: "drátem nebo pákou" }
+
+    - { typ: pohon, z: zavazi-b, do: buben-b }
+    - { typ: pohon, z: buben-b, do: b-120 }
+    - { typ: zaber, z: b-120, do: bv-15 }
+    - { typ: zaber, z: b-nat-20, do: b-nat-60, pozn: "jen při natahování" }
+    - { typ: blokuje, z: b-vyrez, do: zavora-b }
+    - { typ: blokuje, z: zavora-b, do: bv }
+    - { typ: zaber, z: b-30, do: c-30, uhel: 90 }
+    - { typ: zaber, z: c-60, do: c-240 }
+    - { typ: pohani, z: c-240, do: kotouc }
+
+  konstrukce: { typ: flatbed-ram, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. VI. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
+  - "Co figury spouští zvenčí, na listu není (model/orloj-1881/README.md)."

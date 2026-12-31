@@ -1,0 +1,188 @@
+<svg viewBox="0 0 1433 903" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,'Times New Roman',serif" role="img">
+<title>The Olomouc clock, Holub’s design of 1881: overview of the machines</title>
+<rect width="1433" height="903" fill="#f4eedd"/>
+<path d="M230,360.5 L248,360.5 L248,360.5 L398.2,360.5" fill="none" stroke="#9a3b2e" stroke-width="1.6"/>
+<path d="M405.2,360.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M595.2,389.4 L613.2,389.4 L613.2,681.2 L602.2,681.2" fill="none" stroke="#9a3b2e" stroke-width="1.6"/>
+<path d="M595.2,681.2 l9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M595.2,331.6 L673.2,331.6 L673.2,138.5 L787.4,138.5" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="9 4"/>
+<path d="M794.4,138.5 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M595.2,343.1 L683.2,343.1 L683.2,245.5 L787.4,245.5" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="9 4"/>
+<path d="M794.4,245.5 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M595.2,354.7 L653.2,354.7 L653.2,360.5 L787.4,360.5" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="9 4"/>
+<path d="M794.4,360.5 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M595.2,366.3 L633.2,366.3 L633.2,475.5 L787.4,475.5" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M794.4,475.5 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M984.4,475.5 L1002.4,475.5 L1002.4,475.5 L1126.2,475.5" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M1133.2,475.5 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M595.2,377.9 L623.2,377.9 L623.2,590.5 L787.4,590.5" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M794.4,590.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M984.4,590.5 L1012.4,590.5 L1012.4,590.5 L1126.2,590.5" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M1133.2,590.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M595.2,697.5 L663.2,697.5 L663.2,697.5 L787.4,697.5" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M794.4,697.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M984.4,697.5 L1022.4,697.5 L1022.4,697.5 L1126.2,697.5" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="9 4"/>
+<path d="M1133.2,697.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M595.2,713.8 L643.2,713.8 L643.2,796.5 L787.4,796.5" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M794.4,796.5 l-9,-4 v8 z" fill="#9a3b2e"/>
+<rect x="40" y="320" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M213,328 v6 M208,334 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="405.2" y="320" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M578.2,328 v6 M573.2,334 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="405.2" y="665" width="190" height="65" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M578.2,673 v6 M573.2,679 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="794.4" y="106" width="190" height="65" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="794.4" y="205" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="794.4" y="320" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="794.4" y="435" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="1133.2" y="435" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="794.4" y="550" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M967.4,558 v6 M962.4,564 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="1133.2" y="550" width="190" height="81" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M1306.2,558 v6 M1301.2,564 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="794.4" y="665" width="190" height="65" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M967.4,673 v6 M962.4,679 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="1133.2" y="665" width="190" height="65" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M1306.2,673 v6 M1301.2,679 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<rect x="794.4" y="764" width="190" height="65" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<path d="M967.4,772 v6 M962.4,778 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<line x1="40" y1="859" x2="66" y2="859" stroke="#33506b" stroke-width="1.6"/>
+<line x1="172.4" y1="859" x2="198.4" y2="859" stroke="#9a3b2e" stroke-width="1.6"/>
+<line x1="315.8" y1="859" x2="341.8" y2="859" stroke="#1f1c14" stroke-width="1.6" stroke-dasharray="9 4"/>
+<line x1="410.0" y1="859" x2="436.0" y2="859" stroke="#1f1c14" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M595.7,849 v4 m-5,0 h10 l-1.5,11 h-7 z" fill="none" stroke="#705f31" stroke-width="1.4"/>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="391.2" y="355.5" font-size="10" text-anchor="end"  fill="#f4eedd">wire n, once a minute</text>
+<text x="391.2" y="355.5" font-size="10" text-anchor="end"  fill="#9a3b2e">wire n, once a minute</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="133.5" font-size="10" text-anchor="end"  fill="#f4eedd">1 turn/h</text>
+<text x="780.4" y="133.5" font-size="10" text-anchor="end"  fill="#33506b">1 turn/h</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="240.5" font-size="10" text-anchor="end"  fill="#f4eedd">1 turn/h</text>
+<text x="780.4" y="240.5" font-size="10" text-anchor="end"  fill="#33506b">1 turn/h</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="355.5" font-size="10" text-anchor="end"  fill="#f4eedd">1 turn/h</text>
+<text x="780.4" y="355.5" font-size="10" text-anchor="end"  fill="#33506b">1 turn/h</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="470.5" font-size="10" text-anchor="end"  fill="#f4eedd">1 turn/day</text>
+<text x="780.4" y="470.5" font-size="10" text-anchor="end"  fill="#33506b">1 turn/day</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1119.2" y="470.5" font-size="10" text-anchor="end"  fill="#f4eedd">vertical arbor</text>
+<text x="1119.2" y="470.5" font-size="10" text-anchor="end"  fill="#33506b">vertical arbor</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="585.5" font-size="10" text-anchor="end"  fill="#f4eedd">once a day</text>
+<text x="780.4" y="585.5" font-size="10" text-anchor="end"  fill="#9a3b2e">once a day</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1119.2" y="585.5" font-size="10" text-anchor="end"  fill="#f4eedd">once a day</text>
+<text x="1119.2" y="585.5" font-size="10" text-anchor="end"  fill="#9a3b2e">once a day</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="692.5" font-size="10" text-anchor="end"  fill="#f4eedd">once an hour</text>
+<text x="780.4" y="692.5" font-size="10" text-anchor="end"  fill="#9a3b2e">once an hour</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1119.2" y="692.5" font-size="10" text-anchor="end"  fill="#f4eedd">lever, wire</text>
+<text x="1119.2" y="692.5" font-size="10" text-anchor="end"  fill="#9a3b2e">lever, wire</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="780.4" y="791.5" font-size="10" text-anchor="end"  fill="#f4eedd">after the strike</text>
+<text x="780.4" y="791.5" font-size="10" text-anchor="end"  fill="#9a3b2e">after the strike</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="706.9" y="479.5" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="706.9" y="479.5" font-size="13" text-anchor="start" font-weight="bold" fill="#33506b">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="628.2" y="488.2" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="628.2" y="488.2" font-size="13" text-anchor="start" font-weight="bold" fill="#9a3b2e">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1000.6" y="594.5" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="1000.6" y="594.5" font-size="13" text-anchor="start" font-weight="bold" fill="#9a3b2e">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="651.4" y="701.5" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="651.4" y="701.5" font-size="13" text-anchor="start" font-weight="bold" fill="#9a3b2e">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="631.4" y="759.1" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="631.4" y="759.1" font-size="13" text-anchor="start" font-weight="bold" fill="#9a3b2e">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="340" font-size="13" text-anchor="start"  fill="#f4eedd">Chronometer</text>
+<text x="52" y="340" font-size="13" text-anchor="start"  fill="#1f1c14">Chronometer</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="52" y="355" font-size="10.5" text-anchor="start"  fill="#f4eedd">beats 1 s, mercury compensation</text>
+<text x="52" y="355" font-size="10.5" text-anchor="start"  fill="#6b6253">beats 1 s, mercury compensation</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="52" y="369" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">01-chronometr</text>
+<text x="52" y="369" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">01-chronometr</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="417.2" y="340" font-size="13" text-anchor="start"  fill="#f4eedd">A: main indicating</text>
+<text x="417.2" y="340" font-size="13" text-anchor="start"  fill="#1f1c14">A: main indicating</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="417.2" y="356" font-size="13" text-anchor="start"  fill="#f4eedd">train</text>
+<text x="417.2" y="356" font-size="13" text-anchor="start"  fill="#1f1c14">train</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="417.2" y="371" font-size="10.5" text-anchor="start"  fill="#f4eedd">1 turn/h in minute steps</text>
+<text x="417.2" y="371" font-size="10.5" text-anchor="start"  fill="#6b6253">1 turn/h in minute steps</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="417.2" y="385" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">02-velky-stroj</text>
+<text x="417.2" y="385" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">02-velky-stroj</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="417.2" y="685" font-size="13" text-anchor="start"  fill="#f4eedd">B: hour strike</text>
+<text x="417.2" y="685" font-size="13" text-anchor="start"  fill="#1f1c14">B: hour strike</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="417.2" y="700" font-size="10.5" text-anchor="start"  fill="#f4eedd">count wheel, 78 blows</text>
+<text x="417.2" y="700" font-size="10.5" text-anchor="start"  fill="#6b6253">count wheel, 78 blows</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="417.2" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">02-velky-stroj</text>
+<text x="417.2" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">02-velky-stroj</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="126" font-size="13" text-anchor="start"  fill="#f4eedd">Mean time</text>
+<text x="806.4" y="126" font-size="13" text-anchor="start"  fill="#1f1c14">Mean time</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="141" font-size="10.5" text-anchor="start"  fill="#f4eedd">12 h</text>
+<text x="806.4" y="141" font-size="10.5" text-anchor="start"  fill="#6b6253">12 h</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="155" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">11-stredni-cas</text>
+<text x="806.4" y="155" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">11-stredni-cas</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="225" font-size="13" text-anchor="start"  fill="#f4eedd">True time, sunrise and</text>
+<text x="806.4" y="225" font-size="13" text-anchor="start"  fill="#1f1c14">True time, sunrise and</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="241" font-size="13" text-anchor="start"  fill="#f4eedd">sunset</text>
+<text x="806.4" y="241" font-size="13" text-anchor="start"  fill="#1f1c14">sunset</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="256" font-size="10.5" text-anchor="start"  fill="#f4eedd">24 h, 365.25 d, 365 d</text>
+<text x="806.4" y="256" font-size="10.5" text-anchor="start"  fill="#6b6253">24 h, 365.25 d, 365 d</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="270" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">06-pravy-cas</text>
+<text x="806.4" y="270" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">06-pravy-cas</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="340" font-size="13" text-anchor="start"  fill="#f4eedd">Places on Earth</text>
+<text x="806.4" y="340" font-size="13" text-anchor="start"  fill="#1f1c14">Places on Earth</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="355" font-size="10.5" text-anchor="start"  fill="#f4eedd">24 h, with a globe</text>
+<text x="806.4" y="355" font-size="10.5" text-anchor="start"  fill="#6b6253">24 h, with a globe</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="369" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">10-topograficky-cifernik</text>
+<text x="806.4" y="369" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">10-topograficky-cifernik</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="455" font-size="13" text-anchor="start"  fill="#f4eedd">The Moon around the</text>
+<text x="806.4" y="455" font-size="13" text-anchor="start"  fill="#1f1c14">The Moon around the</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="471" font-size="13" text-anchor="start"  fill="#f4eedd">Earth</text>
+<text x="806.4" y="471" font-size="13" text-anchor="start"  fill="#1f1c14">Earth</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="486" font-size="10.5" text-anchor="start"  fill="#f4eedd">29.53125 d</text>
+<text x="806.4" y="486" font-size="10.5" text-anchor="start"  fill="#6b6253">29.53125 d</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="500" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">08-mesic-kolem-zeme</text>
+<text x="806.4" y="500" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">08-mesic-kolem-zeme</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1145.2" y="455" font-size="13" text-anchor="start"  fill="#f4eedd">Age of the Moon</text>
+<text x="1145.2" y="455" font-size="13" text-anchor="start"  fill="#1f1c14">Age of the Moon</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="1145.2" y="470" font-size="10.5" text-anchor="start"  fill="#f4eedd">age and phase</text>
+<text x="1145.2" y="470" font-size="10.5" text-anchor="start"  fill="#6b6253">age and phase</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="1145.2" y="484" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">09-mesicni-cifernik</text>
+<text x="1145.2" y="484" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">09-mesicni-cifernik</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="570" font-size="13" text-anchor="start"  fill="#f4eedd">Calendar dial</text>
+<text x="806.4" y="570" font-size="13" text-anchor="start"  fill="#1f1c14">Calendar dial</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="585" font-size="10.5" text-anchor="start"  fill="#f4eedd">366 d, 7 d, 300 years</text>
+<text x="806.4" y="585" font-size="10.5" text-anchor="start"  fill="#6b6253">366 d, 7 d, 300 years</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="599" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">07-kalendar</text>
+<text x="806.4" y="599" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">07-kalendar</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1145.2" y="570" font-size="13" text-anchor="start"  fill="#f4eedd">Perpetual calendar (4</text>
+<text x="1145.2" y="570" font-size="13" text-anchor="start"  fill="#1f1c14">Perpetual calendar (4</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1145.2" y="586" font-size="13" text-anchor="start"  fill="#f4eedd">machines)</text>
+<text x="1145.2" y="586" font-size="13" text-anchor="start"  fill="#1f1c14">machines)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="1145.2" y="601" font-size="10.5" text-anchor="start"  fill="#f4eedd">8 plates per turn</text>
+<text x="1145.2" y="601" font-size="10.5" text-anchor="start"  fill="#6b6253">8 plates per turn</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="1145.2" y="615" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">05-vecny-kalendar</text>
+<text x="1145.2" y="615" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">05-vecny-kalendar</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="685" font-size="13" text-anchor="start"  fill="#f4eedd">Death and the Youth</text>
+<text x="806.4" y="685" font-size="13" text-anchor="start"  fill="#1f1c14">Death and the Youth</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="700" font-size="10.5" text-anchor="start"  fill="#f4eedd">1 turn = 1 scene</text>
+<text x="806.4" y="700" font-size="10.5" text-anchor="start"  fill="#6b6253">1 turn = 1 scene</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">03-stroje-figur</text>
+<text x="806.4" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">03-stroje-figur</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1145.2" y="685" font-size="13" text-anchor="start"  fill="#f4eedd">Disc of scenes</text>
+<text x="1145.2" y="685" font-size="13" text-anchor="start"  fill="#1f1c14">Disc of scenes</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="1145.2" y="700" font-size="10.5" text-anchor="start"  fill="#f4eedd">16 releases per turn</text>
+<text x="1145.2" y="700" font-size="10.5" text-anchor="start"  fill="#6b6253">16 releases per turn</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="1145.2" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">03-stroje-figur</text>
+<text x="1145.2" y="714" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">03-stroje-figur</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="806.4" y="784" font-size="13" text-anchor="start"  fill="#f4eedd">Carillon</text>
+<text x="806.4" y="784" font-size="13" text-anchor="start"  fill="#1f1c14">Carillon</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="806.4" y="799" font-size="10.5" text-anchor="start"  fill="#f4eedd">37 bells</text>
+<text x="806.4" y="799" font-size="10.5" text-anchor="start"  fill="#6b6253">37 bells</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round" x="806.4" y="813" font-size="9.5" text-anchor="start" font-style="italic" fill="#f4eedd">04-zvonkohra</text>
+<text x="806.4" y="813" font-size="9.5" text-anchor="start" font-style="italic" fill="#6b6253">04-zvonkohra</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="74" y="863" font-size="10.5" text-anchor="start"  fill="#f4eedd">flow of motion</text>
+<text x="74" y="863" font-size="10.5" text-anchor="start"  fill="#6b6253">flow of motion</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="206.4" y="863" font-size="10.5" text-anchor="start"  fill="#f4eedd">let-off, locking</text>
+<text x="206.4" y="863" font-size="10.5" text-anchor="start"  fill="#6b6253">let-off, locking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="349.8" y="863" font-size="10.5" text-anchor="start"  fill="#f4eedd">derived</text>
+<text x="349.8" y="863" font-size="10.5" text-anchor="start"  fill="#6b6253">derived</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="444.0" y="863" font-size="10.5" text-anchor="start"  fill="#f4eedd">missing in the source</text>
+<text x="444.0" y="863" font-size="10.5" text-anchor="start"  fill="#6b6253">missing in the source</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="614.7" y="863" font-size="10.5" text-anchor="start"  fill="#f4eedd">own drive</text>
+<text x="614.7" y="863" font-size="10.5" text-anchor="start"  fill="#6b6253">own drive</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1393" y="887" font-size="10" text-anchor="end" font-style="italic" fill="#f4eedd">horonotace · overview of assemblies</text>
+<text x="1393" y="887" font-size="10" text-anchor="end" font-style="italic" fill="#6b6253">horonotace · overview of assemblies</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="10.45" stroke-linejoin="round" x="40" y="38" font-size="19" text-anchor="start"  fill="#f4eedd">The Olomouc clock, Holub’s design of 1881: overview of the machines</text>
+<text x="40" y="38" font-size="19" text-anchor="start"  fill="#1f1c14">The Olomouc clock, Holub’s design of 1881: overview of the machines</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round" x="40" y="58" font-size="11" text-anchor="start"  fill="#f4eedd">Overview of assemblies: where the motion goes and what lets off what</text>
+<text x="40" y="58" font-size="11" text-anchor="start"  fill="#6b6253">Overview of assemblies: where the motion goes and what lets off what</text>
+</svg>

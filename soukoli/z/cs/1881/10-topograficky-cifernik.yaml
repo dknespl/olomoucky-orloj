@@ -1,0 +1,51 @@
+# Holub 1881, Tab. XII: čas na různých místech Země a glóbus.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Topografický ciferník s glóbem (návrh, Tab. XII)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [svetovy-cas, globus]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. XII"
+
+stroj:
+  ustroji:
+    - { id: svet,   typ: ukazovaci, pohon: odvozeny, nazev: "Kotouč míst" }
+    - { id: globus, typ: komplikace, pohon: odvozeny, nazev: "Glóbus" }
+  prvky:
+    - { id: vstup,   typ: vstup, ustroji: svet, odkud: { soubor: 02-velky-stroj.yaml, prvek: spojka-ar }, jistota: odvozeno, pozn: "1 ot./h" }
+    - { id: p-15,    typ: pastorek, ustroji: svet, zuby: 15, roztecny_prumer: 40.9, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-360,   typ: kolo, ustroji: svet, zuby: 360, roztecny_prumer: 981.9, jistota: dolozeno, doklad: "výkres" }
+    - { id: mista,   typ: indikace, druh: svetovy-cas, ukazuje: "kotouč se 40 místy", ustroji: svet, jistota: dolozeno, doklad: "výkres", pozn: "jménem je uvedena jen Olomouc" }
+    - { id: k-180-a, typ: kolo, ozubeni: kuzelove, ustroji: globus, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-180-b, typ: kolo, ozubeni: kuzelove, ustroji: globus, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres", pozn: "kuželové na svislé hřídeli" }
+    - { id: k-180-h, typ: kolo, ustroji: globus, zuby: 180, roztecny_prumer: 505, jistota: dolozeno, doklad: "výkres", pozn: "na horním konci svislé hřídele" }
+    - { id: venec,   typ: kolo, ustroji: globus, zuby: 180, roztecny_prumer: 505, jistota: dolozeno, doklad: "výkres", pozn: "věnec kolem glóbu, zuby ven" }
+    - { id: koule,   typ: indikace, druh: globus, ukazuje: "glóbus (1 ot./24 h)", ustroji: globus }
+    - id: cifernik
+      typ: cifernik
+      ustroji: svet
+      sablona: prstence
+      vnejsi_prumer: 1490
+      prstence:
+        - { druh: hodiny, vnejsi: 1490, vnitrni: 1240, pohyb: pevny, cislice: rimske, pocet: 12, opakovani: 2, nahore: "12" }
+        - { druh: napis, prvek: mista, nosic: mista, pohyb: hnany, vnejsi: 1233, vnitrni: 780, texty: { mista: "40 míst na Zemi (jménem jen Olomouc)" } }
+  hridele:
+    - { id: h-v, nese: [vstup, p-15], perioda: "1 h", smysl: proti-smeru, poloha: [0.0, -511.4] }
+    - { id: h-k, nese: [k-360, k-180-a], perioda: "24 h", poloha: [0.0, 0.0] }
+    - { id: h-s, nese: [k-180-b, k-180-h], perioda: "24 h", smer: rovnobezna, azimut: 90, poloha: [0.0, 219.3] }
+    - { id: h-g, nese: [venec], perioda: "24 h", smer: rovnobezna, azimut: 90, pozn: "svislá osa glóbu" }
+  vazby:
+    - { typ: tok, z: vstup, do: p-15 }
+    - { typ: zaber, z: p-15, do: k-360 }
+    - { typ: pohani, z: k-360, do: mista }
+    - { typ: zaber, z: k-180-a, do: k-180-b, uhel: 90 }
+    - { typ: zaber, z: k-180-h, do: venec }
+    - { typ: pohani, z: venec, do: koule }
+  konstrukce: { typ: desky, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. XII. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

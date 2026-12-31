@@ -1,0 +1,39 @@
+# Holub 1881, Tab. VII: jeden ze čtyř stejných strojků věčného kalendáře.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Věčný kalendář, jeden ze čtyř strojků (návrh, Tab. VII)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [kalendar]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. VII"
+
+stroj:
+  ustroji:
+    - { id: kal, typ: komplikace, pohon: vlastni, nazev: "Řetěz s destičkami" }
+  prvky:
+    - { id: zavazi,  typ: zavazi, ustroji: kal }
+    - { id: kladka,  typ: buben, ustroji: kal, jistota: dolozeno, doklad: "výkres", pozn: "kladka šňůry závaží přímo na hřídeli větrníku" }
+    - { id: p-12,    typ: pastorek, ustroji: kal, zuby: 12, roztecny_prumer: 31.0, jistota: dolozeno, doklad: "výkres", pozn: "hřídel K, 1 ot. na destičku" }
+    - { id: vetrnik, typ: vetrnik, ustroji: kal }
+    - { id: zavora,  typ: zaverna-paka, ustroji: kal, jistota: dolozeno, doklad: "výkres", pozn: "uvolňuje ji drát; odkud vede, na listu není" }
+    - { id: k-96,    typ: kolo, ustroji: kal, zuby: 96, roztecny_prumer: 248.1, jistota: dolozeno, doklad: "výkres", pozn: "kolo J" }
+    - { id: osmihran, typ: kladka, druh: osmihran, ustroji: kal, jistota: dolozeno, doklad: "výkres", pozn: "osmihran H: 8 destiček na otáčku" }
+    - { id: retez,   typ: indikace, druh: kalendar, ukazuje: "destička na nekonečném řetězu", ustroji: kal, jistota: dolozeno, doklad: "výkres", pozn: "destičky U, články o a o1" }
+  hridele:
+    - { id: h-k, nese: [kladka, p-12, vetrnik], perioda: "1 destička", poloha: [-139.5, 0.0] }
+    - { id: h-h, nese: [k-96, osmihran], perioda: "8 destiček", poloha: [0.0, 0.0] }
+  vazby:
+    - { typ: pohon, z: zavazi, do: kladka }
+    - { typ: pohon, z: kladka, do: p-12 }
+    - { typ: zaber, z: p-12, do: k-96 }
+    - { typ: spojka, z: k-96, do: osmihran, druh: pevna }
+    - { typ: pohani, z: k-96, do: retez }
+    - { typ: blokuje, z: zavora, do: vetrnik }
+  konstrukce: { typ: desky, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. VII. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

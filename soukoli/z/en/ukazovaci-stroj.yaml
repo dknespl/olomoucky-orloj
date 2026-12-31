@@ -1,0 +1,116 @@
+# Olomouc astronomical clock: dial work of the astrolabe from the wheels preserved in the Regional Museum in Olomouc.
+# Records only what survives and the one part without which the work could not run (the driving pinion of 6).
+# The going and striking trains that belonged to it are unknown; the record does not supply them.
+#
+# Tooth counts and dimensions: Šimková and Horský 1985, pp. 11–15 (inventory numbers CH 935–944).
+#   The Moon wheel has 118 teeth. The catalogue prints 119; corrected by Bartušek (p. 11), and a count on the photograph
+#   in the catalogue agrees with him.
+# Arrangement: Bartušek, fig. 1 and pp. 10–12. He draws the preserved parts in full lines, the driving pinion, the central
+#   arbor and the clock movement in dashed lines.
+# The literature gives no pitch diameters. They are computed as the outer diameter less the height of a tooth; for the pinions
+#   from the pitch of the wheel they mesh with. The Sun wheel (114) and the Moon wheel (118) have the same outer diameter and
+#   mesh with the same lantern wheel, so they have the same pitch diameter here although their tooth counts differ. The
+#   difference was taken up by the shape of the teeth and by play (Bartušek, p. 11).
+# Positions: the small train on the Sun wheel follows the photograph in the catalogue, p. 12. The lantern wheel and the driving
+#   pinion lie in the direction shown on Leowille's drawing of 1832; their real position is not known.
+# yaml-language-server: $schema=https://raw.githubusercontent.com/csh-cz/horonotace/main/schema/horonotace.en.schema.json
+
+horonotace: "0.3"
+
+header:
+  name: "Olomouc astronomical clock: dial work of the astrolabe (preserved wheels)"
+  place: "Olomouc, Town Hall; the wheels are now in the Regional Museum in Olomouc"
+  date: "wheels 15th–16th century, lantern wheels 15th–17th century, rete 1573–1575"
+  type: astronomical-clock
+  functions: [astronomical, calendar]
+  inventory: "CH 935–944"
+  collection: "Regional Museum in Olomouc"
+  note: >
+    Unplaced wheels from the same group, whose position in the clock is not known: CH 949 (100 teeth), CH 950 and 951 (143 teeth
+    each, with small arms), CH 952 (192 teeth, with stops), CH 953 (contrate, 84 teeth, according to the catalogue perhaps for
+    a 1–12 dial) and the lantern pinion CH 955 (6 pins). The wheel of 235 teeth on the Moon-phase disc CH 965 belonged to the
+    opening above the clock; what drove it is not known, so it is not in the record. The second lantern wheel, CH 941, has the
+    same counts as CH 940; the catalogue describes it as the wheel leading to the calendar. One is enough to move the indicators.
+
+movement:
+  construction: { type: other, view: front, note: "neither the supporting frame nor the central arbor survives" }
+
+  assemblies:
+    - { id: stroj,    type: going-train, position: [0, 1], name: "Going train", description: "unknown", certainty: missing }
+    - { id: rozvod,   type: indication, drive: derived, position: [1, 1], name: "Drive from the movement", description: "1 turn/h, 1 turn in 12 h", certainty: inferred, evidence: "lantern wheel CH 940; pinion calculated" }
+    - { id: mesic,    type: indication, drive: derived, position: [2, 0], name: "Moon", description: "one turn in 24 h 50.5 min", certainty: documented, evidence: "CH 938" }
+    - { id: slunce,   type: indication, drive: derived, position: [2, 1], name: "Sun", description: "one turn in 24 h", certainty: documented, evidence: "CH 939" }
+    - { id: sit,      type: complication, drive: derived, position: [3, 1], name: "Zodiac and stars", description: "366 turns in 365 days", certainty: documented, evidence: "CH 936, 937 and 939" }
+    - { id: faze,     type: complication, drive: derived, position: [3, 0], name: "Moon globe", description: "1 turn in 29.5 days", certainty: documented, evidence: "CH 942 and 943" }
+    - { id: kalendar, type: complication, drive: derived, position: [2, 2], name: "Calendar", description: "1 turn in 365 days", certainty: documented, evidence: "CH 935; the gearing to it is missing" }
+
+  elements:
+    # === drive from the unknown movement ===
+    - { id: p-hnaci,   type: pinion, assembly: rozvod, teeth: 6, pitch_diameter: 43.333, certainty: assumed, evidence: "Bartušek, fig. 1 and p. 10: “pastorek 6 zubů (?)”", note: "lost. With 6 leaves its arbor turns once an hour" }
+    - { id: kolo-72,   type: wheel, role: third, assembly: rozvod, teeth: 72, pitch_diameter: 520, outer_diameter: 535, certainty: documented, evidence: "CH 940; Šimková and Horský 1985, p. 15" }
+    - { id: cevky-57,  type: lantern-pinion, assembly: rozvod, teeth: 57, pitch_diameter: 460, certainty: documented, evidence: "CH 940; Šimková and Horský 1985, p. 15", note: "57 pins drive both the Sun wheel and the Moon wheel; the circle of the pins is calculated" }
+
+    # === Moon (rear wheel) ===
+    - { id: kolo-118,  type: wheel, role: moon, assembly: mesic, teeth: 118, pitch_diameter: 920, outer_diameter: 930, certainty: documented, evidence: "CH 938; Šimková and Horský 1985, p. 12, tooth count corrected by Bartušek, p. 11" }
+    - { id: kolo-59,   type: wheel, assembly: mesic, teeth: 59, pitch_diameter: 397, outer_diameter: 407, certainty: documented, evidence: "CH 938; Šimková and Horský 1985, p. 12", note: "riveted to the arms of the Moon wheel" }
+    - { id: r-mesic,   type: hand, assembly: mesic, shows: "Moon", length: 625, target: "29.5306 d (synodic month)", certainty: documented, evidence: "CH 943; Šimková and Horský 1985, p. 14" }
+
+    # === Sun (middle wheel, also the arm of the planetary train) ===
+    - { id: kolo-114,  type: wheel, role: sun, assembly: slunce, teeth: 114, pitch_diameter: 920, outer_diameter: 930, certainty: documented, evidence: "CH 939; Šimková and Horský 1985, p. 12" }
+    - { id: r-slunce,  type: hand, assembly: slunce, shows: "Sun", length: 910, certainty: documented, evidence: "CH 942 and 944; Šimková and Horský 1985, pp. 14–15", note: "also shows the 24 hours; the opposite arm of 690 mm is a counterpoise" }
+
+    # === zodiac and stars ===
+    - { id: p-6,       type: lantern-pinion, role: idler, assembly: sit, teeth: 6, pitch_diameter: 40.373, certainty: documented, evidence: "CH 939; Šimková and Horský 1985, p. 12", note: "an idler: it does not change the ratio, only the sense. Without it the rete would fall behind the Sun" }
+    - { id: kolo-30,   type: wheel, assembly: sit, teeth: 30, pitch_diameter: 201.864, outer_diameter: 210, certainty: documented, evidence: "CH 939; Šimková and Horský 1985, p. 12" }
+    - { id: p-3,       type: lantern-pinion, assembly: sit, teeth: 3, pitch_diameter: 25.479, certainty: documented, evidence: "CH 939; Šimková and Horský 1985, p. 12: “pastorek o 3 tyčinkách”" }
+    - { id: kolo-73,   type: wheel, role: ecliptic, assembly: sit, teeth: 73, pitch_diameter: 620, outer_diameter: 640, certainty: documented, evidence: "CH 937; Šimková and Horský 1985, p. 12" }
+    - { id: rete,      type: indication, kind: zodiac, assembly: sit, shows: "zodiac and stars", target: "365.2422 d (tropical year)", certainty: documented, evidence: "CH 936, ø 1460 mm; Šimková and Horský 1985, p. 11" }
+
+    # === Moon globe ===
+    - { id: koliky-30, type: pins, assembly: faze, teeth: 30, certainty: documented, evidence: "CH 942; Šimková and Horský 1985, p. 14", note: "in a ring ø 145 mm in the middle of the Sun hand" }
+    - { id: kolo-koule, type: wheel, assembly: faze, teeth: 30, certainty: documented, evidence: "CH 943; Šimková and Horský 1985, p. 14: “rovněž 30 zubů”", note: "in the housing of the Moon hand" }
+    - { id: koule,     type: indication, kind: moon-phase, assembly: faze, shows: "phase of the Moon", target: "29.5306 d (synodic month)", certainty: documented, evidence: "CH 943, globe ø 130 mm; Šimková and Horský 1985, p. 14", note: "one half gilt, the other black with stars" }
+
+    # === calendar ===
+    - { id: kolo-365,  type: wheel, role: calendar, toothing: transverse, assembly: kalendar, teeth: 365, outer_diameter: 1410, certainty: documented, evidence: "CH 935; Šimková and Horský 1985, p. 11", note: "the teeth stand at right angles to the plane of the wheel. Bartušek (p. 12) proposes a pinion of 10, a wheel of 100 and a pinion of 5 to drive it; this is only a conjecture" }
+    - { id: deska-kal, type: indication, kind: calendar, assembly: kalendar, shows: "calendar", target: "365.2422 d (tropical year)", certainty: inferred, evidence: "Šimková and Horský 1985, p. 11: wheel for the calendar" }
+
+  arbors:
+    - { id: h-hnaci,    position: [-938.832, -219.483], carries: [p-hnaci], period: "1 h", certainty: assumed, evidence: "direction from the drawing Leowille 1832, sheet 1, Fig. VII" }
+    - { id: h-cevky,    position: [-682.214, -103.366], carries: [kolo-72, cevky-57], period: "12 h", certainty: inferred, evidence: "114 : 57; position only by direction from the drawing Leowille 1832, sheet 1, Fig. VII" }
+    - { id: h-mesic,    position: [0, 0], axis: os-astrolab, carries: [kolo-118, kolo-59, r-mesic], period: "472/19 h", sense: clockwise, certainty: inferred, evidence: "24 h · 118/114" }
+    - { id: h-slunce,   position: [0, 0], axis: os-astrolab, carries: [kolo-114, r-slunce, koliky-30], period: "24 h", sense: clockwise, certainty: inferred, evidence: "the Sun hand passes 24 hours in a day" }
+    - { id: h-p6,       position: [-72.258, -206.404], carrier: h-slunce, carries: [p-6], period: "3 d", certainty: inferred, evidence: "29.5 d · 6/59" }
+    - { id: h-30,       position: [-33.145, -321.033], carrier: h-slunce, carries: [kolo-30, p-3], period: "15 d", certainty: inferred, evidence: "29.5 d · 30/59" }
+    - { id: h-sit,      position: [0, 0], axis: os-astrolab, carrier: h-slunce, carries: [kolo-73, rete], period: "365 d", sense: clockwise, certainty: inferred, evidence: "15 d · 73/3; relative to the Sun" }
+    - { id: h-koule,    position: [65, 0], carrier: h-mesic, carries: [kolo-koule, koule], period: "29,5 d", direction: parallel, azimuth: 0, certainty: inferred, evidence: "30 : 30; relative to the Moon hand" }
+    - { id: h-kalendar, carries: [kolo-365, deska-kal], period: "365 d", certainty: inferred, evidence: "365 teeth, one a day" }
+
+  links:
+    - { type: flow, from: stroj, to: rozvod, certainty: missing, note: "1 turn/h" }
+    - { type: flow, from: rozvod, to: slunce, certainty: documented, note: "57 : 114" }
+    - { type: flow, from: rozvod, to: mesic,  certainty: documented, note: "57 : 118" }
+    - { type: flow, from: slunce, to: sit,    certainty: documented, note: "arm" }
+    - { type: flow, from: mesic,  to: sit,    certainty: documented, note: "59 : 30, 3 : 73" }
+    - { type: flow, from: mesic,  to: faze,   certainty: documented, note: "30 : 30" }
+    - { type: flow, from: rozvod, to: kalendar, certainty: missing, note: "gearing unknown" }
+
+    - { type: mesh, from: p-hnaci,   to: kolo-72,  certainty: assumed }                       # 6 : 72
+    - { type: mesh, from: cevky-57,  to: kolo-114, certainty: documented, evidence: "Šimková and Horský 1985, p. 15" }   # 57 : 114
+    - { type: mesh, from: cevky-57,  to: kolo-118, certainty: documented, evidence: "Šimková and Horský 1985, p. 15" }   # 57 : 118
+    - { type: mesh, from: kolo-59,   to: p-6,      certainty: documented, evidence: "Šimková and Horský 1985, p. 12" }   # 59 : 6
+    - { type: mesh, from: p-6,       to: kolo-30,  certainty: documented, evidence: "Šimková and Horský 1985, p. 12" }   # 6 : 30
+    - { type: mesh, from: p-3,       to: kolo-73,  certainty: documented, evidence: "Šimková and Horský 1985, p. 12" }   # 3 : 73
+    - { type: mesh, from: koliky-30, to: kolo-koule, angle: 90, certainty: documented, evidence: "Šimková and Horský 1985, p. 14" }  # 30 : 30
+    - { type: drives, from: kolo-114,   to: r-slunce }
+    - { type: drives, from: kolo-118,   to: r-mesic }
+    - { type: drives, from: kolo-73,    to: rete }
+    - { type: drives, from: kolo-koule, to: koule }
+    - { type: drives, from: kolo-365,   to: deska-kal }
+
+references:
+  - "A. Šimková, Z. Horský, Olomoucký orloj. Exhibition catalogue, Krajské vlastivědné muzeum, Olomouc 1985, pp. 11–20."
+  - "J. Bartušek, Olomoucký orloj z roku 1574, pp. 8–13 (scan without the title of the journal, about 2004)."
+  - "D. Knespl, M. Šimek, Replika číselníkového patra olomouckého orloje dle zobrazení Josefa Vladislava Fischera z roku 1805. Zpravodaj Společnosti přátel starožitných hodin 34/2019, pp. 20–23."
+  - "V. Vacková, Olomoucký orloj. Bachelor's thesis, Faculty of Science, Palacký University, Olomouc 2023, pp. 22–27 and 45."
+  - "L. Leowille, section of the Olomouc astronomical clock, Olomouc, 28 September 1832. State District Archive Olomouc, Archive of the City of Olomouc, M1-1, inv. no. 318, sheet 1."

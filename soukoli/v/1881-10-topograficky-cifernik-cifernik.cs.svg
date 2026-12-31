@@ -1,0 +1,92 @@
+<svg viewBox="0 0 940 560" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,'Times New Roman',serif" role="img">
+<defs></defs>
+<rect width="940" height="560" fill="#f4eedd"/>
+<text x="40" y="38" font-size="21" fill="#1f1c14">Topografický ciferník s glóbem (návrh, Tab. XII)</text>
+<text x="40" y="58" font-size="12" fill="#6b6253">Pohled na číselník (vrstva D). Prstence podle modelu, v měřítku; polohy kotoučů a natočení otočných prstenců jsou ukázkové.</text>
+<line x1="316.5" y1="129.5" x2="321.5" y2="91.9" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="364.0" y1="142.2" x2="378.5" y2="107.2" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="406.5" y1="166.8" x2="429.6" y2="136.7" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="441.2" y1="201.5" x2="471.3" y2="178.4" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="465.8" y1="244.0" x2="500.8" y2="229.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="478.5" y1="291.5" x2="516.1" y2="286.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="478.5" y1="340.5" x2="516.1" y2="345.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="465.8" y1="388.0" x2="500.8" y2="402.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="441.2" y1="430.5" x2="471.3" y2="453.6" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="406.5" y1="465.2" x2="429.6" y2="495.3" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="364.0" y1="489.8" x2="378.5" y2="524.8" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="316.5" y1="502.5" x2="321.5" y2="540.1" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="267.5" y1="502.5" x2="262.5" y2="540.1" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="220.0" y1="489.8" x2="205.5" y2="524.8" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="177.5" y1="465.2" x2="154.4" y2="495.3" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="142.8" y1="430.5" x2="112.7" y2="453.6" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="118.2" y1="388.0" x2="83.2" y2="402.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="105.5" y1="340.5" x2="67.9" y2="345.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="105.5" y1="291.5" x2="67.9" y2="286.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="118.2" y1="244.0" x2="83.2" y2="229.5" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="142.8" y1="201.5" x2="112.7" y2="178.4" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="177.5" y1="166.8" x2="154.4" y2="136.7" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="220.0" y1="142.2" x2="205.5" y2="107.2" stroke="#7d5e26" stroke-width="0.5"/>
+<line x1="267.5" y1="129.5" x2="262.5" y2="91.9" stroke="#7d5e26" stroke-width="0.5"/>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="292.0" y="113.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">XII</text>
+<text x="292.0" y="113.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">XII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="345.6" y="120.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">I</text>
+<text x="345.6" y="120.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">I</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="395.5" y="141.0" font-size="12.0" fill="#f4eedd" text-anchor="middle">II</text>
+<text x="395.5" y="141.0" font-size="12.0" fill="#1f1c14" text-anchor="middle">II</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="438.4" y="173.9" font-size="12.0" fill="#f4eedd" text-anchor="middle">III</text>
+<text x="438.4" y="173.9" font-size="12.0" fill="#1f1c14" text-anchor="middle">III</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="471.3" y="216.8" font-size="12.0" fill="#f4eedd" text-anchor="middle">IV</text>
+<text x="471.3" y="216.8" font-size="12.0" fill="#1f1c14" text-anchor="middle">IV</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="492.0" y="266.7" font-size="12.0" fill="#f4eedd" text-anchor="middle">V</text>
+<text x="492.0" y="266.7" font-size="12.0" fill="#1f1c14" text-anchor="middle">V</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="499.0" y="320.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">VI</text>
+<text x="499.0" y="320.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">VI</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="492.0" y="373.9" font-size="12.0" fill="#f4eedd" text-anchor="middle">VII</text>
+<text x="492.0" y="373.9" font-size="12.0" fill="#1f1c14" text-anchor="middle">VII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="471.3" y="423.8" font-size="12.0" fill="#f4eedd" text-anchor="middle">VIII</text>
+<text x="471.3" y="423.8" font-size="12.0" fill="#1f1c14" text-anchor="middle">VIII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="438.4" y="466.7" font-size="12.0" fill="#f4eedd" text-anchor="middle">IX</text>
+<text x="438.4" y="466.7" font-size="12.0" fill="#1f1c14" text-anchor="middle">IX</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="395.5" y="499.6" font-size="12.0" fill="#f4eedd" text-anchor="middle">X</text>
+<text x="395.5" y="499.6" font-size="12.0" fill="#1f1c14" text-anchor="middle">X</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="345.6" y="520.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">XI</text>
+<text x="345.6" y="520.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">XI</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="292.0" y="527.4" font-size="12.0" fill="#f4eedd" text-anchor="middle">XII</text>
+<text x="292.0" y="527.4" font-size="12.0" fill="#1f1c14" text-anchor="middle">XII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="238.4" y="520.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">I</text>
+<text x="238.4" y="520.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">I</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="188.5" y="499.6" font-size="12.0" fill="#f4eedd" text-anchor="middle">II</text>
+<text x="188.5" y="499.6" font-size="12.0" fill="#1f1c14" text-anchor="middle">II</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="145.6" y="466.7" font-size="12.0" fill="#f4eedd" text-anchor="middle">III</text>
+<text x="145.6" y="466.7" font-size="12.0" fill="#1f1c14" text-anchor="middle">III</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="112.7" y="423.8" font-size="12.0" fill="#f4eedd" text-anchor="middle">IV</text>
+<text x="112.7" y="423.8" font-size="12.0" fill="#1f1c14" text-anchor="middle">IV</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="92.0" y="373.9" font-size="12.0" fill="#f4eedd" text-anchor="middle">V</text>
+<text x="92.0" y="373.9" font-size="12.0" fill="#1f1c14" text-anchor="middle">V</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="85.0" y="320.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">VI</text>
+<text x="85.0" y="320.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">VI</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="92.0" y="266.7" font-size="12.0" fill="#f4eedd" text-anchor="middle">VII</text>
+<text x="92.0" y="266.7" font-size="12.0" fill="#1f1c14" text-anchor="middle">VII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="112.7" y="216.8" font-size="12.0" fill="#f4eedd" text-anchor="middle">VIII</text>
+<text x="112.7" y="216.8" font-size="12.0" fill="#1f1c14" text-anchor="middle">VIII</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="145.6" y="173.9" font-size="12.0" fill="#f4eedd" text-anchor="middle">IX</text>
+<text x="145.6" y="173.9" font-size="12.0" fill="#1f1c14" text-anchor="middle">IX</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="188.5" y="141.0" font-size="12.0" fill="#f4eedd" text-anchor="middle">X</text>
+<text x="188.5" y="141.0" font-size="12.0" fill="#1f1c14" text-anchor="middle">X</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="238.4" y="120.3" font-size="12.0" fill="#f4eedd" text-anchor="middle">XI</text>
+<text x="238.4" y="120.3" font-size="12.0" fill="#1f1c14" text-anchor="middle">XI</text>
+<circle cx="292" cy="316" r="226.0" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<circle cx="292" cy="316" r="188.1" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<circle cx="292" cy="316" r="187.0" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<circle cx="292" cy="316" r="118.3" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<text x="572" y="104" font-size="12.5" fill="#1f1c14" font-style="italic">Od okraje ke středu</text>
+<circle cx="580" cy="124.0" r="8.5" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<text x="580" y="128.0" font-size="10" fill="#7d5e26" text-anchor="middle">1</text>
+<text x="596" y="127.0" font-size="11.5" fill="#1f1c14">číslice I–XII (dvakrát)</text>
+<text x="596" y="140.0" font-size="9.5" fill="#6b6253">pevný · ⌀ 1490 / 1240 mm</text>
+<circle cx="580" cy="162.0" r="8.5" fill="none" stroke="#7d5e26" stroke-width="0.9"/>
+<text x="580" y="166.0" font-size="10" fill="#7d5e26" text-anchor="middle">2</text>
+<text x="596" y="165.0" font-size="11.5" fill="#1f1c14">nápisy: 40 míst na Zemi (jménem jen Olomouc)</text>
+<text x="596" y="178.0" font-size="9.5" fill="#6b6253">poháněný strojem · ⌀ 1233 / 780 mm</text>
+<text x="910" y="544" font-size="10" fill="#6b6253" text-anchor="end" font-style="italic">horonotace · vrstva D (číselník)</text>
+</svg>

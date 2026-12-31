@@ -1,0 +1,118 @@
+# Holub 1881, Tab. VIII: pravý sluneční čas, východ a západ Slunce.
+# Soukolí časové rovnice obíhá na rameni P: hřídele s `unasec: h-p` mají periodu a smysl vůči rameni.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Pravý sluneční čas (návrh, Tab. VIII)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [pravy-cas, casova-rovnice, vychod-zapad-slunce]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. VIII a XIV obr. 1"
+
+stroj:
+  ustroji:
+    - { id: rovnice, typ: komplikace, pohon: odvozeny, nazev: "Časová rovnice (na rameni P)" }
+    - { id: slunce,  typ: ukazovaci,  pohon: odvozeny, nazev: "Minuty a Slunce" }
+    - { id: clony,   typ: komplikace, pohon: odvozeny, nazev: "Východ a západ Slunce" }
+
+  prvky:
+    - { id: vstup,     typ: vstup, ustroji: rovnice, odkud: { soubor: 02-velky-stroj.yaml, prvek: spojka-ar }, jistota: odvozeno, pozn: "1 ot./h od velkého stroje; cesta od jeho vývodu na listech není" }
+    - { id: rameno-p,  typ: rameno, ustroji: rovnice, jistota: dolozeno, doklad: "výkres", pozn: "rameno P, 1 ot./h, nese časovou rovnici" }
+    - { id: e-30-pevny, typ: pastorek, ustroji: rovnice, zuby: 30, roztecny_prumer: 128.8, jistota: dolozeno, doklad: "výkres", pozn: "pevný, neotáčí se; kola na rameni ho obíhají" }
+    - { id: e-30,      typ: kolo, role: vlozene, ustroji: rovnice, zuby: 30, roztecny_prumer: 128.8, jistota: dolozeno, doklad: "výkres", pozn: "kolo a" }
+    - { id: e-90-b,    typ: kolo, ustroji: rovnice, zuby: 90, roztecny_prumer: 386.3, jistota: dolozeno, doklad: "výkres", pozn: "kolo b" }
+    - { id: e-15,      typ: pastorek, ustroji: rovnice, zuby: 15, roztecny_prumer: 62.9, jistota: dolozeno, doklad: "výkres" }
+    - { id: e-90-c,    typ: kolo, ustroji: rovnice, zuby: 90, roztecny_prumer: 377.4, jistota: dolozeno, doklad: "výkres", pozn: "kolo c" }
+    - { id: e-20-a,    typ: kolo, ozubeni: kuzelove, ustroji: rovnice, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres" }
+    - { id: e-20-b,    typ: kolo, ozubeni: kuzelove, ustroji: rovnice, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres" }
+    - { id: e-sroub,   typ: sroub-bez-konce, chody: 1, ustroji: rovnice, roztecny_prumer: 93, jistota: dolozeno, doklad: "výkres", pozn: "jednochodý" }
+    - { id: e-487,     typ: kolo, ozubeni: snekove, role: kalendar, ustroji: rovnice, zuby: 487, roztecny_prumer: 990, jistota: dolozeno, doklad: "výkres", pozn: "roční kolo d: 487 × 18 h = 365,25 dne" }
+    - { id: e-vacka,   typ: vacka, druh: casova-rovnice, ustroji: rovnice, jistota: dolozeno, doklad: "výkres", pozn: "vačka e. Na listu dává ±7,6 min, skutečná časová rovnice potřebuje −14,3 až +16,4 min." }
+    - { id: e-h,       typ: segment, ustroji: rovnice, zuby: 120, roztecny_prumer: 581.4, jistota: dolozeno, doklad: "výkres", pozn: "ozubený segment páky h; jen kývá" }
+    - { id: e-g,       typ: segment, ustroji: rovnice, zuby: 60, roztecny_prumer: 290.7, jistota: dolozeno, doklad: "výkres", pozn: "segment g na minutové hřídeli; kývá proti rameni P, převod 2 : 1" }
+
+    - { id: s-f,       typ: kolo, role: minutove, ustroji: slunce, zuby: 120, roztecny_prumer: 518.7, jistota: dolozeno, doklad: "výkres", pozn: "kolo f" }
+    - { id: s-f1,      typ: kolo, ustroji: slunce, zuby: 120, roztecny_prumer: 518.7, jistota: dolozeno, doklad: "výkres", pozn: "kolo f1; jedno číslo na obr. 1 zní 180" }
+    - { id: s-15,      typ: pastorek, ustroji: slunce, zuby: 15, roztecny_prumer: 41.5, jistota: dolozeno, doklad: "výkres" }
+    - { id: s-360,     typ: kolo, role: slunce, ustroji: slunce, zuby: 360, roztecny_prumer: 995.8, jistota: dolozeno, doklad: "výkres", pozn: "kolo h na trubce e" }
+    - { id: r-minut,   typ: rucka, ukazuje: "minuty pravého času", ustroji: slunce, delka: 335 }
+    - { id: r-slunce,  typ: indikace, druh: slunce, ukazuje: "Slunce na 24hodinovém prstenci", ustroji: slunce, delka: 552 }
+
+    - { id: v-180-f,   typ: kolo, ustroji: clony, zuby: 180, roztecny_prumer: 515.5, jistota: dolozeno, doklad: "výkres", pozn: "kolo f na trubce e" }
+    - { id: v-180-g,   typ: kolo, ustroji: clony, zuby: 180, roztecny_prumer: 515.5, jistota: dolozeno, doklad: "výkres", pozn: "kolo g, 1 ot./24 h" }
+    - { id: v-20-a,    typ: kolo, ozubeni: kuzelove, ustroji: clony, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres" }
+    - { id: v-20-b,    typ: kolo, ozubeni: kuzelove, ustroji: clony, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres" }
+    - { id: v-sroub,   typ: sroub-bez-konce, chody: 1, ustroji: clony, roztecny_prumer: 90, jistota: dolozeno, doklad: "výkres", pozn: "jednochodý" }
+    - { id: v-365,     typ: kolo, ozubeni: snekove, role: kalendar, ustroji: clony, zuby: 365, roztecny_prumer: 980, jistota: dolozeno, doklad: "výkres", pozn: "roční kolo o, 1 ot./365 dní" }
+    - { id: v-vystrednik, typ: vacka, druh: vystrednik, ustroji: clony, jistota: dolozeno, doklad: "výkres", pozn: "výstředník na kole o" }
+    - { id: v-k,       typ: segment, ustroji: clony, zuby: 360, roztecny_prumer: 1361.2, jistota: dolozeno, doklad: "výkres", pozn: "páka K, segmenty o 360 zubech na celý kruh" }
+    - { id: v-180-d,   typ: segment, ustroji: clony, zuby: 180, roztecny_prumer: 680.6, jistota: dolozeno, doklad: "výkres", pozn: "segment na trubce d" }
+    - { id: v-i,       typ: pastorek, role: vlozene, ustroji: clony, zuby: 30, roztecny_prumer: 113.4, jistota: dolozeno, doklad: "výkres", pozn: "kolo i obrací smysl" }
+    - { id: v-180-c,   typ: segment, ustroji: clony, zuby: 180, roztecny_prumer: 680.6, jistota: dolozeno, doklad: "výkres", pozn: "segment na trubce c" }
+    - { id: clona-d,   typ: indikace, druh: vychod-zapad, ukazuje: "clona: východ Slunce", ustroji: clony, jistota: predpoklad, pozn: "která z clon je východ a která západ, list neříká" }
+    - { id: clona-c,   typ: indikace, druh: vychod-zapad, ukazuje: "clona: západ Slunce", ustroji: clony }
+
+    - id: cifernik
+      typ: cifernik
+      ustroji: slunce
+      sablona: prstence
+      vnejsi_prumer: 1490
+      jistota: dolozeno
+      doklad: "výkres"
+      pozn: "Tab. XIV obr. 1: poledne nahoře"
+      prstence:
+        - { druh: hodiny, vnejsi: 1490, vnitrni: 1120, pohyb: pevny, cislice: arabske, pocet: 12, opakovani: 2, nahore: "12" }
+        - { druh: ukazatel, prvek: r-slunce, nosic: r-slunce, pohyb: hnany, znak: slunce, delka: 552 }
+        - { druh: minuty, vnejsi: 800, vnitrni: 640, pohyb: pevny, pocet: 60, cislovani: 5 }
+        - { druh: rucka, prvek: r-minut, nosic: r-minut, pohyb: hnany, delka: 335 }
+
+  hridele:
+    - { id: h-p,  osa: stred, nese: [vstup, rameno-p], perioda: "1 h", smysl: proti-smeru, poloha: [0.0, 0.0] }
+    - { id: h-pevna, osa: stred, nese: [e-30-pevny], pohyb: pevny, poloha: [0.0, 0.0] }
+    - { id: h-ea, unasec: h-p, nese: [e-30], perioda: "1 h", poloha: [88.0, 94.0] }
+    - { id: h-eb, unasec: h-p, nese: [e-90-b, e-15], perioda: "3 h", poloha: [-30.5, 322.7] }
+    - { id: h-ec, unasec: h-p, nese: [e-90-c, e-20-a], perioda: "18 h", poloha: [-54.4, 541.5] }
+    - { id: h-es, unasec: h-p, nese: [e-20-b, e-sroub], perioda: "18 h", smer: rovnobezna, azimut: 0, poloha: [-54.4, 541.5] }
+    - { id: h-ed, osa: stred, unasec: h-p, nese: [e-487, e-vacka], perioda: "8766 h", smysl: po-smeru, jistota: predpoklad, doklad: "CAD model; smysl závitu šroubu list neurčuje", poloha: [0.0, 0.0] }
+    - { id: h-eh, unasec: h-p, nese: [e-h], pohyb: kyvavy, poloha: [0.0, -436.0] }
+    - { id: h-a,  osa: stred, nese: [e-g, s-f], perioda: "1 h pravého času", smysl: proti-smeru, poloha: [0.0, 0.0], pozn: "minutová hřídel a = rameno P + časová rovnice" }
+    - { id: h-f1, nese: [s-f1, s-15], perioda: "1 h", poloha: [451.3, -255.7] }
+    - { id: h-e,  osa: stred, nese: [s-360, v-180-f], perioda: "24 h", poloha: [0.0, 0.0], pozn: "trubka e" }
+    - { id: h-g,  nese: [v-180-g, v-20-a], perioda: "24 h", poloha: [-449.1, -253.1] }
+    - { id: h-vs, nese: [v-20-b, v-sroub], perioda: "24 h", smer: rovnobezna, azimut: 243, poloha: [-449.1, -253.1] }
+    - { id: h-o,  nese: [v-365, v-vystrednik], perioda: "365 d", poloha: [0.0, -549.9] }
+    - { id: h-k,  nese: [v-k], pohyb: kyvavy, poloha: [345.3, -960.8] }
+    - { id: h-i,  nese: [v-i], pohyb: kyvavy, poloha: [-110.7, -381.3] }
+    - { id: h-d,  osa: stred, nese: [v-180-d], pohyb: kyvavy, poloha: [0.0, 0.0], pozn: "trubka d" }
+    - { id: h-c,  osa: stred, nese: [v-180-c], pohyb: kyvavy, poloha: [0.0, 0.0], pozn: "trubka c" }
+
+  vazby:
+    - { typ: tok, z: vstup, do: rameno-p }
+    - { typ: zaber, z: e-30-pevny, do: e-30 }
+    - { typ: zaber, z: e-30, do: e-90-b }
+    - { typ: zaber, z: e-15, do: e-90-c }
+    - { typ: zaber, z: e-20-a, do: e-20-b, uhel: 90 }
+    - { typ: zaber, z: e-sroub, do: e-487, uhel: 90 }
+    - { typ: pohani, z: e-vacka, do: e-h }
+    - { typ: zaber, z: e-h, do: e-g }
+    - { typ: zaber, z: s-f, do: s-f1 }
+    - { typ: zaber, z: s-15, do: s-360 }
+    - { typ: pohani, z: s-f, do: r-minut }
+    - { typ: pohani, z: s-360, do: r-slunce }
+    - { typ: zaber, z: v-180-f, do: v-180-g }
+    - { typ: zaber, z: v-20-a, do: v-20-b, uhel: 90 }
+    - { typ: zaber, z: v-sroub, do: v-365, uhel: 90 }
+    - { typ: pohani, z: v-vystrednik, do: v-k }
+    - { typ: zaber, z: v-k, do: v-180-d }
+    - { typ: zaber, z: v-k, do: v-i }
+    - { typ: zaber, z: v-i, do: v-180-c }
+    - { typ: pohani, z: v-180-d, do: clona-d }
+    - { typ: pohani, z: v-180-c, do: clona-c }
+
+  konstrukce: { typ: desky, pohled: zezadu, pozn: "polohy jako na obr. 3 (pohled zevnitř); obr. 1 je zepředu, tedy zrcadlově" }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. VIII a XIV. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

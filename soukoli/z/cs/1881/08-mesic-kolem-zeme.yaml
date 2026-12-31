@@ -1,0 +1,83 @@
+# Holub 1881, Tab. X: oběh Měsíce kolem Země. Výpočet podle popisu na listu od faráře Schwarze.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Oběh Měsíce kolem Země (návrh, Tab. X)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [obeh-mesice, faze-mesice]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. X a XIV obr. 4"
+
+stroj:
+  ustroji:
+    - { id: lun,   typ: ukazovaci, pohon: odvozeny, nazev: "Soukolí lunace" }
+    - { id: mes,   typ: komplikace, pohon: odvozeny, nazev: "Natáčení Měsíce (na rameni)" }
+    - { id: vyvod, typ: komplikace, pohon: odvozeny, nazev: "Vývod k měsíčnímu ciferníku" }
+
+  prvky:
+    - { id: vstup,    typ: vstup, ustroji: lun, jistota: chybi, pozn: "1 ot./den; odkud pohyb přichází, na listu není" }
+    - { id: p-36,     typ: pastorek, ustroji: lun, zuby: 36, roztecny_prumer: 97.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-180-i,  typ: kolo, ustroji: lun, zuby: 180, roztecny_prumer: 485.5, jistota: dolozeno, doklad: "výkres", pozn: "kolo I" }
+    - { id: p-30,     typ: pastorek, ustroji: lun, zuby: 30, roztecny_prumer: 83.0, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-180-l,  typ: kolo, ustroji: lun, zuby: 180, roztecny_prumer: 498.1, jistota: dolozeno, doklad: "výkres", pozn: "kolo L" }
+    - { id: k-128,    typ: kolo, ustroji: lun, zuby: 128, roztecny_prumer: 397.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-60,     typ: kolo, role: vlozene, ustroji: lun, zuby: 60, roztecny_prumer: 186.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-126,    typ: kolo, role: mesic, ustroji: lun, zuby: 126, roztecny_prumer: 391.5, jistota: dolozeno, doklad: "výkres", pozn: "na trubce ramene Měsíce" }
+    - { id: zeme,     typ: indikace, druh: tellurium, ukazuje: "Země (1 ot./den)", ustroji: lun }
+    - { id: mesic-rameno, typ: indikace, druh: lunace, ukazuje: "Měsíc na rameni (oběh proti Slunci)", cil: "29,530589 d (synodický měsíc)", ustroji: lun, delka: 471 }
+
+    - { id: m-60-pevne, typ: kolo, ozubeni: kuzelove, ustroji: mes, zuby: 60, roztecny_prumer: 200, jistota: dolozeno, doklad: "výkres", pozn: "pevné kuželové kolo, neotáčí se" }
+    - { id: m-60,     typ: kolo, ozubeni: kuzelove, ustroji: mes, zuby: 60, roztecny_prumer: 200, jistota: dolozeno, doklad: "výkres", pozn: "kuželové na hřídeli v rameni" }
+    - { id: m-20-a,   typ: kolo, ozubeni: kuzelove, ustroji: mes, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres" }
+    - { id: m-20-b,   typ: kolo, ozubeni: kuzelove, ustroji: mes, zuby: 20, roztecny_prumer: 75, jistota: dolozeno, doklad: "výkres", pozn: "kuželové u koule Měsíce" }
+    - { id: koule,    typ: indikace, druh: faze-mesice, ukazuje: "osvětlená polovina Měsíce", ustroji: mes, pozn: "obrací se k Slunci nahoře" }
+
+    - { id: v-180-a,  typ: kolo, ozubeni: kuzelove, ustroji: vyvod, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres", pozn: "kuželové na trubce ramene" }
+    - { id: v-180-b,  typ: kolo, ozubeni: kuzelove, ustroji: vyvod, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres", pozn: "kuželové na svislé hřídeli" }
+    - { id: vystup,   typ: vystup, ustroji: vyvod, ukazuje: "měsíční ciferník (Tab. XI)", kam: { soubor: 09-mesicni-cifernik.yaml, prvek: vstup }, jistota: dolozeno, doklad: "výkres", pozn: "svislá hřídel k Tab. XI" }
+
+    - id: cifernik
+      typ: cifernik
+      ustroji: lun
+      sablona: prstence
+      vnejsi_prumer: 1490
+      jistota: dolozeno
+      doklad: "výkres"
+      pozn: "Tab. XIV obr. 4: Slunce stojí nahoře, Měsíc obíhá proti směru hodinových ruček"
+      prstence:
+        - { druh: napis, vnejsi: 1490, vnitrni: 1080, pohyb: pevny, texty: { slunce: "Slunce (pevné, nahoře)" } }
+        - { druh: ukazatel, prvek: mesic-rameno, nosic: mesic-rameno, pohyb: hnany, znak: mesic, delka: 471 }
+        - { druh: napis, prvek: zeme, nosic: zeme, pohyb: hnany, vnejsi: 268, vnitrni: 238, texty: { zeme: "Země (glóbus)" } }
+
+  hridele:
+    - { id: h-v,  osa: stred, nese: [vstup, p-36], perioda: "1 d", smysl: po-smeru, poloha: [0.0, 0.0], pozn: "nese i glóbus Země" }
+    - { id: h-i,  nese: [k-180-i, p-30], perioda: "5 d", poloha: [-138.0, -256.5] }
+    - { id: h-l,  nese: [k-180-l, k-128], perioda: "30 d", poloha: [0.0, -512.2] }
+    - { id: h-w,  nese: [k-60], perioda: "14,0625 d", poloha: [137.1, -254.4] }
+    - { id: h-r,  osa: stred, nese: [k-126, v-180-a], perioda: "29,53125 d", poloha: [0.0, 0.0], pozn: "trubka ramene Měsíce" }
+    - { id: h-pevna, osa: stred, nese: [m-60-pevne], pohyb: pevny, poloha: [0.0, 0.0] }
+    - { id: h-m1, unasec: h-r, nese: [m-60, m-20-a], perioda: "29,53125 d", smer: rovnobezna, azimut: 90, poloha: [0.0, 294.0] }
+    - { id: h-m2, unasec: h-r, nese: [m-20-b], perioda: "29,53125 d", smysl: proti-smeru, poloha: [0.0, 470.8] }
+    - { id: h-u,  nese: [v-180-b, vystup], perioda: "29,53125 d", smer: rovnobezna, azimut: 90, poloha: [0.0, 212.5] }
+
+  vazby:
+    - { typ: tok, z: vstup, do: p-36 }
+    - { typ: zaber, z: p-36, do: k-180-i }
+    - { typ: zaber, z: p-30, do: k-180-l }
+    - { typ: zaber, z: k-128, do: k-60 }
+    - { typ: zaber, z: k-60, do: k-126 }
+    - { typ: pohani, z: p-36, do: zeme }
+    - { typ: pohani, z: k-126, do: mesic-rameno }
+    - { typ: zaber, z: m-60-pevne, do: m-60, uhel: 90 }
+    - { typ: zaber, z: m-20-a, do: m-20-b, uhel: 90 }
+    - { typ: pohani, z: m-20-b, do: koule }
+    - { typ: zaber, z: v-180-a, do: v-180-b, uhel: 90 }
+    - { typ: pohani, z: v-180-b, do: vystup }
+
+  konstrukce: { typ: desky, pohled: zezadu, pozn: "polohy jako na obr. 1 (na listu „innere Ansicht“)" }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. X a XIV. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

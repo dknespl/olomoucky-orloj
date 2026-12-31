@@ -1,0 +1,68 @@
+<svg viewBox="0 0 552 684" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,'Times New Roman',serif" role="img">
+<title>Zvonkohra (návrh, Tab. VII)</title>
+<rect width="552" height="684" fill="#f4eedd"/>
+<line x1="193.2" y1="354.0" x2="276.0" y2="354.0" stroke="#8a8170" stroke-width="0.6" stroke-dasharray="2 3"/>
+<line x1="276.0" y1="354.0" x2="400.4" y2="354.0" stroke="#8a8170" stroke-width="0.6" stroke-dasharray="2 3"/>
+<line x1="400.4" y1="354.0" x2="453.0" y2="354.0" stroke="#8a8170" stroke-width="0.6" stroke-dasharray="2 3"/>
+<path d="M271.0,354.0 h10 M276.0,349.0 v10" stroke="#8a8170" stroke-width="0.6"/>
+<circle cx="276.0" cy="354.0" r="106.7" fill="none" stroke="#2f6b6b" stroke-width="1.5"/>
+<circle cx="276.0" cy="354.0" r="62.1" fill="none" stroke="#2f6b6b" stroke-width="1.5"/>
+<circle cx="400.4" cy="354.0" r="43.8" fill="none" stroke="#2f6b6b" stroke-width="1.5"/>
+<circle cx="453.0" cy="354.0" r="42.8" fill="none" stroke="#2f6b6b" stroke-width="1.5"/>
+<circle cx="193.2" cy="354.0" r="20.7" fill="#2f6b6b" fill-opacity="0.18" stroke="#2f6b6b" stroke-width="1.3"/>
+<circle cx="400.4" cy="354.0" r="17.8" fill="#2f6b6b" fill-opacity="0.18" stroke="#2f6b6b" stroke-width="1.3"/>
+<circle cx="453.0" cy="354.0" r="8.8" fill="#2f6b6b" fill-opacity="0.18" stroke="#2f6b6b" stroke-width="1.3"/>
+<path d="M510.7,355.0 L510.7,353.0 L495.8,353.0 L495.8,355.0 z" fill="#2f6b6b" fill-opacity="0.05" stroke="#2f6b6b" stroke-width="1.4"/>
+<circle cx="276.0" cy="277.2" r="2.6" fill="#2f6b6b"/>
+<circle cx="213.9" cy="354.0" r="2.6" fill="#f4eedd" stroke="#9a3b2e" stroke-width="1.2"/>
+<circle cx="382.7" cy="354.0" r="2.6" fill="#f4eedd" stroke="#9a3b2e" stroke-width="1.2"/>
+<circle cx="444.2" cy="354.0" r="2.6" fill="#f4eedd" stroke="#9a3b2e" stroke-width="1.2"/>
+<circle cx="503.2" cy="354.0" r="2.6" fill="#f4eedd" stroke="#9a3b2e" stroke-width="1.2"/>
+<circle cx="276.0" cy="354.0" r="2.1" fill="#1f1c14"/>
+<circle cx="193.2" cy="354.0" r="2.1" fill="#1f1c14"/>
+<circle cx="400.4" cy="354.0" r="2.1" fill="#1f1c14"/>
+<circle cx="453.0" cy="354.0" r="2.1" fill="#1f1c14"/>
+<line x1="213.6" y1="350.3" x2="227.6" y2="347.7" stroke="#2f6b6b" stroke-width="0.7"/>
+<path d="M44,600.0 v8 M44,604.0 h8.8 M52.8,600.0 v8" fill="none" stroke="#1f1c14" stroke-width="1.1"/>
+<circle cx="45" cy="630.0" r="5" fill="none" stroke="#2f6b6b" stroke-width="1.4"/>
+<circle cx="127.80000000000001" cy="630.0" r="2.6" fill="#f4eedd" stroke="#9a3b2e" stroke-width="1.2"/>
+<circle cx="219.8" cy="630.0" r="2.6" fill="#1f1c14"/><circle cx="228.8" cy="630.0" r="2.6" fill="#1f1c14"/>
+<line x1="40" y1="647.0" x2="58" y2="647.0" stroke="#1f1c14" stroke-width="1.1" stroke-dasharray="8 2 1 2"/>
+<rect x="46" y="641.0" width="5" height="12" fill="none" stroke="#1f1c14" stroke-width="1"/>
+<text x="42.0" y="104" font-size="13.5" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="7.43" stroke-linejoin="round">Mezi deskami</text>
+<text x="42.0" y="104" font-size="13.5" text-anchor="start"  fill="#1f1c14">Mezi deskami</text>
+<text x="466.8" y="357.9" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">12</text>
+<text x="466.8" y="357.9" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">12</text>
+<text x="423.2" y="357.9" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">20</text>
+<text x="423.2" y="357.9" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">20</text>
+<text x="229.6" y="344.6" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">20</text>
+<text x="229.6" y="344.6" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">20</text>
+<text x="493.5" y="328.7" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">60</text>
+<text x="493.5" y="328.7" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">60</text>
+<text x="441.8" y="328.2" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">60</text>
+<text x="441.8" y="328.2" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">60</text>
+<text x="314.5" y="299.1" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">60</text>
+<text x="314.5" y="299.1" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">60</text>
+<text x="280.3" y="272.3" font-size="9.5" text-anchor="middle"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.23" stroke-linejoin="round">kolík</text>
+<text x="280.3" y="272.3" font-size="9.5" text-anchor="middle"  fill="#2f6b6b">kolík</text>
+<text x="340.1" y="262.5" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">120</text>
+<text x="340.1" y="262.5" font-size="11" text-anchor="start" font-style="italic" fill="#2f6b6b">120</text>
+<text x="60.8" y="608.0" font-size="10.5" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round">20 mm</text>
+<text x="60.8" y="608.0" font-size="10.5" text-anchor="start"  fill="#8a8170">20 mm</text>
+<text x="40" y="40" font-size="17" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="9.35" stroke-linejoin="round">Zvonkohra (návrh, Tab. VII) <tspan font-size="12" fill="#8a8170">— čelní pohled</tspan></text>
+<text x="40" y="40" font-size="17" text-anchor="start"  fill="#1f1c14">Zvonkohra (návrh, Tab. VII) <tspan font-size="12" fill="#8a8170">— čelní pohled</tspan></text>
+<text x="40" y="58" font-size="11" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">kola = roztečné kružnice ve skutečných průměrech (mm) · záběr = dotyk kružnic</text>
+<text x="40" y="58" font-size="11" text-anchor="start"  fill="#8a8170">kola = roztečné kružnice ve skutečných průměrech (mm) · záběr = dotyk kružnic</text>
+<text x="40" y="74" font-size="11" text-anchor="start" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round">pohled od ciferníku (zepředu)</text>
+<text x="40" y="74" font-size="11" text-anchor="start" font-style="italic" fill="#8a8170">pohled od ciferníku (zepředu)</text>
+<text x="55" y="634.0" font-size="10" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round">Zvonkohra</text>
+<text x="55" y="634.0" font-size="10" text-anchor="start"  fill="#8a8170">Zvonkohra</text>
+<text x="143.8" y="634.0" font-size="10" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round">Bod záběru</text>
+<text x="143.8" y="634.0" font-size="10" text-anchor="start"  fill="#8a8170">Bod záběru</text>
+<text x="239.8" y="634.0" font-size="10" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round">Kolíky</text>
+<text x="239.8" y="634.0" font-size="10" text-anchor="start"  fill="#8a8170">Kolíky</text>
+<text x="64" y="651.0" font-size="10" text-anchor="start"  aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round">Hřídel rovnoběžná s deskami (kola z boku)</text>
+<text x="64" y="651.0" font-size="10" text-anchor="start"  fill="#8a8170">Hřídel rovnoběžná s deskami (kola z boku)</text>
+<text x="512" y="672" font-size="10" text-anchor="end" font-style="italic" aria-hidden="true" fill="#f4eedd" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round">horonotace · vrstva E</text>
+<text x="512" y="672" font-size="10" text-anchor="end" font-style="italic" fill="#8a8170">horonotace · vrstva E</text>
+</svg>

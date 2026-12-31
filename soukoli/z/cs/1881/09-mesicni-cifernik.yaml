@@ -1,0 +1,51 @@
+# Holub 1881, Tab. XI: ciferník stáří Měsíce s koulí fáze.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Měsíční ciferník (návrh, Tab. XI)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [stari-mesice, faze-mesice]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. XI"
+
+stroj:
+  ustroji:
+    - { id: stari, typ: ukazovaci, pohon: odvozeny, nazev: "Stáří Měsíce" }
+    - { id: faze,  typ: komplikace, pohon: odvozeny, nazev: "Fáze" }
+  prvky:
+    - { id: vstup,   typ: vstup, ustroji: stari, odkud: { soubor: 08-mesic-kolem-zeme.yaml, prvek: vystup }, jistota: dolozeno, doklad: "výkres", pozn: "svislá hřídel z Tab. X, 1 ot. za lunaci" }
+    - { id: k-180-s, typ: kolo, ozubeni: kuzelove, ustroji: stari, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-180-r, typ: kolo, ozubeni: kuzelove, ustroji: stari, zuby: 180, roztecny_prumer: 500, jistota: dolozeno, doklad: "výkres", pozn: "kuželové na hřídeli ručky" }
+    - { id: rucka,   typ: rucka, ukazuje: "stáří Měsíce a elongace", ustroji: stari, delka: 474 }
+    - { id: k-180-h, typ: kolo, ustroji: faze, zuby: 180, roztecny_prumer: 494, jistota: dolozeno, doklad: "výkres", pozn: "na horním konci svislé hřídele" }
+    - { id: k-60,    typ: kolo, role: vlozene, ustroji: faze, zuby: 60, roztecny_prumer: 165, jistota: dolozeno, doklad: "výkres" }
+    - { id: venec,   typ: kolo, ustroji: faze, zuby: 180, roztecny_prumer: 494, jistota: dolozeno, doklad: "výkres", pozn: "věnec kolem koule Měsíce, zuby ven" }
+    - { id: koule,   typ: indikace, druh: faze-mesice, ukazuje: "fáze Měsíce (koule, půl zlatá, půl černá)", ustroji: faze }
+    - id: cifernik
+      typ: cifernik
+      ustroji: stari
+      sablona: prstence
+      vnejsi_prumer: 1490
+      prstence:
+        - { druh: lunace, prvek: rucka, vnejsi: 1484, vnitrni: 1330, pohyb: pevny }
+        - { druh: napis, vnejsi: 1330, vnitrni: 1210, pohyb: pevny, texty: { elongace: "elongace 0–360°" } }
+        - { druh: rucka, prvek: rucka, nosic: rucka, pohyb: hnany, delka: 474 }
+  hridele:
+    - { id: h-s, nese: [vstup, k-180-s, k-180-h], perioda: "29,53125 d", smer: rovnobezna, azimut: 90, poloha: [0.0, -225.2] }
+    - { id: h-r, nese: [k-180-r], perioda: "29,53125 d", smysl: po-smeru, poloha: [0.0, 0.0] }
+    - { id: h-w, nese: [k-60], perioda: "9,84375 d", smer: rovnobezna, azimut: 90 }
+    - { id: h-k, nese: [venec], perioda: "29,53125 d", smer: rovnobezna, azimut: 90, pozn: "svislá osa koule" }
+  vazby:
+    - { typ: tok, z: vstup, do: k-180-s }
+    - { typ: zaber, z: k-180-s, do: k-180-r, uhel: 90 }
+    - { typ: pohani, z: k-180-r, do: rucka }
+    - { typ: zaber, z: k-180-h, do: k-60 }
+    - { typ: zaber, z: k-60, do: venec }
+    - { typ: pohani, z: venec, do: koule }
+  konstrukce: { typ: desky, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. XI. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

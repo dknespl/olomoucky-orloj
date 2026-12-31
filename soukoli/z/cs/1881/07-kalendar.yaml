@@ -1,0 +1,97 @@
+# Holub 1881, Tab. IX: kalendářní ciferník. Tři samostatné strojky se závažím, každý skočí po svém dílku.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Kalendářní ciferník (návrh, Tab. IX)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [kalendar, den-v-tydnu, pohyblive-svatky]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. IX a XIV obr. 5"
+
+stroj:
+  ustroji:
+    - { id: rok,    typ: komplikace, pohon: vlastni, nazev: "B: den v roce" }
+    - { id: tyden,  typ: komplikace, pohon: vlastni, nazev: "A: den v týdnu" }
+    - { id: svatky, typ: komplikace, pohon: vlastni, nazev: "D: pohyblivé svátky" }
+
+  prvky:
+    - { id: zavazi-b,  typ: zavazi, ustroji: rok }
+    - { id: buben-b,   typ: buben, ustroji: rok, jistota: dolozeno, doklad: "výkres", pozn: "kladka označená 12" }
+    - { id: b-120,     typ: kolo, role: hlavni, ustroji: rok, zuby: 120, roztecny_prumer: 236.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-30,      typ: pastorek, ustroji: rok, zuby: 30, roztecny_prumer: 80.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-366,     typ: kolo, role: kalendar, ustroji: rok, zuby: 366, roztecny_prumer: 980.8, jistota: dolozeno, doklad: "výkres", pozn: "na trubce c; jeden zub = jeden den" }
+    - { id: b-12,      typ: pastorek, ustroji: rok, zuby: 12, roztecny_prumer: 23.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-30k,     typ: kolo, ustroji: rok, zuby: 30, roztecny_prumer: 55.6, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-10,      typ: pastorek, ustroji: rok, zuby: 10, roztecny_prumer: 18.5, jistota: dolozeno, doklad: "výkres", pozn: "1 ot. na den" }
+    - { id: bv,        typ: vetrnik, ustroji: rok }
+    - { id: zavora-b,  typ: zaverna-paka, ustroji: rok, jistota: dolozeno, doklad: "výkres", pozn: "spojená drátem se závorou A" }
+    - { id: i-rok,     typ: indikace, druh: kalendar, ukazuje: "den v roce (366 dílků)", ustroji: rok }
+
+    - { id: zavazi-a,  typ: zavazi, ustroji: tyden }
+    - { id: buben-a,   typ: buben, ustroji: tyden, jistota: dolozeno, doklad: "výkres", pozn: "kladka označená 12 na střední hřídeli a" }
+    - { id: a-105,     typ: kolo, role: hlavni, ustroji: tyden, zuby: 105, roztecny_prumer: 203.6, jistota: dolozeno, doklad: "výkres" }
+    - { id: a-15,      typ: pastorek, ustroji: tyden, zuby: 15, roztecny_prumer: 29.1, jistota: dolozeno, doklad: "výkres", pozn: "1 ot. na den" }
+    - { id: av,        typ: vetrnik, ustroji: tyden }
+    - { id: zavora-a,  typ: zaverna-paka, ustroji: tyden, pozn: "kdo ji denně uvolní, na listu není" }
+    - { id: i-tyden,   typ: indikace, druh: den-v-tydnu, ukazuje: "den v týdnu", ustroji: tyden }
+
+    - { id: zavazi-d,  typ: zavazi, ustroji: svatky }
+    - { id: buben-d,   typ: buben, ustroji: svatky, jistota: dolozeno, doklad: "výkres", pozn: "kladka označená 12" }
+    - { id: d-120,     typ: kolo, role: hlavni, ustroji: svatky, zuby: 120, roztecny_prumer: 234.0, jistota: dolozeno, doklad: "výkres" }
+    - { id: d-30,      typ: pastorek, ustroji: svatky, zuby: 30, roztecny_prumer: 78.8, jistota: dolozeno, doklad: "výkres" }
+    - { id: d-300,     typ: kolo, role: kalendar, ustroji: svatky, zuby: 300, roztecny_prumer: 787.9, jistota: dolozeno, doklad: "výkres", pozn: "na trubce b; jeden zub = jeden rok" }
+    - { id: d-12,      typ: pastorek, ustroji: svatky, zuby: 12, roztecny_prumer: 23.4, jistota: dolozeno, doklad: "výkres", pozn: "1/3 otáčky na rok, kreslené je ale jen jedno závěrné rameno" }
+    - { id: dv,        typ: vetrnik, ustroji: svatky }
+    - { id: i-svatky,  typ: indikace, druh: pohyblive-svatky, ukazuje: "pohyblivé svátky na 300 let", ustroji: svatky }
+
+    - id: cifernik
+      typ: cifernik
+      ustroji: rok
+      sablona: prstence
+      vnejsi_prumer: 1490
+      jistota: dolozeno
+      doklad: "výkres"
+      pozn: "Tab. XIV obr. 5; otáčejí se kotouče, čte se u pevné značky nahoře. Texty na kotoučích list nemá."
+      prstence:
+        - { druh: napis, prvek: i-rok, nosic: i-rok, pohyb: hnany, vnejsi: 1490, vnitrni: 1224, texty: { rok: "dny v roce (366 dílků)" } }
+        - { druh: napis, prvek: i-svatky, nosic: i-svatky, pohyb: hnany, vnejsi: 1224, vnitrni: 918, texty: { svatky: "pohyblivé svátky (300 let)" } }
+        - { druh: napis, prvek: i-tyden, nosic: i-tyden, pohyb: hnany, vnejsi: 918, vnitrni: 700, texty: { tyden: "dny v týdnu (7 dílků)" } }
+
+  hridele:
+    - { id: h-b1, nese: [buben-b, b-120, b-30], perioda: "30 d", poloha: [458.7, 266.7] }
+    - { id: h-c,  osa: stred, nese: [b-366], perioda: "366 d", poloha: [0.0, 0.0], pozn: "trubka c" }
+    - { id: h-b2, nese: [b-12, b-30k], perioda: "3 d", poloha: [570.0, 334.3] }
+    - { id: h-bv, nese: [b-10, bv], perioda: "1 d", poloha: [602.5, 352.0] }
+    - { id: h-a,  osa: stred, nese: [buben-a, a-105], perioda: "7 d", poloha: [0.0, 0.0] }
+    - { id: h-av, nese: [a-15, av], perioda: "1 d", poloha: [1.0, -116.3] }
+    - { id: h-d1, nese: [buben-d, d-120, d-30], perioda: "30 let", poloha: [-377.4, 212.9] }
+    - { id: h-db, osa: stred, nese: [d-300], perioda: "300 let", poloha: [0.0, 0.0], pozn: "trubka b" }
+    - { id: h-dv, nese: [d-12, dv], perioda: "3 roky", poloha: [-488.2, 278.4] }
+
+  vazby:
+    - { typ: pohon, z: zavazi-b, do: buben-b }
+    - { typ: pohon, z: buben-b, do: b-120 }
+    - { typ: zaber, z: b-30, do: b-366 }
+    - { typ: zaber, z: b-120, do: b-12 }
+    - { typ: zaber, z: b-30k, do: b-10 }
+    - { typ: pohani, z: b-366, do: i-rok }
+    - { typ: blokuje, z: zavora-b, do: bv }
+    - { typ: spousteni, z: zavora-a, do: zavora-b, jistota: dolozeno, doklad: "výkres", pozn: "drát" }
+    - { typ: pohon, z: zavazi-a, do: buben-a }
+    - { typ: pohon, z: buben-a, do: a-105 }
+    - { typ: zaber, z: a-105, do: a-15 }
+    - { typ: pohani, z: a-105, do: i-tyden }
+    - { typ: blokuje, z: zavora-a, do: av }
+    - { typ: pohon, z: zavazi-d, do: buben-d }
+    - { typ: pohon, z: buben-d, do: d-120 }
+    - { typ: zaber, z: d-30, do: d-300 }
+    - { typ: zaber, z: d-120, do: d-12 }
+    - { typ: pohani, z: d-300, do: i-svatky }
+
+  konstrukce: { typ: desky, pohled: zezadu, pozn: "polohy jako na obr. 1 (na listu „innere Ansicht“)" }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. IX a XIV. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."

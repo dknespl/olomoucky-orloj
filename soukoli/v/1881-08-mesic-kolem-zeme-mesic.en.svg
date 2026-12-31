@@ -1,0 +1,88 @@
+<svg viewBox="0 0 860 554" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,'Times New Roman',serif" role="img">
+<title>The Moon around the Earth: turning of the Moon (design, Pl. X)</title><desc>Schematic gear elevation (horonotace, layer C).</desc>
+<rect width="860" height="554" fill="#f4eedd"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#33506b"/></marker></defs>
+<line x1="80" y1="168" x2="473.6" y2="168" stroke="#1f1c14" stroke-width="2.2"/>
+<line x1="80" y1="384" x2="473.6" y2="384" stroke="#1f1c14" stroke-width="2.2"/>
+<path d="M124.0,146 L124.0,138 L407.6,138 L407.6,146" fill="none" stroke="#2f6b6b" stroke-width="1.2"/>
+<rect x="150.0" y="202" width="266.3" height="121" fill="#6b6253" fill-opacity="0.05"/>
+<line x1="150.0" y1="202" x2="416.3" y2="202" stroke="#6b6253" stroke-width="3"/>
+<rect x="146.0" y="198" width="8" height="8" fill="#6b6253"/>
+<line x1="150.0" y1="323" x2="416.3" y2="323" stroke="#6b6253" stroke-width="3"/>
+<rect x="146.0" y="319" width="8" height="8" fill="#6b6253"/>
+<line x1="416.3" y1="202" x2="416.3" y2="323" stroke="#6b6253" stroke-width="2" stroke-dasharray="9 3"/>
+<line x1="150.0" y1="168" x2="150.0" y2="384" stroke="#2f6b6b" stroke-opacity="0.6" stroke-width="1.2"/>
+<line x1="145.5" y1="168" x2="154.5" y2="168" stroke="#1f1c14" stroke-width="1.8"/>
+<line x1="145.5" y1="384" x2="154.5" y2="384" stroke="#1f1c14" stroke-width="1.8"/>
+<line x1="323.6" y1="202" x2="323.6" y2="323" stroke="#2f6b6b" stroke-opacity="0.6" stroke-width="1.2"/>
+<line x1="319.1" y1="202" x2="328.1" y2="202" stroke="#1f1c14" stroke-width="1.8"/>
+<line x1="319.1" y1="323" x2="328.1" y2="323" stroke="#1f1c14" stroke-width="1.8"/>
+<line x1="381.6" y1="202" x2="381.6" y2="323" stroke="#2f6b6b" stroke-opacity="0.6" stroke-width="1.2"/>
+<line x1="377.1" y1="202" x2="386.1" y2="202" stroke="#1f1c14" stroke-width="1.8"/>
+<line x1="377.1" y1="323" x2="386.1" y2="323" stroke="#1f1c14" stroke-width="1.8"/>
+<path d="M212.0,232 H236.8 V232 H261.6" fill="none" stroke="#1f1c14" stroke-width="1.4"/>
+<line x1="233.8" y1="229.0" x2="239.8" y2="235.0" stroke="#1f1c14" stroke-width="1"/>
+<path d="M344.3,296 H352.6 V296 H360.90000000000003" fill="none" stroke="#1f1c14" stroke-width="1.4"/>
+<line x1="349.6" y1="293.0" x2="355.6" y2="299.0" stroke="#1f1c14" stroke-width="1"/>
+<line x1="88.0" y1="232" x2="212.0" y2="232" stroke="#2f6b6b" stroke-width="1.9"/>
+<line x1="85.0" y1="227" x2="91.0" y2="237" stroke="#2f6b6b" stroke-width="1.6"/>
+<line x1="215.0" y1="227" x2="209.0" y2="237" stroke="#2f6b6b" stroke-width="1.6"/>
+<path d="M141.0,236 H159.0 M142.0,241 l4,-5 M147.0,241 l4,-5 M152.0,241 l4,-5" fill="none" stroke="#2f6b6b" stroke-width="1.2"/>
+<line x1="261.6" y1="232" x2="385.6" y2="232" stroke="#2f6b6b" stroke-width="1.9"/>
+<line x1="258.6" y1="227" x2="264.6" y2="237" stroke="#2f6b6b" stroke-width="1.6"/>
+<line x1="388.6" y1="227" x2="382.6" y2="237" stroke="#2f6b6b" stroke-width="1.6"/>
+<rect x="320.6" y="229" width="6" height="6" fill="#2f6b6b"/>
+<line x1="302.90000000000003" y1="296" x2="344.3" y2="296" stroke="#2f6b6b" stroke-width="1.9"/>
+<line x1="299.90000000000003" y1="291" x2="305.90000000000003" y2="301" stroke="#2f6b6b" stroke-width="1.6"/>
+<line x1="347.3" y1="291" x2="341.3" y2="301" stroke="#2f6b6b" stroke-width="1.6"/>
+<rect x="320.6" y="293" width="6" height="6" fill="#2f6b6b"/>
+<line x1="360.90000000000003" y1="296" x2="402.3" y2="296" stroke="#2f6b6b" stroke-width="1.9"/>
+<line x1="357.90000000000003" y1="291" x2="363.90000000000003" y2="301" stroke="#2f6b6b" stroke-width="1.6"/>
+<line x1="405.3" y1="291" x2="399.3" y2="301" stroke="#2f6b6b" stroke-width="1.6"/>
+<rect x="378.6" y="293" width="6" height="6" fill="#2f6b6b"/>
+<line x1="381.6" y1="296" x2="381.6" y2="98" stroke="#2f6b6b" stroke-width="1.3"/>
+<rect x="150" y="515" width="9" height="9" fill="#1f1c14"/>
+<line x1="400" y1="513" x2="400" y2="526" stroke="#6b6253" stroke-width="1.1"/>
+<line x1="397" y1="516" x2="397" y2="526" stroke="#6b6253" stroke-width="1"/>
+<line x1="403" y1="516" x2="403" y2="526" stroke="#6b6253" stroke-width="1"/>
+<line x1="394" y1="519" x2="394" y2="526" stroke="#6b6253" stroke-width="1"/>
+<line x1="406" y1="519" x2="406" y2="526" stroke="#6b6253" stroke-width="1"/>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="11.55" stroke-linejoin="round" x="150" y="38" font-size="21" fill="#f4eedd">The Moon around the Earth: turning of the Moon (design, Pl. X)</text>
+<text x="150" y="38" font-size="21" fill="#1f1c14">The Moon around the Earth: turning of the Moon (design, Pl. X)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="150" y="59" font-size="12" fill="#f4eedd">Johann Holub · 1881</text>
+<text x="150" y="59" font-size="12" fill="#6b6253">Johann Holub · 1881</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="473.6" y="163" font-size="12" fill="#f4eedd" text-anchor="end" font-style="italic">plate</text>
+<text x="473.6" y="163" font-size="12" fill="#6b6253" text-anchor="end" font-style="italic">plate</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.6" stroke-linejoin="round" x="473.6" y="379" font-size="12" fill="#f4eedd" text-anchor="end" font-style="italic">plate</text>
+<text x="473.6" y="379" font-size="12" fill="#6b6253" text-anchor="end" font-style="italic">plate</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.88" stroke-linejoin="round" x="265.8" y="133" font-size="12.5" fill="#f4eedd" text-anchor="middle">Turning of the Moon (on the arm)</text>
+<text x="265.8" y="133" font-size="12.5" fill="#2f6b6b" text-anchor="middle">Turning of the Moon (on the arm)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="410.3" y="337" font-size="10.5" text-anchor="end" font-style="italic" fill="#f4eedd">arm (29.53125 d)</text>
+<text x="410.3" y="337" font-size="10.5" text-anchor="end" font-style="italic" fill="#6b6253">arm (29.53125 d)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="4.95" stroke-linejoin="round" x="241.8" y="244.0" font-size="9" fill="#f4eedd" font-style="italic">90°</text>
+<text x="241.8" y="244.0" font-size="9" fill="#6b6253" font-style="italic">90°</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="4.95" stroke-linejoin="round" x="357.6" y="308.0" font-size="9" fill="#f4eedd" font-style="italic">90°</text>
+<text x="357.6" y="308.0" font-size="9" fill="#6b6253" font-style="italic">90°</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.88" stroke-linejoin="round" x="150.0" y="224" font-size="12.5" font-style="italic" fill="#f4eedd" text-anchor="middle">60</text>
+<text x="150.0" y="224" font-size="12.5" font-style="italic" fill="#1f1c14" text-anchor="middle">60</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="83.0" y="236" font-size="10" text-anchor="end" font-style="italic" fill="#f4eedd">fixed</text>
+<text x="83.0" y="236" font-size="10" text-anchor="end" font-style="italic" fill="#2f6b6b">fixed</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.88" stroke-linejoin="round" x="323.6" y="224" font-size="12.5" font-style="italic" fill="#f4eedd" text-anchor="middle">60</text>
+<text x="323.6" y="224" font-size="12.5" font-style="italic" fill="#1f1c14" text-anchor="middle">60</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.88" stroke-linejoin="round" x="323.6" y="288" font-size="12.5" font-style="italic" fill="#f4eedd" text-anchor="middle">20</text>
+<text x="323.6" y="288" font-size="12.5" font-style="italic" fill="#1f1c14" text-anchor="middle">20</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.88" stroke-linejoin="round" x="381.6" y="288" font-size="12.5" font-style="italic" fill="#f4eedd" text-anchor="middle">20</text>
+<text x="381.6" y="288" font-size="12.5" font-style="italic" fill="#1f1c14" text-anchor="middle">20</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.33" stroke-linejoin="round" x="381.6" y="93" font-size="11.5" text-anchor="middle" fill="#f4eedd">▲ lit half of the Moon</text>
+<text x="381.6" y="93" font-size="11.5" text-anchor="middle" fill="#2f6b6b">▲ lit half of the Moon</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round" x="164" y="524" font-size="11" fill="#f4eedd">squares = wheel fixed to its path</text>
+<text x="164" y="524" font-size="11" fill="#6b6253">squares = wheel fixed to its path</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round" x="414" y="524" font-size="11" fill="#f4eedd">axis (longest) + shorter tubes → indicators</text>
+<text x="414" y="524" font-size="11" fill="#6b6253">axis (longest) + shorter tubes → indicators</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="150" y="542" font-size="10" fill="#f4eedd" font-style="italic">colour = individual path (arbor/tube) · wheel-bar length ∝ pitch diameter (∝ z)</text>
+<text x="150" y="542" font-size="10" fill="#6b6253" font-style="italic">colour = individual path (arbor/tube) · wheel-bar length ∝ pitch diameter (∝ z)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round" x="150" y="506" font-size="11" fill="#f4eedd">heavy frame = arm carrying the arbors inside; their periods are relative to it</text>
+<text x="150" y="506" font-size="11" fill="#6b6253">heavy frame = arm carrying the arbors inside; their periods are relative to it</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="830" y="540" font-size="10" fill="#f4eedd" text-anchor="end" font-style="italic">horonotace · layer C</text>
+<text x="830" y="540" font-size="10" fill="#6b6253" text-anchor="end" font-style="italic">horonotace · layer C</text>
+</svg>

@@ -17,8 +17,12 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 Jde o pracovní rekonstrukce. Když najedete na část orloje myší nebo na ni na telefonu klepnete, řekne vám, co ukazuje a jak je doložená.
 
+U deseti podob, o jejichž stroji něco víme, je oddíl **Soukolí**: výkresy a tabulky převodů v [horonotaci](https://csh-cz.github.io/horonotace/), u každého údaje je vidět, jak je jistý. V prohlížečích se otevírá tlačítkem v panelu Ovládání, u let 1575 a 1662 je přímo na stránce.
+
 Obrázky jsou hypotetické počítačové rekonstrukce, podobu figur a maleb z větší části vytvořil generativní model na základě textových a obrazových pramenů. Co je u které podoby doložené, říká její stránka.
 
 Karel Svolinský (mozaika a výzdoba), Marie Svolinská (předlohy figur): olomoucký orloj, 1955, Horní náměstí, Olomouc. Jejich dílo je chráněné autorským právem, model ho jen zobrazuje a žádná licence se na ně tady neuděluje. Obrazy ve složce `modely/obr` a pohled na model `obrazky/1955.jpg` jsou upravené a složené z fotografií, některé z nich mají licenci CC BY-SA. Kresba hvězdné mapy má část spojnic z programu [Stellarium](https://github.com/Stellarium/stellarium/tree/master/skycultures/modern) (CC BY-SA 4.0) a hvězdy z katalogu Hipparcos (ESA). Šířit se proto smějí jen pod [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) a se jmény všech autorů. Jejich seznam s odkazy a licencemi je na [stránce modelu](https://dknespl.github.io/olomoucky-orloj/1955/) v panelu Ovládání, na kartě O modelu.
+
+Výkresy a zápisy soukolí ve složce `soukoli` © 2026 David Knespl / Český spolek horologický, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Prohlížeč výkresů (`diagram-view.js`) je upravený soubor z projektu [horonotace](https://github.com/csh-cz/horonotace), licence EUPL-1.2, jeho styl CC BY 4.0. Texty obou licencí jsou v `soukoli/licence`.
 
 © 2026 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), písmo Yfrak od Yannise Haralambouse (SIL OFL 1.1) a knihovna [three.js](https://threejs.org/) (licence MIT).

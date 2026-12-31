@@ -1,0 +1,113 @@
+# Olomoucký orloj: ukazovací stroj astrolábu podle kol dochovaných ve Vlastivědném muzeu v Olomouci.
+# Zapisuje jen to, co se dochovalo, a nejmenší doplněk, bez kterého by stroj nešel (hnací pastorek 6).
+# Jicí ani bicí stroj, který ho poháněl, neznáme; zápis je nedoplňuje.
+#
+# Počty zubů a míry: Šimková a Horský 1985, s. 11–15 (inventární čísla CH 935–944).
+#   Měsíční kolo má 118 zubů. Katalog tiskne 119; opravil Bartušek (s. 11) a souhlasí i počítání na fotografii v katalogu.
+# Skladba: Bartušek, obr. 1 a s. 10–12. Plnou čarou kreslí dochované díly, čárkovaně hnací pastorek, nosnou hřídel a hodinový stroj.
+# Roztečné průměry v literatuře nejsou. Počítáme je jako vnější průměr zmenšený o výšku zubu; u pastorků podle rozteče kola,
+#   do kterého zabírají. Sluneční (114) a měsíční kolo (118) mají stejný vnější průměr a zabírají do téhož cévkového kola,
+#   proto mají v zápisu stejný roztečný průměr, i když se počtem zubů liší. Rozdíl vyrovnával tvar zubů a vůle (Bartušek, s. 11).
+# Polohy: ramena slunečního kola podle fotografie v katalogu, s. 12. Cévkové kolo a hnací pastorek leží podle směru
+#   na Leowillově výkresu z roku 1832; skutečná poloha známá není.
+# yaml-language-server: $schema=https://raw.githubusercontent.com/csh-cz/horonotace/main/schema/horonotace.schema.json
+
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Olomoucký orloj: ukazovací stroj astrolábu (dochovaná kola)"
+  misto: "Olomouc, radnice; kola dnes ve Vlastivědném muzeu v Olomouci"
+  datace: "kola 15.–16. století, cévková kola 15.–17. století, síť 1573–1575"
+  typ: orloj
+  funkce: [astronomicke, kalendarni]
+  inv: "CH 935–944"
+  sbirka: "Vlastivědné muzeum v Olomouci"
+  pozn: >
+    Nezařazená kola z téhož souboru, u kterých nevíme, kde ve stroji byla: CH 949 (100 zubů), CH 950 a 951 (po 143 zubech,
+    s raménky), CH 952 (192 zubů, se zarážkami), CH 953 (korunové, 84 zubů, podle katalogu snad k ciferníku 1–12)
+    a cévkový pastorek CH 955 (6 cévek). Kolo s 235 zuby na kotouči měsíčních fází CH 965 patřilo k okénku nad orlojem;
+    co ho pohánělo, nevíme, proto v zápisu není. Druhé cévkové kolo CH 941 má stejné počty jako CH 940; katalog ho
+    uvádí jako převodové kolo ke kalendáři. K pohybu ukazatelů stačí jedno.
+
+stroj:
+  konstrukce: { typ: jine, pohled: zepredu, pozn: "nosná konstrukce ani nosná hřídel se nedochovaly" }
+
+  ustroji:
+    - { id: stroj,    typ: soukoli-jdouci, misto: [0, 1], nazev: "Jicí stroj", popis: "neznámý", jistota: chybi }
+    - { id: rozvod,   typ: ukazovaci,  pohon: odvozeny, misto: [1, 1], nazev: "Pohon od stroje", popis: "1 ot./h, 1 ot. za 12 h", jistota: odvozeno, doklad: "cévkové kolo CH 940; pastorek dopočtený" }
+    - { id: mesic,    typ: ukazovaci,  pohon: odvozeny, misto: [2, 0], nazev: "Měsíc", popis: "oběh 24 h 50,5 min", jistota: dolozeno, doklad: "CH 938" }
+    - { id: slunce,   typ: ukazovaci,  pohon: odvozeny, misto: [2, 1], nazev: "Slunce", popis: "oběh 24 h", jistota: dolozeno, doklad: "CH 939" }
+    - { id: sit,      typ: komplikace, pohon: odvozeny, misto: [3, 1], nazev: "Zvěrokruh a hvězdy", popis: "366 oběhů za 365 dní", jistota: dolozeno, doklad: "CH 936, 937 a 939" }
+    - { id: faze,     typ: komplikace, pohon: odvozeny, misto: [3, 0], nazev: "Měsíční koule", popis: "1 ot. za 29,5 dne", jistota: dolozeno, doklad: "CH 942 a 943" }
+    - { id: kalendar, typ: komplikace, pohon: odvozeny, misto: [2, 2], nazev: "Kalendář", popis: "1 ot. za 365 dní", jistota: dolozeno, doklad: "CH 935; převod k němu chybí" }
+
+  prvky:
+    # === pohon od neznámého stroje ===
+    - { id: p-hnaci,   typ: pastorek, ustroji: rozvod, zuby: 6, roztecny_prumer: 43.333, jistota: predpoklad, doklad: "Bartušek, obr. 1 a s. 10: „pastorek 6 zubů (?)“", pozn: "nedochovaný. Se 6 zuby se jeho hřídel otočí jednou za hodinu" }
+    - { id: kolo-72,   typ: kolo, role: mezitimni, ustroji: rozvod, zuby: 72, roztecny_prumer: 520, vnejsi_prumer: 535, jistota: dolozeno, doklad: "CH 940; Šimková a Horský 1985, s. 15" }
+    - { id: cevky-57,  typ: cevkovy-pastorek, ustroji: rozvod, zuby: 57, roztecny_prumer: 460, jistota: dolozeno, doklad: "CH 940; Šimková a Horský 1985, s. 15", pozn: "57 cévek žene sluneční i měsíční kolo; kružnice cévek je dopočtená" }
+
+    # === Měsíc (zadní kolo) ===
+    - { id: kolo-118,  typ: kolo, role: mesic, ustroji: mesic, zuby: 118, roztecny_prumer: 920, vnejsi_prumer: 930, jistota: dolozeno, doklad: "CH 938; Šimková a Horský 1985, s. 12, počet zubů opravil Bartušek, s. 11" }
+    - { id: kolo-59,   typ: kolo, ustroji: mesic, zuby: 59, roztecny_prumer: 397, vnejsi_prumer: 407, jistota: dolozeno, doklad: "CH 938; Šimková a Horský 1985, s. 12", pozn: "přinýtované na ramena měsíčního kola" }
+    - { id: r-mesic,   typ: rucka, ustroji: mesic, ukazuje: "Měsíc", delka: 625, cil: "29,5306 d (synodický měsíc)", jistota: dolozeno, doklad: "CH 943; Šimková a Horský 1985, s. 14" }
+
+    # === Slunce (střední kolo, zároveň rameno planetového převodu) ===
+    - { id: kolo-114,  typ: kolo, role: slunce, ustroji: slunce, zuby: 114, roztecny_prumer: 920, vnejsi_prumer: 930, jistota: dolozeno, doklad: "CH 939; Šimková a Horský 1985, s. 12" }
+    - { id: r-slunce,  typ: rucka, ustroji: slunce, ukazuje: "Slunce", delka: 910, jistota: dolozeno, doklad: "CH 942 a 944; Šimková a Horský 1985, s. 14–15", pozn: "ukazuje zároveň 24 hodin; protější rameno 690 mm je vyvažovací" }
+
+    # === zvěrokruh a hvězdy ===
+    - { id: p-6,       typ: cevkovy-pastorek, role: vlozene, ustroji: sit, zuby: 6, roztecny_prumer: 40.373, jistota: dolozeno, doklad: "CH 939; Šimková a Horský 1985, s. 12", pozn: "vložený: převod nemění, jen obrací smysl. Bez něj by se síť za Sluncem opožďovala" }
+    - { id: kolo-30,   typ: kolo, ustroji: sit, zuby: 30, roztecny_prumer: 201.864, vnejsi_prumer: 210, jistota: dolozeno, doklad: "CH 939; Šimková a Horský 1985, s. 12" }
+    - { id: p-3,       typ: cevkovy-pastorek, ustroji: sit, zuby: 3, roztecny_prumer: 25.479, jistota: dolozeno, doklad: "CH 939; Šimková a Horský 1985, s. 12: „pastorek o 3 tyčinkách“" }
+    - { id: kolo-73,   typ: kolo, role: ekliptika, ustroji: sit, zuby: 73, roztecny_prumer: 620, vnejsi_prumer: 640, jistota: dolozeno, doklad: "CH 937; Šimková a Horský 1985, s. 12" }
+    - { id: rete,      typ: indikace, druh: zverokruh, ustroji: sit, ukazuje: "zvěrokruh a hvězdy", cil: "365,2422 d (tropický rok)", jistota: dolozeno, doklad: "CH 936, ø 1460 mm; Šimková a Horský 1985, s. 11" }
+
+    # === měsíční koule ===
+    - { id: koliky-30, typ: koliky, ustroji: faze, zuby: 30, jistota: dolozeno, doklad: "CH 942; Šimková a Horský 1985, s. 14", pozn: "v kruhu ø 145 mm uprostřed sluneční ručky" }
+    - { id: kolo-koule, typ: kolo, ustroji: faze, zuby: 30, jistota: dolozeno, doklad: "CH 943; Šimková a Horský 1985, s. 14: „rovněž 30 zubů“", pozn: "v pouzdru měsíční ručky" }
+    - { id: koule,     typ: indikace, druh: faze-mesice, ustroji: faze, ukazuje: "fáze Měsíce", cil: "29,5306 d (synodický měsíc)", jistota: dolozeno, doklad: "CH 943, koule ø 130 mm; Šimková a Horský 1985, s. 14", pozn: "polovina zlacená, polovina černá s hvězdami" }
+
+    # === kalendář ===
+    - { id: kolo-365,  typ: kolo, role: kalendar, ozubeni: pricne, ustroji: kalendar, zuby: 365, vnejsi_prumer: 1410, jistota: dolozeno, doklad: "CH 935; Šimková a Horský 1985, s. 11", pozn: "zuby stojí kolmo k rovině kola. Bartušek (s. 12) navrhuje k pohonu pastorek 10, kolo 100 a pastorek 5; je to jen domněnka" }
+    - { id: deska-kal, typ: indikace, druh: kalendar, ustroji: kalendar, ukazuje: "kalendář", cil: "365,2422 d (tropický rok)", jistota: odvozeno, doklad: "Šimková a Horský 1985, s. 11: kolo ke kalendáři" }
+
+  hridele:
+    - { id: h-hnaci,    poloha: [-938.832, -219.483], nese: [p-hnaci], perioda: "1 h", jistota: predpoklad, doklad: "směr podle výkresu Leowille 1832, list 1, Fig. VII" }
+    - { id: h-cevky,    poloha: [-682.214, -103.366], nese: [kolo-72, cevky-57], perioda: "12 h", jistota: odvozeno, doklad: "114 : 57; poloha jen podle směru na výkresu Leowille 1832, list 1, Fig. VII" }
+    - { id: h-mesic,    poloha: [0, 0], osa: os-astrolab, nese: [kolo-118, kolo-59, r-mesic], perioda: "472/19 h", smysl: po-smeru, jistota: odvozeno, doklad: "24 h · 118/114" }
+    - { id: h-slunce,   poloha: [0, 0], osa: os-astrolab, nese: [kolo-114, r-slunce, koliky-30], perioda: "24 h", smysl: po-smeru, jistota: odvozeno, doklad: "ručka Slunce obejde 24 hodin za den" }
+    - { id: h-p6,       poloha: [-72.258, -206.404], unasec: h-slunce, nese: [p-6], perioda: "3 d", jistota: odvozeno, doklad: "29,5 d · 6/59" }
+    - { id: h-30,       poloha: [-33.145, -321.033], unasec: h-slunce, nese: [kolo-30, p-3], perioda: "15 d", jistota: odvozeno, doklad: "29,5 d · 30/59" }
+    - { id: h-sit,      poloha: [0, 0], osa: os-astrolab, unasec: h-slunce, nese: [kolo-73, rete], perioda: "365 d", smysl: po-smeru, jistota: odvozeno, doklad: "15 d · 73/3; vůči Slunci" }
+    - { id: h-koule,    poloha: [65, 0], unasec: h-mesic, nese: [kolo-koule, koule], perioda: "29,5 d", smer: rovnobezna, azimut: 0, jistota: odvozeno, doklad: "30 : 30; vůči měsíční ručce" }
+    - { id: h-kalendar, nese: [kolo-365, deska-kal], perioda: "365 d", jistota: odvozeno, doklad: "365 zubů, jeden na den" }
+
+  vazby:
+    - { typ: tok, z: stroj, do: rozvod, jistota: chybi, pozn: "1 ot./h" }
+    - { typ: tok, z: rozvod, do: slunce, jistota: dolozeno, pozn: "57 : 114" }
+    - { typ: tok, z: rozvod, do: mesic,  jistota: dolozeno, pozn: "57 : 118" }
+    - { typ: tok, z: slunce, do: sit,    jistota: dolozeno, pozn: "rameno" }
+    - { typ: tok, z: mesic,  do: sit,    jistota: dolozeno, pozn: "59 : 30, 3 : 73" }
+    - { typ: tok, z: mesic,  do: faze,   jistota: dolozeno, pozn: "30 : 30" }
+    - { typ: tok, z: rozvod, do: kalendar, jistota: chybi, pozn: "převod neznámý" }
+
+    - { typ: zaber, z: p-hnaci,   do: kolo-72,  jistota: predpoklad }                    # 6 : 72
+    - { typ: zaber, z: cevky-57,  do: kolo-114, jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 15" }     # 57 : 114
+    - { typ: zaber, z: cevky-57,  do: kolo-118, jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 15" }     # 57 : 118
+    - { typ: zaber, z: kolo-59,   do: p-6,      jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 12" }     # 59 : 6
+    - { typ: zaber, z: p-6,       do: kolo-30,  jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 12" }     # 6 : 30
+    - { typ: zaber, z: p-3,       do: kolo-73,  jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 12" }     # 3 : 73
+    - { typ: zaber, z: koliky-30, do: kolo-koule, uhel: 90, jistota: dolozeno, doklad: "Šimková a Horský 1985, s. 14" }  # 30 : 30
+    - { typ: pohani, z: kolo-114,   do: r-slunce }
+    - { typ: pohani, z: kolo-118,   do: r-mesic }
+    - { typ: pohani, z: kolo-73,    do: rete }
+    - { typ: pohani, z: kolo-koule, do: koule }
+    - { typ: pohani, z: kolo-365,   do: deska-kal }
+
+reference:
+  - "A. Šimková, Z. Horský, Olomoucký orloj. Katalog výstavy, Krajské vlastivědné muzeum, Olomouc 1985, s. 11–20."
+  - "J. Bartušek, Olomoucký orloj z roku 1574, s. 8–13 (sken bez názvu časopisu, asi 2004)."
+  - "D. Knespl, M. Šimek, Replika číselníkového patra olomouckého orloje dle zobrazení Josefa Vladislava Fischera z roku 1805. Zpravodaj Společnosti přátel starožitných hodin 34/2019, s. 20–23."
+  - "V. Vacková, Olomoucký orloj. Bakalářská práce, Přírodovědecká fakulta Univerzity Palackého, Olomouc 2023, s. 22–27 a 45."
+  - "L. Leowille, řez strojem olomouckého orloje, Olomouc 28. 9. 1832. Státní okresní archiv Olomouc, Archiv města Olomouce, M1-1, inv. č. 318, list 1."

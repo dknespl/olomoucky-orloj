@@ -1,0 +1,48 @@
+# Holub 1881: celý orloj na úrovni ústrojí. Co je nakreslené na Tab. I–XIV a co z propojení chybí.
+# `soubor` odkazuje na podrobný zápis, `doklad` na tabuli, `misto` je poloha bloku v přehledu (sloupec, řádek).
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Olomoucký orloj, Holubův návrh 1881: přehled strojů"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [hodiny, hodinove-biti, zvonkohra, automaty, kalendar, pravy-cas, svetovy-cas, obeh-mesice, faze-mesice]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. I–XIV"
+
+stroj:
+  ustroji:
+    - { id: chronometr, typ: soukoli-jdouci, nazev: "Chronometr", doklad: "Tab. I–II", popis: "kyv 1 s, rtuťová kompenzace", soubor: 01-chronometr.yaml, misto: [0, 2] }
+    - { id: velky,      typ: soukoli-jdouci, nazev: "A: velký ukazovací stroj", doklad: "Tab. III–V", popis: "1 ot./h po minutových skocích", soubor: 02-velky-stroj.yaml, misto: [1, 2] }
+    - { id: biti,       typ: soukoli-bici,   nazev: "B: hodinové bití", doklad: "Tab. III–V", popis: "závěrkové kolo, 78 úderů", soubor: 02-velky-stroj.yaml, misto: [1, 5] }
+    - { id: stredni,    typ: ukazovaci,  pohon: odvozeny, nazev: "Střední čas", doklad: "Tab. XIII", popis: "12 h", soubor: 11-stredni-cas.yaml, misto: [2, 0] }
+    - { id: pravy,      typ: ukazovaci,  pohon: odvozeny, nazev: "Pravý čas, východ a západ", doklad: "Tab. VIII", popis: "24 h, 365,25 d, 365 d", soubor: 06-pravy-cas.yaml, misto: [2, 1] }
+    - { id: topo,       typ: ukazovaci,  pohon: odvozeny, nazev: "Topografický ciferník", doklad: "Tab. XII", popis: "24 h, s glóbem", soubor: 10-topograficky-cifernik.yaml, misto: [2, 2] }
+    - { id: obeh,       typ: ukazovaci,  pohon: odvozeny, nazev: "Oběh Měsíce kolem Země", doklad: "Tab. X", popis: "29,53125 d", soubor: 08-mesic-kolem-zeme.yaml, misto: [2, 3] }
+    - { id: stari,      typ: ukazovaci,  pohon: odvozeny, nazev: "Měsíční ciferník", doklad: "Tab. XI", popis: "stáří a fáze", soubor: 09-mesicni-cifernik.yaml, misto: [3, 3] }
+    - { id: kalendar,   typ: komplikace, pohon: vlastni,  nazev: "Kalendářní ciferník", doklad: "Tab. IX", popis: "366 d, 7 d, 300 let", soubor: 07-kalendar.yaml, misto: [2, 4] }
+    - { id: vecny,      typ: komplikace, pohon: vlastni,  nazev: "Věčný kalendář (4 strojky)", doklad: "Tab. VII", popis: "8 destiček na otáčku", soubor: 05-vecny-kalendar.yaml, misto: [3, 4] }
+    - { id: figury,     typ: komplikace, pohon: vlastni,  nazev: "Smrt a mladík", doklad: "Tab. VI", popis: "1 ot. = 1 výjev", soubor: 03-stroje-figur.yaml, misto: [2, 5] }
+    - { id: obrazy,     typ: komplikace, pohon: vlastni,  nazev: "Kotouč obrazů", doklad: "Tab. VI", popis: "16 vypuštění na otáčku", soubor: 03-stroje-figur.yaml, misto: [3, 5] }
+    - { id: zvonky,     typ: soukoli-zvonici, pohon: vlastni, nazev: "Zvonkohra", doklad: "Tab. VII", popis: "37 zvonků", soubor: 04-zvonkohra.yaml, misto: [2, 6] }
+
+  # jistota: dolozeno = nakreslené na tabulích; odvozeno = list říká, odkud kam, cestu nekreslí; chybi = na listech není
+  vazby:
+    - { typ: spousteni, z: chronometr, do: velky, jistota: dolozeno, pozn: "drát n, 1× za minutu" }
+    - { typ: spousteni, z: velky, do: biti, jistota: dolozeno, pozn: "kolík, 1× za hodinu" }
+    - { typ: tok, z: velky, do: stredni, jistota: odvozeno, pozn: "1 ot./h" }
+    - { typ: tok, z: velky, do: pravy, jistota: odvozeno, pozn: "1 ot./h" }
+    - { typ: tok, z: velky, do: topo, jistota: odvozeno, pozn: "1 ot./h" }
+    - { typ: tok, z: velky, do: obeh, jistota: chybi, pozn: "1 ot./den" }
+    - { typ: tok, z: obeh, do: stari, jistota: dolozeno, pozn: "svislá hřídel" }
+    - { typ: spousteni, z: velky, do: kalendar, jistota: chybi, pozn: "1× za den" }
+    - { typ: spousteni, z: kalendar, do: vecny, jistota: chybi, pozn: "1× za den" }
+    - { typ: spousteni, z: biti, do: figury, jistota: chybi, pozn: "1× za hodinu" }
+    - { typ: spousteni, z: figury, do: obrazy, jistota: odvozeno, pozn: "páka, drát" }
+    - { typ: spousteni, z: biti, do: zvonky, jistota: chybi, pozn: "po bití" }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. I–XIV. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
+  - "Tab. XIV obr. 2 (zatmění) a obr. 3 (Země kolem Slunce) jsou jen ciferníky, stroj k nim na listech není."

@@ -1,0 +1,100 @@
+# Holub 1881, Tab. III–V: velký dvojitý stroj. A = velký ukazovací stroj, B = hodinové bití.
+# Počty zubů: červená čísla na listech. Polohy a roztečné průměry: CAD model (model/orloj-1881).
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Velký stroj a hodinové bití (návrh, Tab. III–V)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [pohon-ciferniku, hodinove-biti]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. III–V"
+  pozn: "Nemá vlastní krok: po minutových skocích ho pouští chronometr."
+
+stroj:
+  ustroji:
+    - { id: a, typ: soukoli-jdouci, nazev: "A: velký ukazovací stroj" }
+    - { id: vyvod, typ: ukazovaci, pohon: odvozeny, nazev: "Vývod k ciferníkům" }
+    - { id: b, typ: soukoli-bici, nazev: "B: hodinové bití" }
+
+  prvky:
+    - { id: zavazi-a,   typ: zavazi, ustroji: a }
+    - { id: buben-a,    typ: buben, ustroji: a, pozn: "1 ot./h" }
+    - { id: a-120,      typ: kolo, role: hlavni, ustroji: a, zuby: 120, roztecny_prumer: 492.3, jistota: dolozeno, doklad: "výkres" }
+    - { id: a-rohatka,  typ: rohatka, ustroji: a, zuby: 40, jistota: dolozeno, doklad: "výkres" }
+    - { id: a-zapadka,  typ: zapadka, ustroji: a }
+    - { id: a-nat-60,   typ: kolo, ustroji: a, zuby: 60, roztecny_prumer: 285.5, jistota: dolozeno, doklad: "výkres", pozn: "natahovací kolo" }
+    - { id: a-nat-20,   typ: pastorek, ustroji: a, zuby: 20, roztecny_prumer: 95.2, jistota: dolozeno, doklad: "výkres", pozn: "natahovací pastorek" }
+    - { id: a-klika,    typ: klika, ustroji: a }
+    - { id: a2-20,      typ: pastorek, ustroji: a, zuby: 20, roztecny_prumer: 82.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: a2-120,     typ: kolo, ustroji: a, zuby: 120, roztecny_prumer: 394.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: av-12,      typ: pastorek, ustroji: a, zuby: 12, roztecny_prumer: 39.5, jistota: dolozeno, doklad: "výkres", pozn: "1 ot. za minutový skok" }
+    - { id: av,         typ: vetrnik, ustroji: a }
+    - { id: paka-i,     typ: vypousteci-paka, ustroji: a, jistota: dolozeno, doklad: "výkres a popis na listu", pozn: "páka i, táhne ji drát n od chronometru" }
+
+    - { id: kuzel-a,    typ: kolo, ozubeni: kuzelove, ustroji: vyvod, zuby: 60, roztecny_prumer: 150, jistota: dolozeno, doklad: "výkres", pozn: "kuželové kolo na zadním konci hřídele bubnu" }
+    - { id: kuzel-ar,   typ: kolo, ozubeni: kuzelove, ustroji: vyvod, zuby: 60, roztecny_prumer: 150, jistota: dolozeno, doklad: "výkres", pozn: "kuželové kolo na svislé hřídeli" }
+    - { id: spojka-ar,  typ: vystup, ustroji: vyvod, ukazuje: "rozvod k ciferníkům", jistota: dolozeno, doklad: "popis na listu", pozn: "Mitnehmer: odtud rozvod k ciferníkům; jeho další cesta na listech není" }
+    - { id: kolik-a,    typ: koliky, ustroji: a, zuby: 1, jistota: dolozeno, doklad: "výkres", pozn: "kolík na kuželovém kole: jednou za hodinu vypustí bití" }
+
+    - { id: zavazi-b,   typ: zavazi, ustroji: b }
+    - { id: buben-b,    typ: buben, ustroji: b }
+    - { id: b-120,      typ: kolo, role: hlavni, ustroji: b, zuby: 120, roztecny_prumer: 488.7, jistota: dolozeno, doklad: "výkres", pozn: "1/8 otáčky na úder" }
+    - { id: b-zdvih,    typ: koliky, ustroji: b, zuby: 8, jistota: dolozeno, doklad: "výkres", pozn: "8 zdvihacích palců na věnci kola" }
+    - { id: b-rohatka,  typ: rohatka, ustroji: b, zuby: 40, jistota: dolozeno, doklad: "výkres" }
+    - { id: b-nat-60,   typ: kolo, ustroji: b, zuby: 60, roztecny_prumer: 285.5, jistota: dolozeno, doklad: "výkres", pozn: "natahovací kolo" }
+    - { id: b-nat-20,   typ: pastorek, ustroji: b, zuby: 20, roztecny_prumer: 95.2, jistota: dolozeno, doklad: "výkres", pozn: "natahovací pastorek" }
+    - { id: b-klika,    typ: klika, ustroji: b }
+    - { id: b-16,       typ: pastorek, ustroji: b, zuby: 16, roztecny_prumer: 35.7, jistota: dolozeno, doklad: "výkres", pozn: "žene závěrkové kolo" }
+    - { id: zaverka,    typ: zaverka, druh: pocitadlo, ustroji: b, zuby: 156, roztecny_prumer: 348.3, jistota: dolozeno, doklad: "výkres", pozn: "78 úderů = 1 + … + 12; 1 ot./12 h" }
+    - { id: b2-15,      typ: pastorek, ustroji: b, zuby: 15, roztecny_prumer: 61.1, jistota: dolozeno, doklad: "výkres", pozn: "1 ot. na úder" }
+    - { id: b2-120,     typ: kolo, ustroji: b, zuby: 120, roztecny_prumer: 394.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: b2-vacka,   typ: vacka, ustroji: b, jistota: dolozeno, doklad: "výkres", pozn: "jednozubý kotouč na druhé hřídeli" }
+    - { id: bv-12,      typ: pastorek, ustroji: b, zuby: 12, roztecny_prumer: 39.5, jistota: dolozeno, doklad: "výkres", pozn: "10 ot. na úder" }
+    - { id: bv,         typ: vetrnik, ustroji: b }
+    - { id: zaverna-paka, typ: zaverna-paka, ustroji: b, jistota: dolozeno, doklad: "výkres", pozn: "hák do výřezů závěrkového kola, rameno zastaví větrník" }
+    - { id: kladivo,    typ: kladivko, ustroji: b, jistota: dolozeno, doklad: "výkres", pozn: "páka kladiva, dál drátem" }
+    - { id: zvon,       typ: zvon, pocet: 1, ustroji: b }
+
+  hridele:
+    - { id: h-a,  nese: [buben-a, a-rohatka, a-120, a-nat-60, kuzel-a, kolik-a], perioda: "1 h", poloha: [-397.5, 0.0] }
+    - { id: h-an, nese: [a-nat-20, a-klika], poloha: [-587.8, 0.0] }
+    - { id: h-a2, nese: [a2-20, a2-120], perioda: "10 min", poloha: [-110.3, 0.0] }
+    - { id: h-av, nese: [av-12, av], perioda: "1 min", poloha: [0.0, 187.0] }
+    - { id: h-ar, nese: [kuzel-ar, spojka-ar], perioda: "1 h", smer: rovnobezna, azimut: 90, poloha: [-397.5, 75.0], pozn: "svislá hřídel vzhůru k ciferníkům" }
+    - { id: h-b,  nese: [buben-b, b-rohatka, b-120, b-16, b-nat-60, b-zdvih], perioda: "8 úderů", poloha: [385.2, 0.0] }
+    - { id: h-bn, nese: [b-nat-20, b-klika], poloha: [575.5, 0.0] }
+    - { id: h-b2, nese: [b2-15, b2-120, b2-vacka], perioda: "1 úder", poloha: [110.3, 0.0] }
+    - { id: h-bv, nese: [bv-12, bv], perioda: "1/10 úderu", poloha: [0.0, 187.0], pozn: "souosá s větrníkem A, ten je vpředu a tento vzadu" }
+    - { id: h-z,  nese: [zaverka], perioda: "12 h (78 úderů)", poloha: [213.5, -86.0] }
+
+  vazby:
+    - { typ: pohon, z: zavazi-a, do: buben-a }
+    - { typ: pohon, z: buben-a, do: a-120 }
+    - { typ: zaber, z: a-120, do: a2-20 }
+    - { typ: zaber, z: a2-120, do: av-12 }
+    - { typ: zaber, z: a-nat-20, do: a-nat-60, pozn: "jen při natahování" }
+    - { typ: spousteni, z: paka-i, do: av }
+    - { typ: zaber, z: kuzel-a, do: kuzel-ar, uhel: 90 }
+    - { typ: pohani, z: kuzel-ar, do: spojka-ar }
+
+    - { typ: pohon, z: zavazi-b, do: buben-b }
+    - { typ: pohon, z: buben-b, do: b-120 }
+    - { typ: zaber, z: b-120, do: b2-15 }
+    - { typ: zaber, z: b2-120, do: bv-12 }
+    - { typ: zaber, z: b-nat-20, do: b-nat-60, pozn: "jen při natahování" }
+    - { typ: zaber, z: b-16, do: zaverka }
+    - { typ: spousteni, z: b-zdvih, do: kladivo }
+    - { typ: spousteni, z: kladivo, do: zvon }
+    - { typ: blokuje, z: zaverka, do: zaverna-paka }
+    - { typ: blokuje, z: b2-vacka, do: zaverna-paka }
+    - { typ: blokuje, z: zaverna-paka, do: bv }
+    - { typ: spousteni, z: kolik-a, do: zaverna-paka, pozn: "přes odpruženou západku" }
+
+  konstrukce: { typ: flatbed-ram, pocatek: "střed stroje ve výšce hřídelí bubnů", pohled: zepredu, material: "litina" }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. III–V. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
+  - "Rekonstrukce: model/orloj-1881/README.md"

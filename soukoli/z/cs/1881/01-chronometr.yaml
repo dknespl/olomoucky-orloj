@@ -1,0 +1,102 @@
+# Holub 1881, Tab. I–II: chronometr (regulátor), který každou minutu vypouští velký stroj.
+# Počty zubů: červená čísla na listech. Polohy a roztečné průměry: CAD model v měřítku listů (model/chronometr-1881).
+# Jistotu říká `jistota`, pramen `doklad`. Počty zubů jsou červená čísla na listech.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Chronometr olomouckého orloje (návrh, Tab. I–II)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [hodiny, minuty, sekundy, vypousteni]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. I–II"
+  pozn: "Samostatný stroj na konzoli. Řídí čas celého orloje: jednou za minutu vypustí větrník velkého stroje drátem."
+
+stroj:
+  ustroji:
+    - { id: jdouci,  typ: soukoli-jdouci, nazev: "Hlavní soukolí (natahuje krok)" }
+    - { id: krok,    typ: krok,           nazev: "Krok s vlastním závažím" }
+    - { id: kyv,     typ: oscilator,      nazev: "Sekundové kyvadlo" }
+    - { id: rucky,   typ: ukazovaci,  umisteni: cifernik, nazev: "Ručky chronometru" }
+    - { id: vypust,  typ: komplikace, nazev: "Vypouštění velkého stroje" }
+
+  prvky:
+    - { id: zavazi,     typ: zavazi, ustroji: jdouci }
+    - { id: buben,      typ: buben,  ustroji: jdouci, pozn: "1 ot./4 h" }
+    - { id: ctyrhran,   typ: natahovaci-ctyrhran, ustroji: jdouci }
+    - { id: hlavni-kolo, typ: kolo, role: hlavni, ustroji: jdouci, zuby: 120, roztecny_prumer: 117.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: p-minutovy, typ: pastorek, ustroji: jdouci, zuby: 30, roztecny_prumer: 29.3, jistota: dolozeno, doklad: "výkres", pozn: "1 ot./h" }
+    - { id: kolo-2,     typ: kolo, role: minutove, ustroji: jdouci, zuby: 120, roztecny_prumer: 116.7, jistota: dolozeno, doklad: "výkres" }
+    - { id: p-3,        typ: pastorek, ustroji: jdouci, zuby: 20, roztecny_prumer: 19.5, jistota: dolozeno, doklad: "výkres", pozn: "1 ot./10 min" }
+    - { id: kolo-3,     typ: kolo, role: mezitimni, ustroji: jdouci, zuby: 120, roztecny_prumer: 118.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: p-4,        typ: pastorek, ustroji: jdouci, zuby: 12, roztecny_prumer: 11.8, jistota: dolozeno, doklad: "výkres", pozn: "1 ot./min, po minutových skocích" }
+    - { id: kolo-f,     typ: kolo, ustroji: jdouci, zuby: 120, roztecny_prumer: 118.2, jistota: dolozeno, doklad: "výkres", pozn: "kolo f" }
+    - { id: zaverny-kotouc, typ: zaverka, druh: "závěrný kotouč", ustroji: jdouci, jistota: dolozeno, doklad: "výkres", pozn: "kotouč g: zastaví soukolí po jedné otáčce" }
+    - { id: kladka-4,   typ: kladka, ustroji: jdouci, jistota: dolozeno, doklad: "výkres", pozn: "kladka označená 12" }
+    - { id: p-vetrnik,  typ: pastorek, ustroji: jdouci, zuby: 8, roztecny_prumer: 7.9, jistota: dolozeno, doklad: "výkres", pozn: "15 otáček na jeden skok" }
+    - { id: vetrnik,    typ: vetrnik, ustroji: jdouci, jistota: dolozeno, doklad: "výkres", pozn: "s ramenem m" }
+
+    - { id: snura,      typ: lano, druh: snura, ustroji: krok, jistota: predpoklad, pozn: "nekonečná šňůra přes obě kladky se závažíčkem" }
+    - { id: zavazicko,  typ: zavazi, ustroji: krok, jistota: dolozeno, doklad: "výkres", pozn: "závaží kroku; že ho šňůra natahuje jednou za minutu, je předpoklad" }
+    - { id: kladka-kroku, typ: kladka, ustroji: krok, jistota: dolozeno, doklad: "výkres", pozn: "kladka označená 12" }
+    - { id: krokove-kolo, typ: krokove-kolo, ustroji: krok, zuby: 30, vnejsi_prumer: 73.4, jistota: dolozeno, doklad: "výkres", pozn: "kolo a, 1 ot./min" }
+    - { id: krok-typ,   typ: krok, druh: kotvovy, ustroji: krok, pozn: "kotva spojená se závěsem kyvadla; podrobnější druh kroku popis neuvádí" }
+    - { id: kotva,      typ: kotva, ustroji: krok, poloha: [0.0, -116.2] }
+    - { id: zub-b,      typ: vypousteci-kolo, ustroji: krok, jistota: dolozeno, doklad: "výkres", pozn: "zub b na hřídeli krokového kola" }
+    - { id: paka-e,     typ: vypousteci-paka, ustroji: krok, jistota: dolozeno, doklad: "výkres", pozn: "páka e: uvolní rameno m na větrníku" }
+    - { id: kyvadlo,    typ: kyvadlo, perioda: "2 s (kyv 1 s)", kompenzace: rtutove, ustroji: kyv, jistota: dolozeno, doklad: "popis na listu", pozn: "rtuťová kompenzace" }
+
+    - { id: kolo-ruc-a, typ: kolo, ustroji: rucky, zuby: 30, roztecny_prumer: 34.35, jistota: dolozeno, doklad: "výkres", pozn: "jedno z čísel na listu je psané 60" }
+    - { id: p-hodin,    typ: pastorek, ustroji: rucky, zuby: 12, roztecny_prumer: 5.3, jistota: dolozeno, doklad: "výkres" }
+    - { id: kolo-ruc-b, typ: kolo, role: minutove, ustroji: rucky, zuby: 30, roztecny_prumer: 34.35, jistota: dolozeno, doklad: "výkres", pozn: "1 ot./h" }
+    - { id: kolo-hodin, typ: kolo, role: hodinove, ustroji: rucky, zuby: 144, roztecny_prumer: 63.4, jistota: dolozeno, doklad: "výkres", pozn: "1 ot./12 h" }
+    - { id: r-minut,    typ: rucka, ukazuje: "minuty", ustroji: rucky }
+    - { id: r-hodin,    typ: rucka, ukazuje: "hodiny", ustroji: rucky }
+    - { id: r-sekund,   typ: rucka, ukazuje: "sekundy", ustroji: rucky, jistota: predpoklad, pozn: "na hřídeli krokového kola" }
+    - { id: cifernik,   typ: cifernik, ustroji: rucky, vnejsi_prumer: 345 }
+
+    - { id: zdvih-o,    typ: hvezdice, ustroji: vypust, zuby: 10, jistota: dolozeno, doklad: "výkres", pozn: "kolo O, 10 zubů: jeden zdvih za minutu" }
+    - { id: paka-q,     typ: vypousteci-paka, ustroji: vypust, jistota: dolozeno, doklad: "výkres", pozn: "páka q" }
+    - { id: drat-n,     typ: lano, druh: drat, ustroji: vypust, jistota: dolozeno, doklad: "výkres a popis na listu", pozn: "drát n k velkému stroji (02-velky-stroj: paka-i)" }
+
+  hridele:
+    - { id: h1,   nese: [ctyrhran, buben, hlavni-kolo], perioda: "4 h", poloha: [0.0, 103.5] }
+    - { id: h2,   nese: [p-minutovy, kolo-2, kolo-ruc-a, p-hodin], perioda: "1 h", poloha: [0.0, 30.14] }
+    - { id: h3,   nese: [p-3, kolo-3, zdvih-o], perioda: "10 min", poloha: [0.0, -37.95] }
+    - { id: h4,   nese: [p-4, kolo-f, zaverny-kotouc, kladka-4], perioda: "1 min", poloha: [0.0, -103.05] }
+    - { id: hv,   nese: [p-vetrnik, vetrnik], perioda: "15 otáček za minutový skok", poloha: [0.0, -40.0] }
+    - { id: hk,   nese: [krokove-kolo, kladka-kroku, zub-b], perioda: "1 min", poloha: [0.0, -66.14] }
+    - { id: t-minut, osa: ruc, nese: [kolo-ruc-b], perioda: "1 h",  poloha: [0.0, -4.21] }
+    - { id: t-hodin, osa: ruc, nese: [kolo-hodin], perioda: "12 h", poloha: [0.0, -4.21] }
+
+  vazby:
+    - { typ: pohon, z: zavazi, do: buben }
+    - { typ: pohon, z: buben,  do: hlavni-kolo }
+    - { typ: zaber, z: hlavni-kolo, do: p-minutovy }
+    - { typ: zaber, z: kolo-2, do: p-3 }
+    - { typ: zaber, z: kolo-3, do: p-4 }
+    - { typ: zaber, z: kolo-f, do: p-vetrnik }
+    # krok má vlastní závaží; hlavní soukolí ho jen dotahuje
+    - { typ: pohon, z: zavazicko, do: kladka-kroku, pres: snura }
+    - { typ: tok,   z: kladka-4,  do: kladka-kroku, pres: snura, jistota: predpoklad, pozn: "dotažení závažíčka" }
+    # minutový skok hlavního soukolí
+    - { typ: spousteni, z: zub-b, do: paka-e }
+    - { typ: blokuje,   z: paka-e, do: vetrnik }
+    - { typ: blokuje,   z: zaverny-kotouc, do: vetrnik }
+    # ručky
+    - { typ: zaber, z: kolo-ruc-a, do: kolo-ruc-b }
+    - { typ: zaber, z: p-hodin,    do: kolo-hodin }
+    - { typ: pohani, z: kolo-ruc-b, do: r-minut }
+    - { typ: pohani, z: kolo-hodin, do: r-hodin }
+    - { typ: pohani, z: krokove-kolo, do: r-sekund }
+    # signál velkému stroji
+    - { typ: spousteni, z: zdvih-o, do: paka-q }
+    - { typ: spousteni, z: paka-q,  do: drat-n }
+
+  konstrukce: { typ: desky, pocatek: "střed soustavy kol; hřídel bubnu je na y = 103,5", pohled: zepredu, material: "Rothmetallguß, nejspíše červená mosaz; hřídele z anglické lité oceli", pozn: "Hlavní soukolí, krok a ručky jsou ve třech prostorech za sebou; v jednom čelním pohledu se proto kola překrývají." }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. I–II. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
+  - "Rekonstrukce: model/chronometr-1881/README.md"

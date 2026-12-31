@@ -1,0 +1,62 @@
+# Holub 1881, Tab. VII: zvonkohra s hracím válcem.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Zvonkohra (návrh, Tab. VII)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [zvonkohra]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. VII"
+
+stroj:
+  ustroji:
+    - { id: zv, typ: soukoli-zvonici, nazev: "Zvonkohra" }
+
+  prvky:
+    - { id: zavazi,   typ: zavazi, ustroji: zv }
+    - { id: buben,    typ: buben, ustroji: zv }
+    - { id: valec,    typ: hraci-valec, ustroji: zv, jistota: dolozeno, doklad: "výkres", pozn: "válec A s ocelovými kolíky i podle skladby" }
+    - { id: nat-60,   typ: kolo, ustroji: zv, zuby: 60, roztecny_prumer: 283, jistota: dolozeno, doklad: "výkres", pozn: "natahovací kolo" }
+    - { id: nat-20,   typ: pastorek, ustroji: zv, zuby: 20, roztecny_prumer: 94.3, jistota: dolozeno, doklad: "výkres" }
+    - { id: klika,    typ: klika, ustroji: zv }
+    - { id: k-120,    typ: kolo, role: hlavni, ustroji: zv, zuby: 120, roztecny_prumer: 486.4, jistota: dolozeno, doklad: "výkres" }
+    - { id: kolik,    typ: koliky, ustroji: zv, zuby: 1, jistota: dolozeno, doklad: "výkres", pozn: "kolík na hlavním kole: po jedné otáčce stroj zastaví" }
+    - { id: p-20,     typ: pastorek, ustroji: zv, zuby: 20, roztecny_prumer: 81.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-60,     typ: kolo, ustroji: zv, zuby: 60, roztecny_prumer: 199.6, jistota: dolozeno, doklad: "výkres" }
+    - { id: p-12,     typ: pastorek, ustroji: zv, zuby: 12, roztecny_prumer: 39.9, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-sroub,  typ: kolo, ozubeni: snekove, ustroji: zv, zuby: 60, roztecny_prumer: 195, jistota: dolozeno, doklad: "výkres", pozn: "šroubové kolo" }
+    - { id: kotouc,   typ: zaverka, druh: "závěrný kotouč", ustroji: zv, jistota: dolozeno, doklad: "výkres", pozn: "závěrný kotouč" }
+    - { id: sroub,    typ: sroub-bez-konce, chody: 3, ustroji: zv, roztecny_prumer: 34, jistota: dolozeno, doklad: "výkres", pozn: "trojchodý" }
+    - { id: vetrnik,  typ: vetrnik, ustroji: zv, pozn: "600 otáček na otáčku válce" }
+    - { id: zavora,   typ: zaverna-paka, ustroji: zv, pozn: "co zvonkohru vypouští, na listu není" }
+    - { id: paky,     typ: kladivko, pocet: 37, ustroji: zv, jistota: dolozeno, doklad: "výkres", pozn: "37 pák B" }
+    - { id: zvonky,   typ: zvon, pocet: 37, ustroji: zv, jistota: dolozeno, doklad: "popis na listu", pozn: "37 zvonků, tři oktávy" }
+
+  hridele:
+    - { id: h1, nese: [buben, valec, k-120, nat-60, kolik], perioda: "1 skladba", poloha: [0.0, 0.0] }
+    - { id: hn, nese: [nat-20, klika], poloha: [-188.7, 0.0] }
+    - { id: h2, nese: [p-20, k-60], perioda: "1/6 skladby", poloha: [283.7, 0.0] }
+    - { id: h3, nese: [p-12, kotouc, k-sroub], perioda: "1/30 skladby", poloha: [403.5, 0.0] }
+    - { id: hv, nese: [sroub, vetrnik], perioda: "1/600 skladby", smer: rovnobezna, azimut: 90, poloha: [518.0, 0.0] }
+
+  vazby:
+    - { typ: pohon, z: zavazi, do: buben }
+    - { typ: pohon, z: buben, do: k-120 }
+    - { typ: spojka, z: buben, do: valec, druh: pevna }
+    - { typ: zaber, z: nat-20, do: nat-60, pozn: "jen při natahování" }
+    - { typ: zaber, z: k-120, do: p-20 }
+    - { typ: zaber, z: k-60, do: p-12 }
+    - { typ: zaber, z: k-sroub, do: sroub, uhel: 90 }
+    - { typ: spousteni, z: valec, do: paky }
+    - { typ: spousteni, z: paky, do: zvonky }
+    - { typ: spousteni, z: kolik, do: zavora }
+    - { typ: blokuje, z: zavora, do: kotouc }
+
+  konstrukce: { typ: flatbed-ram, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. VII. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
+  - "Holubův dopis z 29. 11. 1881 (tři oktávy zvonků)."

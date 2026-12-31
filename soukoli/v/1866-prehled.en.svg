@@ -1,0 +1,120 @@
+<svg viewBox="0 0 1495 541" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,'Times New Roman',serif" role="img">
+<title>Olomouc astronomical clock — restoration design of 1866 (Hollub and Schmidt)</title>
+<rect width="1495" height="541" fill="#f4eedd"/>
+<path d="M476,120.0 L524,120.0 L524,141.0 L575,141.0" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M582,141.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M772,141.0 L790,141.0 L790,141.0 L851,141.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M858,141.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M476,162.0 L494,162.0 L494,440.0 L575,440.0" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M582,440.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M476,134.0 L514,134.0 L514,246.0 L575,246.0" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M582,246.0 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M772,255.0 L800,255.0 L800,246.0 L851,246.0" fill="none" stroke="#9a3b2e" stroke-width="1.6"/>
+<path d="M858,246.0 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M476,148.0 L504,148.0 L504,343.0 L575,343.0" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M582,343.0 l-9,-4 v8 z" fill="#9a3b2e"/>
+<path d="M230,440.0 L241.3,440.0 L241.3,311 L544,311 L544,361.0 L575,361.0" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M582,361.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M772,352.0 L810,352.0 L810,352.0 L851,352.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M858,352.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M1048,343.0 L1076,343.0 L1076,352.0 L1257.8,352.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M1264.8,352.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M1048,361.0 L1066,361.0 L1066,440.0 L1257.8,440.0" fill="none" stroke="#33506b" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<path d="M1264.8,440.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M230,141.0 L248,141.0 L248,141.0 L279,141.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M286,141.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M230,255.0 L234.0,255.0 L234.0,214 L534,214 L534,264.0 L575,264.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M582,264.0 l-9,-4 v8 z" fill="#33506b"/>
+<path d="M230,352.0 L237.7,352.0 L237.7,205 L820,205 L820,264.0 L851,264.0" fill="none" stroke="#33506b" stroke-width="1.6"/>
+<path d="M858,264.0 l-9,-4 v8 z" fill="#33506b"/>
+<rect x="40" y="106" width="190" height="70" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="286" y="106" width="190" height="70" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="582" y="106" width="190" height="70" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="858" y="106" width="190" height="70" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="40" y="228" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="582" y="228" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="40" y="325" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="858" y="228" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="40" y="413" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="582" y="325" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="582" y="413" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="858" y="325" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="1264.8" y="325" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5"/>
+<rect x="1264.8" y="413" width="190" height="54" rx="3" fill="#f4eedd" stroke="#1f1c14" stroke-width="1.5" stroke-dasharray="1.5 4"/>
+<line x1="40" y1="497" x2="66" y2="497" stroke="#33506b" stroke-width="1.6"/>
+<line x1="172.4" y1="497" x2="198.4" y2="497" stroke="#9a3b2e" stroke-width="1.6"/>
+<line x1="315.8" y1="497" x2="341.8" y2="497" stroke="#1f1c14" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="410.0" y1="497" x2="436.0" y2="497" stroke="#1f1c14" stroke-width="1.6" stroke-dasharray="1.5 4"/>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1250.8" y="347.0" font-size="10" text-anchor="end"  fill="#f4eedd">ball on the moon hand</text>
+<text x="1250.8" y="347.0" font-size="10" text-anchor="end"  fill="#33506b">ball on the moon hand</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1250.8" y="435.0" font-size="10" text-anchor="end"  fill="#f4eedd">drive of the calendar unknown</text>
+<text x="1250.8" y="435.0" font-size="10" text-anchor="end"  fill="#33506b">drive of the calendar unknown</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="482.2" y="305.0" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="482.2" y="305.0" font-size="13" text-anchor="start" font-weight="bold" fill="#33506b">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1054.2" y="404.5" font-size="13" text-anchor="start" font-weight="bold" fill="#f4eedd">?</text>
+<text x="1054.2" y="404.5" font-size="13" text-anchor="start" font-weight="bold" fill="#33506b">?</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="126" font-size="13" text-anchor="start"  fill="#f4eedd">Drive of the normal</text>
+<text x="52" y="126" font-size="13" text-anchor="start"  fill="#1f1c14">Drive of the normal</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="142" font-size="13" text-anchor="start"  fill="#f4eedd">movement</text>
+<text x="52" y="142" font-size="13" text-anchor="start"  fill="#1f1c14">movement</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="298" y="126" font-size="13" text-anchor="start"  fill="#f4eedd">Normal movement with</text>
+<text x="298" y="126" font-size="13" text-anchor="start"  fill="#1f1c14">Normal movement with</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="298" y="142" font-size="13" text-anchor="start"  fill="#f4eedd">remontoire</text>
+<text x="298" y="142" font-size="13" text-anchor="start"  fill="#1f1c14">remontoire</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="126" font-size="13" text-anchor="start"  fill="#f4eedd">Escapement of the</text>
+<text x="594" y="126" font-size="13" text-anchor="start"  fill="#1f1c14">Escapement of the</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="142" font-size="13" text-anchor="start"  fill="#f4eedd">normal movement (free</text>
+<text x="594" y="142" font-size="13" text-anchor="start"  fill="#1f1c14">normal movement (free</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="158" font-size="13" text-anchor="start"  fill="#f4eedd">gravity)</text>
+<text x="594" y="158" font-size="13" text-anchor="start"  fill="#1f1c14">gravity)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="870" y="126" font-size="13" text-anchor="start"  fill="#f4eedd">Pendulum of the normal</text>
+<text x="870" y="126" font-size="13" text-anchor="start"  fill="#1f1c14">Pendulum of the normal</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="870" y="142" font-size="13" text-anchor="start"  fill="#f4eedd">movement</text>
+<text x="870" y="142" font-size="13" text-anchor="start"  fill="#1f1c14">movement</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="248" font-size="13" text-anchor="start"  fill="#f4eedd">Drive of the quarter</text>
+<text x="52" y="248" font-size="13" text-anchor="start"  fill="#1f1c14">Drive of the quarter</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="264" font-size="13" text-anchor="start"  fill="#f4eedd">striking</text>
+<text x="52" y="264" font-size="13" text-anchor="start"  fill="#1f1c14">striking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="248" font-size="13" text-anchor="start"  fill="#f4eedd">Quarter striking</text>
+<text x="594" y="248" font-size="13" text-anchor="start"  fill="#1f1c14">Quarter striking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="345" font-size="13" text-anchor="start"  fill="#f4eedd">Drive of the hour</text>
+<text x="52" y="345" font-size="13" text-anchor="start"  fill="#1f1c14">Drive of the hour</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="361" font-size="13" text-anchor="start"  fill="#f4eedd">striking</text>
+<text x="52" y="361" font-size="13" text-anchor="start"  fill="#1f1c14">striking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="870" y="248" font-size="13" text-anchor="start"  fill="#f4eedd">Hour striking</text>
+<text x="870" y="248" font-size="13" text-anchor="start"  fill="#1f1c14">Hour striking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="433" font-size="13" text-anchor="start"  fill="#f4eedd">Drive of the main</text>
+<text x="52" y="433" font-size="13" text-anchor="start"  fill="#1f1c14">Drive of the main</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="52" y="449" font-size="13" text-anchor="start"  fill="#f4eedd">movement</text>
+<text x="52" y="449" font-size="13" text-anchor="start"  fill="#1f1c14">movement</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="345" font-size="13" text-anchor="start"  fill="#f4eedd">Main movement</text>
+<text x="594" y="345" font-size="13" text-anchor="start"  fill="#1f1c14">Main movement</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="361" font-size="13" text-anchor="start"  fill="#f4eedd">(astronomical)</text>
+<text x="594" y="361" font-size="13" text-anchor="start"  fill="#1f1c14">(astronomical)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="433" font-size="13" text-anchor="start"  fill="#f4eedd">Normal clock</text>
+<text x="594" y="433" font-size="13" text-anchor="start"  fill="#1f1c14">Normal clock</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="594" y="449" font-size="13" text-anchor="start"  fill="#f4eedd">(transparent dial)</text>
+<text x="594" y="449" font-size="13" text-anchor="start"  fill="#1f1c14">(transparent dial)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="870" y="345" font-size="13" text-anchor="start"  fill="#f4eedd">Astrolabe (Schmidt)</text>
+<text x="870" y="345" font-size="13" text-anchor="start"  fill="#1f1c14">Astrolabe (Schmidt)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1276.8" y="345" font-size="13" text-anchor="start"  fill="#f4eedd">Moon phase</text>
+<text x="1276.8" y="345" font-size="13" text-anchor="start"  fill="#1f1c14">Moon phase</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1276.8" y="433" font-size="13" text-anchor="start"  fill="#f4eedd">Calendar (Hollub&#x27;s</text>
+<text x="1276.8" y="433" font-size="13" text-anchor="start"  fill="#1f1c14">Calendar (Hollub&#x27;s</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="7.15" stroke-linejoin="round" x="1276.8" y="449" font-size="13" text-anchor="start"  fill="#f4eedd">arrangement)</text>
+<text x="1276.8" y="449" font-size="13" text-anchor="start"  fill="#1f1c14">arrangement)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="74" y="501" font-size="10.5" text-anchor="start"  fill="#f4eedd">flow of motion</text>
+<text x="74" y="501" font-size="10.5" text-anchor="start"  fill="#6b6253">flow of motion</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="206.4" y="501" font-size="10.5" text-anchor="start"  fill="#f4eedd">let-off, locking</text>
+<text x="206.4" y="501" font-size="10.5" text-anchor="start"  fill="#6b6253">let-off, locking</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="349.8" y="501" font-size="10.5" text-anchor="start"  fill="#f4eedd">assumed</text>
+<text x="349.8" y="501" font-size="10.5" text-anchor="start"  fill="#6b6253">assumed</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.78" stroke-linejoin="round" x="444.0" y="501" font-size="10.5" text-anchor="start"  fill="#f4eedd">missing in the source</text>
+<text x="444.0" y="501" font-size="10.5" text-anchor="start"  fill="#6b6253">missing in the source</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="5.5" stroke-linejoin="round" x="1455" y="525" font-size="10" text-anchor="end" font-style="italic" fill="#f4eedd">horonotace · overview of assemblies</text>
+<text x="1455" y="525" font-size="10" text-anchor="end" font-style="italic" fill="#6b6253">horonotace · overview of assemblies</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="10.45" stroke-linejoin="round" x="40" y="38" font-size="19" text-anchor="start"  fill="#f4eedd">Olomouc astronomical clock — restoration design of 1866 (Hollub and Schmidt)</text>
+<text x="40" y="38" font-size="19" text-anchor="start"  fill="#1f1c14">Olomouc astronomical clock — restoration design of 1866 (Hollub and Schmidt)</text>
+<text aria-hidden="true" stroke="#f4eedd" stroke-width="6.05" stroke-linejoin="round" x="40" y="58" font-size="11" text-anchor="start"  fill="#f4eedd">Overview of assemblies: where the motion goes and what lets off what</text>
+<text x="40" y="58" font-size="11" text-anchor="start"  fill="#6b6253">Overview of assemblies: where the motion goes and what lets off what</text>
+</svg>

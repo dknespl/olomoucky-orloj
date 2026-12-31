@@ -163,4 +163,34 @@ addEventListener('DOMContentLoaded', () => {
     if (by > 0 && by !== 1 && e.target.tagName === 'CANVAS') e.target.dispatchEvent(new WheelEvent('wheel', { deltaY: -100 * Math.log(by), ctrlKey: true, clientX: e.clientX, clientY: e.clientY, bubbles: true, cancelable: true }));
   });
 });
+</script><link rel="stylesheet" href="../soukoli/diagram-view.css?v=a12631b23a"><link rel="stylesheet" href="../soukoli/soukoli.css?v=a19193ca8d">
+<style>
+#soukoli-otevrit{display:flex;align-items:center;justify-content:center;gap:.6rem;margin:.7rem 1rem .1rem;flex:none}#soukoli-otevrit svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.6;flex:none}
+#okno-soukoli{width:min(66rem,calc(100% - 1.6rem));max-width:none;height:calc(100dvh - 2rem);max-height:none;padding:0}#okno-soukoli[open]{display:flex;flex-direction:column}
+#okno-soukoli>header{flex:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem .8rem .7rem 1.4rem;border-bottom:1px solid var(--cara)}#okno-soukoli>header h2{margin:0;font-size:1.3rem;line-height:1.2}#okno-soukoli>header button{flex:none}
+#okno-soukoli>div{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:1.1rem 1.4rem 2rem}#okno-soukoli .soukoli>h2{display:none}#okno-soukoli .uvod{margin-top:0}
+@media(max-width:800px){#okno-soukoli{width:100%;height:100dvh;margin:0;border:0;border-radius:0}#okno-soukoli>header{padding:.5rem .6rem .5rem 1rem}#okno-soukoli>div{padding:1rem 1rem calc(1.5rem + env(safe-area-inset-bottom))}#soukoli-otevrit{margin-top:.6rem}}
+</style>
+<script type="module">
+// The gear train of this version: a button in the panel opens it over the model. The section and its script load only then. #soukoli after the question mark opens it at once.
+const words = {"title": ["Soukolí", "Gear train", "Räderwerk"], "open": ["Soukolí a převody", "Gear train and ratios", "Räderwerk und Übersetzungen"], "close": ["Zavřít", "Close", "Schließen"], "wait": ["Načítám…", "Loading…", "Wird geladen…"], "lost": ["Soukolí se nepodařilo načíst. Zkuste stránku obnovit.", "The gear train could not be loaded. Try to reload the page.", "Das Räderwerk konnte nicht geladen werden. Bitte die Seite neu laden."]}, name = ["1955", "1955", "1955"], L = { cs: 0, en: 1, de: 2 }, root = document.documentElement, panel = document.querySelector('aside');
+const button = document.createElement('button'), box = document.createElement('dialog');
+button.id = 'soukoli-otevrit'; button.type = 'button'; button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6.2"/><circle cx="9" cy="14" r="1.4"/><circle cx="18" cy="6.6" r="3.4"/><circle cx="18" cy="6.6" r=".7"/><path d="M9 6.2v1.6M9 20.2v1.6M1.2 14h1.6M3.5 8.5l1.1 1.1M3.5 19.5l1.1-1.1M14.5 19.5l-1.1-1.1M15.2 14h1.6"/></svg><span></span>';
+box.id = 'okno-soukoli'; box.setAttribute('aria-labelledby', 'nadpis-soukoli'); box.innerHTML = '<header><h2 id="nadpis-soukoli"></h2><button type="button" class="ikona"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div tabindex="-1"></div>';
+panel.querySelector('#zalozky').after(button); document.body.append(box);
+const place = box.querySelector('div'), l = () => root.lang in L ? root.lang : 'cs'; let all, shown;
+const label = () => { const i = L[l()]; button.querySelector('span').textContent = words.open[i]; box.querySelector('h2').textContent = `${words.title[i]}, ${name[i]}`; const x = box.querySelector('header button'); x.title = words.close[i]; x.setAttribute('aria-label', words.close[i]); };
+async function fill() {
+  const lang = l(); if (shown === lang) return;
+  if (!all) place.textContent = words.wait[L[lang]];
+  try {
+    const [texts, { live }] = await Promise.all([all ?? fetch('../soukoli/1955.json?v=153ae0f39f').then(r => { if (!r.ok) throw r.status; return r.json(); }), import('../soukoli/soukoli.js?v=0baeb2163e')]);
+    all = texts; if (l() !== lang) return fill();
+    place.innerHTML = texts[lang]; shown = lang; live(place.querySelector('.soukoli')); place.scrollTop = 0;
+  } catch { place.textContent = words.lost[L[lang]]; }
+}
+const open = () => { box.showModal(); fill(); };
+button.onclick = open; box.querySelector('header button').onclick = () => box.close(); box.addEventListener('click', e => { if (e.target === box) box.close(); });
+label(); new MutationObserver(() => { label(); if (box.open) fill(); }).observe(root, { attributes: true, attributeFilter: ['lang'] });
+if (new URLSearchParams(location.search).has('soukoli')) open();
 </script></body></html>

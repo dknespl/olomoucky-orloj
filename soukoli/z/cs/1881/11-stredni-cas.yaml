@@ -1,0 +1,38 @@
+# Holub 1881, Tab. XIII: ručkové soukolí středního času.
+horonotace: "0.3"
+
+hlavicka:
+  nazev: "Ručkové soukolí středního času (návrh, Tab. XIII)"
+  autor: "Johann Holub"
+  misto: "Olomouc"
+  datace: "1881"
+  typ: orloj
+  funkce: [hodiny, minuty]
+  sbirka: "Zemský archiv v Opavě, pobočka Olomouc"
+  inv: "VIII/2, Tab. XIII"
+
+stroj:
+  ustroji:
+    - { id: rucky, typ: ukazovaci, pohon: odvozeny, nazev: "Ručkové soukolí" }
+  prvky:
+    - { id: vstup,   typ: vstup, ustroji: rucky, odkud: { soubor: 02-velky-stroj.yaml, prvek: spojka-ar }, jistota: odvozeno, pozn: "1 ot./h" }
+    - { id: k-60-a,  typ: kolo, role: minutove, ustroji: rucky, zuby: 60, roztecny_prumer: 154.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: k-60-b,  typ: kolo, role: stridne, ustroji: rucky, zuby: 60, roztecny_prumer: 154.1, jistota: dolozeno, doklad: "výkres" }
+    - { id: p-12,    typ: pastorek, ustroji: rucky, zuby: 12, roztecny_prumer: 23.7, jistota: dolozeno, doklad: "výkres", pozn: "kreslený průměr neodpovídá počtu zubů" }
+    - { id: k-144,   typ: kolo, role: hodinove, ustroji: rucky, zuby: 144, roztecny_prumer: 284.5, jistota: dolozeno, doklad: "výkres", pozn: "kreslený průměr neodpovídá počtu zubů" }
+    - { id: r-minut, typ: rucka, ukazuje: "minuty", ustroji: rucky }
+    - { id: r-hodin, typ: rucka, ukazuje: "hodiny", ustroji: rucky }
+  hridele:
+    - { id: h-m, osa: stred, nese: [vstup, k-60-a], perioda: "1 h", smysl: po-smeru, poloha: [0.0, 0.0] }
+    - { id: h-p, nese: [k-60-b, p-12], perioda: "1 h", poloha: [0.0, -154.1] }
+    - { id: h-h, osa: stred, nese: [k-144], perioda: "12 h", poloha: [0.0, 0.0], pozn: "hodinová trubka" }
+  vazby:
+    - { typ: tok, z: vstup, do: k-60-a }
+    - { typ: zaber, z: k-60-a, do: k-60-b }
+    - { typ: zaber, z: p-12, do: k-144 }
+    - { typ: pohani, z: k-60-a, do: r-minut }
+    - { typ: pohani, z: k-144, do: r-hodin }
+  konstrukce: { typ: desky, pohled: zepredu }
+
+reference:
+  - "Johann Holub, návrh olomouckého orloje 1881, Tab. XIII. Zemský archiv v Opavě, pobočka Olomouc, sign. VIII/2."
