@@ -9,7 +9,7 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 - hypotetická podoba po [renesanční přestavbě z let 1573–1575](https://dknespl.github.io/olomoucky-orloj/1575/) a po [opravě v letech 1661–1662](https://dknespl.github.io/olomoucky-orloj/1662/)
 - [barokní orloj po přestavbě z let 1746–1747](https://dknespl.github.io/olomoucky-orloj/1747/)
 - [barokní orloj po Briegelově opravě z let 1810–1811](https://dknespl.github.io/olomoucky-orloj/1811/)
-- [stroj podle Leowillova řezu z roku 1832](https://dknespl.github.io/olomoucky-orloj/1832/), bez líce
+- [Leowillův návrh z roku 1832](https://dknespl.github.io/olomoucky-orloj/1832/), který se podle literatury neuskutečnil: líc podle jeho listu a stroj za ním
 - [návrh připisovaný Janu Prokešovi](https://dknespl.github.io/olomoucky-orloj/1866-prokes/) podle dřevěného modelu, orloj podle něj nikdy nevznikl
 - [první Holubův projekt z roku 1866](https://dknespl.github.io/olomoucky-orloj/1866/): líc, stroje za ním a vnitřek měsíční koule
 - [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny

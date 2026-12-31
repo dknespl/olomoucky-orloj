@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="cs" data-model="1832"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Leowillův návrh obnovy (1832–1834) – Olomoucký orloj</title><meta name="description" content="Olomoucký hodinář nakreslil pro magistrát řez strojem a nový líc s dalšími figurami. Zda řez zachycuje starý stroj, nebo návrh nového, je otevřené. Model ukazuje jen stroj, bez líce."><meta name="robots" content="noindex"><meta property="og:title" content="Leowillův návrh obnovy (1832–1834) – Olomoucký orloj"><meta property="og:description" content="Olomoucký hodinář nakreslil pro magistrát řez strojem a nový líc s dalšími figurami. Zda řez zachycuje starý stroj, nebo návrh nového, je otevřené. Model ukazuje jen stroj, bez líce."><meta property="og:image" content="https://dknespl.github.io/olomoucky-orloj/obrazky/1832.jpg">
+<html lang="cs" data-state="1832"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leowillův návrh obnovy (1832–1834) – Olomoucký orloj</title><meta name="description" content="Olomoucký hodinář nakreslil pro magistrát řez strojem a nový líc s dalšími figurami. Podle literatury se návrh neuskutečnil. Model ukazuje stroj i líc, barvy líce jsou domněnka."><meta name="robots" content="noindex"><meta property="og:title" content="Leowillův návrh obnovy (1832–1834) – Olomoucký orloj"><meta property="og:description" content="Olomoucký hodinář nakreslil pro magistrát řez strojem a nový líc s dalšími figurami. Podle literatury se návrh neuskutečnil. Model ukazuje stroj i líc, barvy líce jsou domněnka."><meta property="og:image" content="https://dknespl.github.io/olomoucky-orloj/obrazky/1832.jpg">
 <script>try{const v=localStorage.vzhled||(matchMedia('(prefers-color-scheme: dark)').matches?'tmavy':'svetly');document.documentElement.dataset.vzhled=v}catch{}</script>
 <style>
 /* Colours come from the object itself: brass, blued steel, the silvered dial, cast iron. */
@@ -83,18 +83,17 @@ body{grid-template:minmax(0,1fr)/minmax(0,1fr) auto}#nahore{left:max(.9rem,env(s
 #prohlidka{grid-area:1/2;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:100dvh;overflow-y:auto;overscroll-behavior:contain;align-content:start;grid-auto-rows:max-content;border-left:1px solid var(--cara);padding-right:env(safe-area-inset-right)}
 #zastavky{order:0;padding-block:.35rem}/* the arrows beside the heading, the text over the whole width */#karta #zastavka{display:contents}.zahlavi{grid-area:1/2}#dalsi{grid-area:1/3}body #zast-text{grid-area:2/1/3/4;max-height:none;margin:0}#karta{align-content:start}
 aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:auto;border-width:0 0 0 1px;border-radius:0;box-shadow:-10px 0 40px rgba(0,0,0,.3);padding-right:env(safe-area-inset-right)}}
-/* what the plain models have on top of the viewer of 1881 */
+/* what the faces have on top of the viewer of 1881 */
+#stavy{pointer-events:auto;margin:.6rem 0 .1rem}#stavy button{min-width:4.2rem;font-weight:600}
 #nacitam{background:var(--plocha);place-self:center;inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);padding:.7rem 1.1rem;border-radius:10px;border:1px solid var(--cara)}
-#pozor{display:flex;gap:.5rem;align-items:flex-start;pointer-events:auto;margin:.7rem 0 0;padding:.5rem .3rem .5rem .8rem;max-width:21rem;border-left:3px solid var(--akcent);background:var(--plna);border-radius:0 8px 8px 0;font-size:.87rem;line-height:1.42;text-wrap:pretty}#pozor[hidden]{display:none}
-#pozor button{flex:none;border:0;background:none;padding:.2rem;min-height:0;width:1.9rem;height:1.9rem;backdrop-filter:none;-webkit-backdrop-filter:none}#pozor svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;display:block;margin:auto}#pozor p{margin:0;flex:1}
-#fotky{margin-top:.8rem}#fotky ul{margin:.4rem 0;padding-left:1.1rem}#fotky li{margin:.25rem 0;overflow-wrap:anywhere}#fotky p{margin:.5rem 0 0}#fotky a{color:inherit}
-[data-stoji] :is(#hrat,#cas,#rychlost,#h-datum,#zalozky,.klid){display:none}[data-stoji] #stav{flex-basis:100%}[data-stoji] h1{max-width:21rem;text-wrap:balance}/* a long name must not push the card over the front */
+figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--cara)}figcaption{margin:.5rem 0 0;font-size:.87rem;color:var(--tlumeny);text-wrap:pretty}
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){#hud,#stav{display:none!important}/* the controls show them too */#stavy{margin:.2rem 0 0}#stavy button{min-width:3.6rem}#zastavka{min-height:9.6rem}}
 #barvy{margin:.3rem 0 0}#legenda{list-style:none;margin:.7rem 0 0;padding:0;font-size:.87rem}#legenda li{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}#legenda i{flex:none;width:.95rem;height:.95rem;border-radius:3px;border:1px solid var(--cara)}
-@media(max-width:800px),(max-height:520px) and (orientation:landscape){#hud{display:none!important}/* the controls show it too */#pozor{max-width:none;margin:0 0 .5rem;padding-block:.35rem}#zastavka{min-height:9.6rem}/* at most five lines and a half: a longer text scrolls and the model keeps its room */#zast-text{max-height:min(7.4rem,15dvh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 </style></head><body>
 <main id="scena"><div id="nacitam" data-t="loading" role="status"></div>
-<header id="nahore"><a id="zpet" href="../" data-t="back"></a><p class="nad" data-t="over"></p><h1 id="jmeno"></h1><p id="h-datum"></p>
-<div id="pozor" role="note"><p></p><button data-l="hideNotice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+<header id="nahore"><a id="zpet" href="../" data-t="back"></a><p class="nad" data-t="over"></p><h1 id="jmeno"></h1>
+<div id="stavy" class="dily" role="group" data-l="states"></div><p id="h-datum"></p>
+<dl id="hud"></dl></header>
 <div id="vpravo"><button id="panel-btn" aria-expanded="true" data-t="controls"></button><div id="jazyk" role="group" aria-label="Jazyk, Language, Sprache"><button lang="cs" aria-label="Čeština">CS</button><button lang="en" aria-label="English">EN</button><button lang="de" aria-label="Deutsch">DE</button></div>
 <button id="vzhled" class="ikona" data-l="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
 <button id="cela" class="ikona" data-l="full"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
@@ -105,20 +104,22 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 <div class="sklo"><div id="karta"><button id="predchozi" data-l="prev">‹</button>
 <div id="zastavka" aria-live="polite"><div class="zahlavi"><div><p id="zast-poradi"></p><h2 id="zast-nazev"></h2></div><button id="zast-akce" hidden></button></div><p id="zast-text"></p></div>
 <button id="dalsi" class="hlavni" data-l="next">›</button></div>
-<div id="ovladac"><p id="stav"></p></div></div>
+<div id="ovladac"><p id="stav" data-t="note"></p></div></div>
 </section>
 <aside data-l="controls"><div class="hlava"><h2 data-t="controls"></h2><button id="lab-zavrit" class="ikona" data-l="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div id="zalozky" role="tablist" data-l="parts"><button role="tab" data-tab="cas" aria-selected="true" data-t="tabTime"></button><button role="tab" data-tab="model" aria-selected="false" data-t="tabModel"></button></div>
 <div class="list" role="tabpanel" data-panel="cas">
 <section id="kdy"></section>
-<section><h3 data-t="shows"></h3><dl class="cisla" id="udaje" style="margin:0"></dl></section></div>
+<section><h3 data-t="shows"></h3><dl class="cisla" id="cisla" style="margin:0"></dl><p class="pozn" data-t="note"></p></section>
+<section id="pohled"><h3 data-t="display"></h3><div class="rada"><button id="sklo" data-t="aGlass"></button></div></section></div>
 <div class="list" role="tabpanel" data-panel="model" hidden>
-<section id="podle" hidden><h3 id="barvy-nadpis"></h3><div class="dily" id="barvy" role="group"><button data-barvy="0"></button><button data-barvy="1"></button></div><ul id="legenda"></ul></section>
-<section><h3 data-t="whatis"></h3><p class="pozn" id="zverejneni" style="margin-top:0"></p></section>
-<section id="vyklad" hidden><h3></h3></section><section><h3 data-t="moves"></h3><p class="pozn" id="hyba" style="margin-top:0"></p><p class="pozn" id="stoji"></p></section>
-<section><h3 data-t="credits"></h3><p class="pozn" id="autor" style="margin-top:0"></p><div id="fotky" class="pozn" hidden><b></b><ul></ul><p></p></div><p class="pozn" data-t="lib"></p></section></div></aside>
+<section id="podle" hidden><h3 id="barvy-nadpis"></h3><div class="dily" id="barvy" role="group"><button data-barvy="0"></button><button data-barvy="1"></button></div><ul id="legenda" hidden></ul></section>
+<section><h3 data-t="whatis"></h3><p class="pozn" id="zverejneni" style="margin-top:0;white-space:pre-line"></p></section>
+<section><h3 data-t="moves"></h3><p class="pozn" data-t="moves1" style="margin-top:0"></p><p class="pozn" data-t="moves2"></p></section>
+<section id="pozdeji" hidden><h3 data-t="later"></h3><figure><img alt="" loading="lazy" width="646" height="1515" data-src="../obrazky/1863-velky.jpg"><figcaption></figcaption></figure></section>
+<section><h3 data-t="credits"></h3><p class="pozn" data-t="author" style="margin-top:0"></p><p class="pozn" data-t="lib"></p></section></div></aside>
 <dialog id="napoveda"><h2></h2><dl></dl><form method="dialog"><button class="hlavni"></button></form></dialog>
-<script type="module">window.MODEL={"base":"../modely/","version":{"1832":"edf4dc6401","1866-koule":"04bf6a3191","1866-stroj":"b4ab911a93","1866":"302000c1ba","1881-gotika":"7d9795eb81","1955-stroj":"012e7115f2","1955":"f746e4e562"},"pictures":"520e07b566"};await import("../modely/app.js?v=1e1a8fcef0")</script><style>
+<script type="module">window.LIC={"states":["1832"],"base":"../lic-1832/","version":"9bf95904b2","pictures":"8456ab1a7b","about":{"1832":{"cs":"Líc podle výkresu, který Ludwig Leowille datoval 28. září 1832. Podle literatury se návrh neuskutečnil a nakolik kreslí starší stav orloje, nevíme. Rozvržení, obrysy, figury a jejich předměty jsou z výkresu. Ten je šedý a ukazuje orloj jen zepředu, barvy a hloubka jsou proto domněnka. Figury a malby vytvořil podle výkresu generativní model. Postavy, které Leowille nakreslil nahé, jsou v modelu oblečené nebo zahalené.","en":"The front after a drawing that Ludwig Leowille dated 28 September 1832. According to the literature the design was not carried out, and how far it records the older state of the clock is not known. The layout, the outlines, the figures and what they hold come from the drawing. It is grey and shows the clock only from the front, so the colours and the depth are conjecture. The figures and paintings were made after the drawing by a generative model. Figures that Leowille drew nude are clothed or draped in the model.","de":"Die Schauseite nach einer Zeichnung, die Ludwig Leowille auf den 28. September 1832 datierte. Nach der Literatur wurde der Entwurf nicht ausgeführt, und wie weit er den älteren Zustand der Uhr zeigt, wissen wir nicht. Aufteilung, Umrisse, Figuren und ihre Gegenstände stammen aus der Zeichnung. Sie ist grau und zeigt die Uhr nur von vorn, Farben und Tiefe sind daher eine Vermutung. Figuren und Malereien schuf ein generatives Modell nach der Zeichnung. Gestalten, die Leowille nackt zeichnete, sind im Modell bekleidet oder verhüllt."}},"room":"edf4dc6401"};await import("../lic-1832/app.js?v=8682feef7f")</script><style>
 #navod{position:absolute;z-index:3;left:50%;bottom:.7rem;transform:translateX(-50%);display:flex;align-items:center;gap:.3rem 1.3rem;padding:.55rem .5rem .55rem 1rem;border:1px solid var(--cara);border-radius:14px;background:var(--plna);box-shadow:var(--stin);width:max-content;max-width:calc(100% - 1.6rem)}
 #navod ul{display:flex;gap:.3rem 1.3rem;margin:0;padding:0;list-style:none}#navod li{display:flex;align-items:center;gap:.55rem;font-size:.87rem;line-height:1.3}#navod li b{display:block;font-size:.95rem}#navod li svg{flex:none;width:1.5rem;height:1.5rem;stroke:var(--akcent)}
 #navod svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#navod button{flex:none;border:0;background:none;padding:0;width:2.4rem;height:2.4rem;display:grid;place-items:center;backdrop-filter:none;-webkit-backdrop-filter:none}#navod button svg{width:1.15rem;height:1.15rem}
