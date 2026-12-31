@@ -40,7 +40,7 @@ movement:
     - { id: rozvod,   type: indication, drive: derived, position: [1, 1], name: "Drive from the movement", description: "1 turn/h, 1 turn in 12 h", certainty: inferred, evidence: "lantern wheel CH 940; pinion calculated" }
     - { id: mesic,    type: indication, drive: derived, position: [2, 0], name: "Moon", description: "one turn in 24 h 50.5 min", certainty: documented, evidence: "CH 938" }
     - { id: slunce,   type: indication, drive: derived, position: [2, 1], name: "Sun", description: "one turn in 24 h", certainty: documented, evidence: "CH 939" }
-    - { id: sit,      type: complication, drive: derived, position: [3, 1], name: "Zodiac and stars", description: "366 turns in 365 days", certainty: documented, evidence: "CH 936, 937 and 939" }
+    - { id: sit,      type: complication, drive: derived, position: [3, 2], name: "Zodiac and stars", description: "366 turns in 365 days", certainty: documented, evidence: "CH 936, 937 and 939" }
     - { id: faze,     type: complication, drive: derived, position: [3, 0], name: "Moon globe", description: "1 turn in 29.5 days", certainty: documented, evidence: "CH 942 and 943" }
     - { id: kalendar, type: complication, drive: derived, position: [2, 2], name: "Calendar", description: "1 turn in 365 days", certainty: documented, evidence: "CH 935; the gearing to it is missing" }
 
@@ -79,7 +79,7 @@ movement:
     - { id: h-hnaci,    position: [-938.832, -219.483], carries: [p-hnaci], period: "1 h", certainty: assumed, evidence: "direction from the drawing Leowille 1832, sheet 1, Fig. VII" }
     - { id: h-cevky,    position: [-682.214, -103.366], carries: [kolo-72, cevky-57], period: "12 h", certainty: inferred, evidence: "114 : 57; position only by direction from the drawing Leowille 1832, sheet 1, Fig. VII" }
     - { id: h-mesic,    position: [0, 0], axis: os-astrolab, carries: [kolo-118, kolo-59, r-mesic], period: "472/19 h", sense: clockwise, certainty: inferred, evidence: "24 h · 118/114" }
-    - { id: h-slunce,   position: [0, 0], axis: os-astrolab, carries: [kolo-114, r-slunce, koliky-30], period: "24 h", sense: clockwise, certainty: inferred, evidence: "the Sun hand passes 24 hours in a day" }
+    - { id: h-slunce,   position: [0, 0], axis: os-astrolab, carries: [koliky-30, r-slunce, kolo-114], period: "24 h", sense: clockwise, certainty: inferred, evidence: "the Sun hand passes 24 hours in a day" }
     - { id: h-p6,       position: [-72.258, -206.404], carrier: h-slunce, carries: [p-6], period: "3 d", certainty: inferred, evidence: "29.5 d · 6/59" }
     - { id: h-30,       position: [-33.145, -321.033], carrier: h-slunce, carries: [kolo-30, p-3], period: "15 d", certainty: inferred, evidence: "29.5 d · 30/59" }
     - { id: h-sit,      position: [0, 0], axis: os-astrolab, carrier: h-slunce, carries: [kolo-73, rete], period: "365 d", sense: clockwise, certainty: inferred, evidence: "15 d · 73/3; relative to the Sun" }
@@ -92,7 +92,8 @@ movement:
     - { type: flow, from: rozvod, to: mesic,  certainty: documented, note: "57 : 118" }
     - { type: flow, from: slunce, to: sit,    certainty: documented, note: "arm" }
     - { type: flow, from: mesic,  to: sit,    certainty: documented, note: "59 : 30, 3 : 73" }
-    - { type: flow, from: mesic,  to: faze,   certainty: documented, note: "30 : 30" }
+    - { type: flow, from: slunce, to: faze,   certainty: documented, note: "30 : 30" }
+    - { type: flow, from: mesic,  to: faze,   certainty: documented, note: "arm" }
     - { type: flow, from: rozvod, to: kalendar, certainty: missing, note: "gearing unknown" }
 
     - { type: mesh, from: p-hnaci,   to: kolo-72,  certainty: assumed }                       # 6 : 72

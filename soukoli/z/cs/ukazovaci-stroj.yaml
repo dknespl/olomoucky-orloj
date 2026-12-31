@@ -37,7 +37,7 @@ stroj:
     - { id: rozvod,   typ: ukazovaci,  pohon: odvozeny, misto: [1, 1], nazev: "Pohon od stroje", popis: "1 ot./h, 1 ot. za 12 h", jistota: odvozeno, doklad: "cévkové kolo CH 940; pastorek dopočtený" }
     - { id: mesic,    typ: ukazovaci,  pohon: odvozeny, misto: [2, 0], nazev: "Měsíc", popis: "oběh 24 h 50,5 min", jistota: dolozeno, doklad: "CH 938" }
     - { id: slunce,   typ: ukazovaci,  pohon: odvozeny, misto: [2, 1], nazev: "Slunce", popis: "oběh 24 h", jistota: dolozeno, doklad: "CH 939" }
-    - { id: sit,      typ: komplikace, pohon: odvozeny, misto: [3, 1], nazev: "Zvěrokruh a hvězdy", popis: "366 oběhů za 365 dní", jistota: dolozeno, doklad: "CH 936, 937 a 939" }
+    - { id: sit,      typ: komplikace, pohon: odvozeny, misto: [3, 2], nazev: "Zvěrokruh a hvězdy", popis: "366 oběhů za 365 dní", jistota: dolozeno, doklad: "CH 936, 937 a 939" }
     - { id: faze,     typ: komplikace, pohon: odvozeny, misto: [3, 0], nazev: "Měsíční koule", popis: "1 ot. za 29,5 dne", jistota: dolozeno, doklad: "CH 942 a 943" }
     - { id: kalendar, typ: komplikace, pohon: odvozeny, misto: [2, 2], nazev: "Kalendář", popis: "1 ot. za 365 dní", jistota: dolozeno, doklad: "CH 935; převod k němu chybí" }
 
@@ -76,7 +76,7 @@ stroj:
     - { id: h-hnaci,    poloha: [-938.832, -219.483], nese: [p-hnaci], perioda: "1 h", jistota: predpoklad, doklad: "směr podle výkresu Leowille 1832, list 1, Fig. VII" }
     - { id: h-cevky,    poloha: [-682.214, -103.366], nese: [kolo-72, cevky-57], perioda: "12 h", jistota: odvozeno, doklad: "114 : 57; poloha jen podle směru na výkresu Leowille 1832, list 1, Fig. VII" }
     - { id: h-mesic,    poloha: [0, 0], osa: os-astrolab, nese: [kolo-118, kolo-59, r-mesic], perioda: "472/19 h", smysl: po-smeru, jistota: odvozeno, doklad: "24 h · 118/114" }
-    - { id: h-slunce,   poloha: [0, 0], osa: os-astrolab, nese: [kolo-114, r-slunce, koliky-30], perioda: "24 h", smysl: po-smeru, jistota: odvozeno, doklad: "ručka Slunce obejde 24 hodin za den" }
+    - { id: h-slunce,   poloha: [0, 0], osa: os-astrolab, nese: [koliky-30, r-slunce, kolo-114], perioda: "24 h", smysl: po-smeru, jistota: odvozeno, doklad: "ručka Slunce obejde 24 hodin za den" }
     - { id: h-p6,       poloha: [-72.258, -206.404], unasec: h-slunce, nese: [p-6], perioda: "3 d", jistota: odvozeno, doklad: "29,5 d · 6/59" }
     - { id: h-30,       poloha: [-33.145, -321.033], unasec: h-slunce, nese: [kolo-30, p-3], perioda: "15 d", jistota: odvozeno, doklad: "29,5 d · 30/59" }
     - { id: h-sit,      poloha: [0, 0], osa: os-astrolab, unasec: h-slunce, nese: [kolo-73, rete], perioda: "365 d", smysl: po-smeru, jistota: odvozeno, doklad: "15 d · 73/3; vůči Slunci" }
@@ -89,7 +89,8 @@ stroj:
     - { typ: tok, z: rozvod, do: mesic,  jistota: dolozeno, pozn: "57 : 118" }
     - { typ: tok, z: slunce, do: sit,    jistota: dolozeno, pozn: "rameno" }
     - { typ: tok, z: mesic,  do: sit,    jistota: dolozeno, pozn: "59 : 30, 3 : 73" }
-    - { typ: tok, z: mesic,  do: faze,   jistota: dolozeno, pozn: "30 : 30" }
+    - { typ: tok, z: slunce, do: faze,   jistota: dolozeno, pozn: "30 : 30" }
+    - { typ: tok, z: mesic,  do: faze,   jistota: dolozeno, pozn: "rameno" }
     - { typ: tok, z: rozvod, do: kalendar, jistota: chybi, pozn: "převod neznámý" }
 
     - { typ: zaber, z: p-hnaci,   do: kolo-72,  jistota: predpoklad }                    # 6 : 72
