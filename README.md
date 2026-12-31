@@ -6,9 +6,11 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 3D modely v pohybu, každý do 15 MB, stačí prohlížeč s WebGL:
 
+- hypotetická podoba po [renesanční přestavbě z let 1573–1575](https://dknespl.github.io/olomoucky-orloj/1575/) a po [opravě v letech 1661–1662](https://dknespl.github.io/olomoucky-orloj/1662/)
 - [barokní orloj po přestavbě z let 1746–1747](https://dknespl.github.io/olomoucky-orloj/1747/)
 - [barokní orloj po Briegelově opravě z let 1810–1811](https://dknespl.github.io/olomoucky-orloj/1811/)
 - [stroj podle Leowillova řezu z roku 1832](https://dknespl.github.io/olomoucky-orloj/1832/), bez líce
+- [návrh připisovaný Janu Prokešovi](https://dknespl.github.io/olomoucky-orloj/1866-prokes/) podle dřevěného modelu, orloj podle něj nikdy nevznikl
 - [první Holubův projekt z roku 1866](https://dknespl.github.io/olomoucky-orloj/1866/): líc, stroje za ním a vnitřek měsíční koule
 - [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny
 - [novogotický orloj z roku 1898](https://dknespl.github.io/olomoucky-orloj/1898/)
@@ -17,7 +19,7 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 
 Jde o pracovní rekonstrukce. Když najedete na část orloje myší nebo na ni na telefonu klepnete, řekne vám, co ukazuje a jak je doložená.
 
-U deseti podob, o jejichž stroji něco víme, je oddíl **Soukolí**: výkresy a tabulky převodů v [horonotaci](https://csh-cz.github.io/horonotace/), u každého údaje je vidět, jak je jistý. V prohlížečích se otevírá tlačítkem v panelu Ovládání, u let 1575 a 1662 je přímo na stránce.
+U deseti podob, o jejichž stroji něco víme, je oddíl **Soukolí**: výkresy a tabulky převodů v [horonotaci](https://csh-cz.github.io/horonotace/), u každého údaje je vidět, jak je jistý. V prohlížečích se otevírá tlačítkem v panelu Ovládání.
 
 Obrázky jsou hypotetické počítačové rekonstrukce, podobu figur a maleb z větší části vytvořil generativní model na základě textových a obrazových pramenů. Co je u které podoby doložené, říká její stránka.
 
