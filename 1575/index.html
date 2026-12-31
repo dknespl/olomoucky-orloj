@@ -12,11 +12,11 @@
 body{margin:0;height:100dvh;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto;background:var(--scena);color:var(--inkoust);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
 h1,h2,.pismo{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:600}
 #scena{grid-area:1/1;position:relative;min-width:0;min-height:0;overflow:hidden}#scena canvas{display:block;touch-action:none}
-#nahore{position:absolute;z-index:2;left:1.5rem;top:1.25rem;pointer-events:none;padding:.6rem .9rem .7rem;margin:-.6rem -.9rem;border-radius:14px;background:var(--plocha)}
+#nahore{position:absolute;z-index:2;left:1.5rem;top:1.25rem;pointer-events:none;padding:.6rem .9rem .7rem;margin:-.6rem -.9rem;border-radius:14px;background:var(--plocha);max-width:calc(100% - 24.4rem)/* never below the buttons on the right */}
 #zpet{pointer-events:auto;position:relative;display:inline-block;padding-left:.9rem;line-height:2rem;margin:-.3rem 0 0;color:var(--akcent);font-size:.9rem;font-weight:600;text-underline-offset:3px}#zpet::before{content:"‹";position:absolute;left:0;top:-.1rem;font-size:1.3rem}
 .nad{margin:0;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tlumeny)}
-h1{font-size:2rem;line-height:1.1;margin:.1rem 0 0}
-#hud{display:flex;gap:1.4rem;margin:.7rem 0 0}#hud dt{font-size:.78rem;color:var(--tlumeny)}#hud dd{margin:0;font-size:1.05rem;font-weight:600}
+h1{font-size:2rem;line-height:1.1;margin:.1rem 0 0;text-wrap:balance}
+#hud{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:.7rem 0 0}#hud dt{font-size:.78rem;color:var(--tlumeny)}#hud dd{margin:0;font-size:1.05rem;font-weight:600}
 #vpravo{position:absolute;z-index:3;right:1rem;top:1rem;display:flex;gap:.4rem}
 button{font:inherit;color:inherit;background:var(--plocha);border:1px solid var(--okraj);border-radius:8px;padding:.45rem .8rem;cursor:pointer;min-height:2.4rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 button:hover{border-color:var(--akcent)}button[aria-pressed=true],button[aria-selected=true],.hlavni{background:var(--akcent);border-color:var(--akcent);color:var(--na-akcentu)}
@@ -58,7 +58,9 @@ p.pozn{margin:.5rem 0 0;font-size:.87rem;color:var(--tlumeny);text-wrap:pretty}
 dialog{border:1px solid var(--cara);border-radius:14px;background:var(--plna);color:var(--inkoust);max-width:34rem;padding:1.2rem 1.4rem;box-shadow:var(--stin)}dialog::backdrop{background:rgba(10,12,14,.45)}
 dialog h2{margin:0 0 .6rem;font-size:1.3rem}dialog dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:0 0 1rem}dialog dt{font-weight:600}dialog dd{margin:0}
 kbd{font:inherit;font-size:.85rem;border:1px solid var(--cara);border-bottom-width:2px;border-radius:5px;padding:0 .35rem;background:var(--plocha)}
-@media(pointer:coarse){button,#zast-akce{min-height:2.75rem}.ikona{width:2.75rem}#zastavky button{min-height:2.75rem}label.volba{min-height:2.75rem}label.posuv input{height:2.5rem}}
+@media(pointer:coarse){button,#zast-akce{min-height:2.75rem}.ikona{width:2.75rem}#zastavky button{min-height:2.75rem}#nahore{max-width:calc(100% - 28rem)}label.volba{min-height:2.75rem}label.posuv input{height:2.5rem}}
+/* a narrow window with the panel open: the buttons stand in a column, so that the card with the name keeps its room */
+@media(min-width:801px) and (max-width:1100px) and (min-height:521px){body:not(.bez-panelu) #vpravo{flex-direction:column;align-items:flex-end}body:not(.bez-panelu) #nahore{max-width:calc(100% - 10.4rem)}}
 @media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s,color .15s}}
 @media(max-width:800px),(max-height:520px) and (orientation:landscape){
 body{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}#prohlidka{width:100%;margin:0;gap:0;background:var(--plna);padding-bottom:env(safe-area-inset-bottom)}
@@ -88,6 +90,7 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 #nacitam{background:var(--plocha);place-self:center;inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);padding:.7rem 1.1rem;border-radius:10px;border:1px solid var(--cara)}
 figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--cara)}figcaption{margin:.5rem 0 0;font-size:.87rem;color:var(--tlumeny);text-wrap:pretty}
 @media(max-width:800px),(max-height:520px) and (orientation:landscape){#hud,#stav{display:none!important}/* the controls show them too */#stavy{margin:.2rem 0 0}#stavy button{min-width:3.6rem}#zastavka{min-height:9.6rem}}
+@media(min-width:801px) and (max-width:1100px) and (min-height:521px){body:not(.bez-panelu) #hud{display:none}}/* the open panel shows them */
 #barvy{margin:.3rem 0 0}#legenda{list-style:none;margin:.7rem 0 0;padding:0;font-size:.87rem}#legenda li{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}#legenda i{flex:none;width:.95rem;height:.95rem;border-radius:3px;border:1px solid var(--cara)}
 </style></head><body>
 <main id="scena"><div id="nacitam" data-t="loading" role="status"></div>
