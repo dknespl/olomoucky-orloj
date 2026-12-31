@@ -48,7 +48,7 @@ button:disabled{opacity:.45;cursor:not-allowed}.ikona{width:2.4rem;padding:0;dis
 :focus-visible{outline:3px solid var(--akcent);outline-offset:2px}
 /* tour and transport */
 #prohlidka{grid-area:2/1;justify-self:center;z-index:2;width:min(54rem,100% - 2rem);margin:.2rem 0 1rem;display:grid;gap:.5rem;min-width:0}
-#zastavky{display:flex;gap:.3rem;justify-content:center;overflow-x:auto;scrollbar-width:none}#zastavky::-webkit-scrollbar{display:none}#zastavky button{border-radius:99px;min-height:2rem;padding:.2rem .75rem;font-size:.9rem}
+#zastavky{position:relative;display:flex;gap:.3rem;justify-content:center;overflow-x:auto;scrollbar-width:none}#zastavky::-webkit-scrollbar{display:none}#zastavky button{border-radius:99px;min-height:2rem;padding:.2rem .75rem;font-size:.9rem}
 .sklo{background:var(--plocha);border:1px solid var(--cara);border-radius:14px;box-shadow:var(--stin);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 #karta{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.8rem;padding:.7rem .8rem .6rem}
 #karta>button{width:2.75rem;height:2.75rem;border-radius:50%;padding:0;font-size:1.5rem;line-height:1}
@@ -84,7 +84,7 @@ dialog h2{margin:0 0 .6rem;font-size:1.3rem}dialog dl{display:grid;grid-template
 kbd{font:inherit;font-size:.85rem;border:1px solid var(--cara);border-bottom-width:2px;border-radius:5px;padding:0 .35rem;background:var(--plocha)}
 @media(pointer:coarse){button,#zast-akce{min-height:2.75rem}.ikona{width:2.75rem}#zastavky button{min-height:2.75rem}label.volba{min-height:2.75rem}label.posuv input{height:2.5rem}}
 @media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s,color .15s}}
-@media(max-width:800px){
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){
 body{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}#prohlidka{width:100%;margin:0;gap:0;background:var(--plna);padding-bottom:env(safe-area-inset-bottom)}
 #zastavky{order:2;justify-content:flex-start;padding:.5rem .8rem;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}#zastavky button{white-space:nowrap}
 .sklo{border-radius:0;border-width:1px 0 0;box-shadow:none}#karta{padding:.6rem .6rem .4rem;gap:.5rem}#zastavka{min-height:8.6rem}#zast-nazev{font-size:1.1rem}#zast-text{font-size:.93rem}
@@ -98,9 +98,15 @@ aside{position:fixed;inset:auto 0 0 0;width:auto;height:min(80dvh,40rem);border:
 .pole{display:grid;grid-template-columns:auto 1fr;gap:.5rem .8rem;align-items:center}.pole input{font:inherit;color:inherit;background:var(--plocha);border:1px solid var(--okraj);border-radius:8px;padding:.35rem .6rem;min-height:2.4rem;width:100%}
 .mrizka{display:grid;grid-template-columns:repeat(8,1fr);gap:.25rem}.mrizka label{position:relative}.mrizka input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.mrizka span{display:grid;place-items:center;height:2.2rem;border:1px solid var(--okraj);border-radius:7px}.mrizka input:checked+span{background:var(--akcent);border-color:var(--akcent);color:var(--na-akcentu)}.mrizka input:focus-visible+span{outline:3px solid var(--akcent);outline-offset:2px}
 .ctyri{display:grid;grid-template-columns:repeat(4,1fr)}.ctyri button{padding-inline:.2rem;white-space:nowrap}
-@media(max-width:800px){#nahore{max-width:calc(100% - 7.9rem)}#nahore .nad,#cela{display:none}#zpet:not([hidden])~h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}h1{font-size:1.2rem}#h-datum{display:none}/* it stands with the hour */#hud{gap:.7rem}#hud dd{white-space:nowrap}#hud dt{font-size:.7rem;line-height:1.15}#hud>div{display:flex;flex-direction:column;justify-content:flex-end}}
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){#nahore{max-width:calc(100% - 7.9rem)}#nahore .nad,#cela{display:none}#zpet:not([hidden])~h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}h1{font-size:1.2rem}#h-datum{display:none}/* it stands with the hour */#hud{gap:.7rem}#hud dd{white-space:nowrap}#hud dt{font-size:.7rem;line-height:1.15}#hud>div{display:flex;flex-direction:column;justify-content:flex-end}}
 #jazyk{display:flex;background:var(--plocha);border-radius:8px}#jazyk button{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;min-width:2.4rem;font-size:.85rem;letter-spacing:.04em;color:var(--tlumeny);text-underline-offset:4px}
-#jazyk button:hover{color:var(--akcent)}#jazyk button[aria-pressed=true]{color:var(--inkoust);text-decoration:underline}@media(pointer:coarse){#jazyk button{min-width:2.75rem}}@media(max-width:800px){#jazyk button{min-width:2.3rem}}
+#jazyk button:hover{color:var(--akcent)}#jazyk button[aria-pressed=true]{color:var(--inkoust);text-decoration:underline}@media(pointer:coarse){#jazyk button{min-width:2.75rem}}@media(max-width:800px),(max-height:520px) and (orientation:landscape){#jazyk button{min-width:2.3rem}}
+/* a phone on its side: the model on the left, the card and the controls on the right */
+@media(max-height:520px) and (orientation:landscape){
+body{grid-template:minmax(0,1fr)/minmax(0,1fr) auto}#nahore{left:max(.9rem,env(safe-area-inset-left))}#hud{display:none}
+#prohlidka{grid-area:1/2;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:100dvh;overflow-y:auto;overscroll-behavior:contain;align-content:start;grid-auto-rows:max-content;border-left:1px solid var(--cara);padding-right:env(safe-area-inset-right)}
+#zastavky{order:0;padding-block:.35rem}/* the arrows beside the heading, the text over the whole width */#karta #zastavka{display:contents}.zahlavi{grid-area:1/2}#dalsi{grid-area:1/3}body #zast-text{grid-area:2/1/3/4;max-height:none;margin:0}#karta{align-content:start}
+aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:auto;border-width:0 0 0 1px;border-radius:0;box-shadow:-10px 0 40px rgba(0,0,0,.3);padding-right:env(safe-area-inset-right)}}
 </style></head><body>
 <main id="scena"><div id="nacitam">Načítám model…</div>
 <header id="nahore"><a id="zpet" href="../">Všechny podoby orloje</a><p class="nad">Holubův návrh z roku 1881</p><h1>Orloj v olomoucké radnici</h1><p id="h-datum"></p>
