@@ -183,7 +183,7 @@ async function fill() {
   const lang = l(); if (shown === lang) return;
   if (!all) place.textContent = words.wait[L[lang]];
   try {
-    const [texts, { live }] = await Promise.all([all ?? fetch('../soukoli/1811.json?v=4fa259e1c8').then(r => { if (!r.ok) throw r.status; return r.json(); }), import('../soukoli/soukoli.js?v=0baeb2163e')]);
+    const [texts, { live }] = await Promise.all([all ?? fetch('../soukoli/1811.json?v=f48582867f').then(r => { if (!r.ok) throw r.status; return r.json(); }), import('../soukoli/soukoli.js?v=0baeb2163e')]);
     all = texts; if (l() !== lang) return fill();
     place.innerHTML = texts[lang]; shown = lang; live(place.querySelector('.soukoli')); place.scrollTop = 0;
   } catch { place.textContent = words.lost[L[lang]]; }
