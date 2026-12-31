@@ -20,11 +20,10 @@ header h2{font-size:21px;margin:26px 0 10px;color:var(--gold)}
 .jazyk a[aria-current]{color:#fbf3e6;text-decoration:underline}.jazyk a:hover,.vzhled:hover{color:#fbf3e6}
 .vzhled{border:0;background:none;cursor:pointer}.vzhled svg{width:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .zpet{position:relative;padding-left:18px;line-height:44px;color:#fbf3e6;text-underline-offset:4px}.zpet::before{content:"‹";position:absolute;left:0;top:-2px;font-size:24px}
-.rada{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}#staly{grid-template-columns:repeat(8,minmax(0,1fr))}
+.rada,.dva{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.dva>:first-child{grid-column:1/6}.dva>:last-child{grid-column:7/9}#papir{grid-template-columns:repeat(5,minmax(0,1fr))}#smysleny{grid-template-columns:repeat(2,minmax(0,1fr))}
 .v{display:block;color:inherit;text-decoration:none;text-align:center;-webkit-tap-highlight-color:transparent}
 .nika{display:block;width:100%;position:relative;aspect-ratio:564/1323;background:linear-gradient(#260b0d,#3b1214)}
-.nika img,.nika svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.nika svg{fill:none;stroke:#e8c06f;stroke-width:1.1;opacity:.85}
+.nika img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .rok{display:block;font-size:20px;margin-top:8px}.kdo{display:block;hyphens:auto;overflow-wrap:break-word;margin-top:3px;font-size:14px;line-height:1.3;color:#f0dcc8}
 .v:hover .rok,.v[aria-current] .rok{color:var(--gold)}.v[aria-current] .rok{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 .tip{position:fixed;left:0;top:0;z-index:7;background:#faf8f3;color:#22282b;border:1px solid #8a8272;box-shadow:0 8px 28px rgba(46,38,22,.16);padding:.45rem .7rem .5rem;border-radius:8px;font-size:.92rem;line-height:1.38;pointer-events:none;width:max-content;max-width:min(19rem,100vw - 1rem);text-wrap:pretty}
@@ -35,18 +34,20 @@ header h2{font-size:21px;margin:26px 0 10px;color:var(--gold)}
 .nazev{font-size:clamp(27px,3.4vw,36px)}main p{max-width:66ch;margin:.8rem 0 0}.pod{color:var(--mut)}
 dl{margin:0;border-top:1px solid var(--line)}dl div{padding:11px 0;border-bottom:1px solid var(--line)}dt{font-size:14px;color:var(--mut)}dd{margin:0}
 .akce{display:inline-block;margin:20px 10px 0 0;background:var(--btn);color:var(--onbtn);padding:12px 20px;border:1px solid var(--btn);border-radius:8px;font-weight:600;text-decoration:none}
+.vic{margin:10px 0 0}.vic a{display:inline-block;padding-block:10px;color:inherit;font-weight:600;text-underline-offset:4px}
 .akce.druha{background:none;color:var(--ink);border-color:var(--mut)}.akce.ne{background:none;color:var(--mut);border:1px dashed var(--mut);font-weight:400}
 .podoba{display:grid;grid-template-columns:minmax(0,23rem) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-block:34px 40px;align-items:start}
-.podoba .nika{border-radius:0}.podoba .nika svg{stroke-width:1.6}
+.podoba .nika{border-radius:0}
+main .pozor{background:var(--red);color:#fbf3e6;padding:12px 16px;border-radius:8px;margin-top:1rem}
 figure{margin:0}figure+figure{margin-top:34px}figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:var(--mut)}
 .podoba dl{margin-top:28px;max-width:44rem}
 .dal{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-block:18px 34px}.dal a{color:inherit;text-decoration:none;padding:8px 0}.dal a:last-child{text-align:right}.dal small{display:block;font-size:14px;color:var(--mut)}.dal b{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.dal a:hover b{text-decoration-color:currentColor}
 footer{border-top:1px solid var(--line);padding-block:20px 40px;font-size:14px;color:var(--mut)}footer p{margin:0 0 .6rem;max-width:80ch}
-@media(max-width:760px){.jazyk a,.vzhled{width:40px}.volby{margin-inline:-11px}.uzky .top{gap:0 8px}.rada,#staly{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(16px,4vw,40px));padding:4px clamp(16px,4vw,40px) 10px}.v{flex:0 0 116px;scroll-snap-align:center}
+@media(max-width:760px){.jazyk a,.vzhled{width:40px}.volby{margin-inline:-11px}.uzky .top{gap:0 8px}.dva{display:block}.rada,#papir,#smysleny{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(16px,4vw,40px));padding:4px clamp(16px,4vw,40px) 10px}.v{flex:0 0 116px;scroll-snap-align:center}
 .detail,.podoba{grid-template-columns:minmax(0,1fr)}.podoba .text{order:-1}.podoba figure{max-width:23rem;margin-inline:auto}}
 .nika{clip-path:url(#oblouk)}</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="oblouk" clipPathUnits="objectBoundingBox"><path d="M0 1V.264A.633 .27 0 0 1 .5 0A.633 .27 0 0 1 1 .264V1Z"/></clipPath></svg>
 <header class="uzky"><div class="in top"><a class="zpet" href="../../en/#v1519">All versions of the clock</a><div class="volby"><nav class="jazyk" aria-label="Language"><a href="../../1519/" lang="cs" hreflang="cs" aria-label="Čeština" title="Čeština">CS</a><a href="../../en/1519/" lang="en" hreflang="en" aria-label="English" title="English" aria-current=true>EN</a><a href="../../de/1519/" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav><button class="vzhled" aria-label="Light or dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button></div></div></header>
-<main class="in"><article class="podoba"><div><figure><span class="nika"><svg viewBox="0 0 564 1323" aria-hidden="true"></svg></span><figcaption>We do not know what this version looked like, so the niche stays empty.</figcaption></figure></div><div class="text"><h1 class="nazev">The earliest clock</h1><p class="pod">before 1519, built</p><p>A printed mention of 1519 proves that Olomouc already had an admired machine with moving signs. The year 1422 and a master called Pohl belong to a later tradition, and no archival record supports them. We do not know what the clock looked like.</p><dl><div><dt>Makers</dt><dd>unknown</dd></div><div><dt>How we know it</dt><dd>a mention in a book printed in 1519, verses of 1550</dd></div><div><dt>State of the model</dt><dd>No model yet</dd></div></dl></div></article>
+<main class="in"><article class="podoba"><div><figure><span class="nika"></span><figcaption>We do not know what this version looked like, so the niche stays empty.</figcaption></figure></div><div class="text"><h1 class="nazev">The earliest clock</h1><p class="pod">before 1519, built</p><p>A printed mention of 1519 proves that Olomouc already had an admired machine with moving signs. The year 1422 and a master called Pohl belong to a later tradition, and no archival record supports them. We do not know what the clock looked like.</p><dl><div><dt>Makers</dt><dd>unknown</dd></div><div><dt>How we know it</dt><dd>a mention in a book printed in 1519, verses of 1550</dd></div><div><dt>State of the model</dt><dd>No model yet</dd></div></dl></div></article>
 <nav class="dal"><span></span><a href="../../1575/#en"><small>Next version</small><b>The Renaissance rebuilding</b>, 1573–1575</a></nav></main>
 <footer><div class="in"><p>© 2026 David Knespl</p></div></footer>
 <script>// remembers the theme and the language, shows the version picked in the signpost

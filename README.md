@@ -1,6 +1,6 @@
 # Olomoucký orloj
 
-Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stálo, sedm návrhů zůstalo na papíře. Česky, anglicky a německy.
+Rozcestník k podobám orloje na olomoucké radnici: osm jich tam stálo, pět návrhů zůstalo na papíře a orloj 2027 je celý vymyšlený. Česky, anglicky a německy.
 
 **[Otevřít rozcestník](https://dknespl.github.io/olomoucky-orloj/)** · [English](https://dknespl.github.io/olomoucky-orloj/en/) · [Deutsch](https://dknespl.github.io/olomoucky-orloj/de/)
 

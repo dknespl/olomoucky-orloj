@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="cs" data-model="2027"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orloj 2027 (2027) – Olomoucký orloj</title><meta name="description" content="Smyšlená podoba pro rok 2027, nic z toho se nikdy nestalo. Není to historická podoba orloje ani návrh pro radnici, vznikla jen pro radost na konci roku 2026."><meta name="robots" content="noindex"><meta property="og:title" content="Orloj 2027 (2027) – Olomoucký orloj"><meta property="og:description" content="Smyšlená podoba pro rok 2027, nic z toho se nikdy nestalo. Není to historická podoba orloje ani návrh pro radnici, vznikla jen pro radost na konci roku 2026."><meta property="og:image" content="https://dknespl.github.io/olomoucky-orloj/obrazky/2027.jpg">
+<script>try{const v=localStorage.vzhled||(matchMedia('(prefers-color-scheme: dark)').matches?'tmavy':'svetly');document.documentElement.dataset.vzhled=v}catch{}</script>
+<style>
+/* Colours come from the object itself: brass, blued steel, the silvered dial, cast iron. */
+:root{--plocha:rgba(250,248,243,.88);--plna:#faf8f3;--inkoust:#22282b;--tlumeny:#5b6468;--cara:#d3cdbf;--okraj:#8a8272;--akcent:#8c5a17;--na-akcentu:#fff;--kyv:#1d4f91;--kolo:#a4551a;--treti:#3d7a4a;
+--scena:radial-gradient(120% 95% at 50% 36%,#f1eee6 0%,#dedbd2 55%,#c2c4c0 100%);--stin:0 8px 28px rgba(46,38,22,.16);--sirka:23rem;color-scheme:light}
+:root[data-vzhled=tmavy]{--plocha:rgba(26,31,35,.84);--plna:#1c2125;--inkoust:#ece7da;--tlumeny:#a3aaa9;--cara:#3a4247;--okraj:#7a8489;--akcent:#e0b866;--na-akcentu:#1a1408;--kyv:#8db8f2;--kolo:#eaa565;--treti:#8fd0a0;
+--scena:radial-gradient(120% 95% at 50% 36%,#3d464b 0%,#22282c 55%,#101315 100%);--stin:0 10px 34px rgba(0,0,0,.5);color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100dvh;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto;background:var(--scena);color:var(--inkoust);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
+h1,h2,.pismo{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:600}
+#scena{grid-area:1/1;position:relative;min-width:0;min-height:0;overflow:hidden}#scena canvas{display:block;touch-action:none}
+#nahore{position:absolute;z-index:2;left:1.5rem;top:1.25rem;pointer-events:none;padding:.6rem .9rem .7rem;margin:-.6rem -.9rem;border-radius:14px;background:var(--plocha);max-width:calc(100% - 24.4rem)/* never below the buttons on the right */}
+#zpet{pointer-events:auto;position:relative;display:inline-block;padding-left:.9rem;line-height:2rem;margin:-.3rem 0 0;color:var(--akcent);font-size:.9rem;font-weight:600;text-underline-offset:3px}#zpet::before{content:"‹";position:absolute;left:0;top:-.1rem;font-size:1.3rem}
+.nad{margin:0;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tlumeny)}
+h1{font-size:2rem;line-height:1.1;margin:.1rem 0 0;text-wrap:balance}
+#hud{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:.7rem 0 0}#hud dt{font-size:.78rem;color:var(--tlumeny)}#hud dd{margin:0;font-size:1.05rem;font-weight:600}
+#vpravo{position:absolute;z-index:3;right:1rem;top:1rem;display:flex;gap:.4rem}
+button{font:inherit;color:inherit;background:var(--plocha);border:1px solid var(--okraj);border-radius:8px;padding:.45rem .8rem;cursor:pointer;min-height:2.4rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+button:hover{border-color:var(--akcent)}button[aria-pressed=true],button[aria-selected=true],.hlavni{background:var(--akcent);border-color:var(--akcent);color:var(--na-akcentu)}
+button:disabled{opacity:.45;cursor:not-allowed}.ikona{width:2.4rem;padding:0;display:grid;place-items:center}.ikona svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--akcent);outline-offset:2px}
+/* tour and transport */
+#prohlidka{grid-area:2/1;justify-self:center;z-index:2;width:min(54rem,100% - 2rem);margin:.2rem 0 1rem;display:grid;gap:.5rem;min-width:0}
+#zastavky{position:relative;display:flex;gap:.3rem;justify-content:center;overflow-x:auto;scrollbar-width:none}#zastavky::-webkit-scrollbar{display:none}#zastavky button{border-radius:99px;min-height:2rem;padding:.2rem .75rem;font-size:.9rem}
+.sklo{background:var(--plocha);border:1px solid var(--cara);border-radius:14px;box-shadow:var(--stin);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#karta{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.8rem;padding:.7rem .8rem .6rem}
+#karta>button{width:2.75rem;height:2.75rem;border-radius:50%;padding:0;font-size:1.5rem;line-height:1}
+#zastavka{min-height:6rem}.zahlavi{display:flex;align-items:center;justify-content:space-between;gap:.3rem .8rem;flex-wrap:wrap}#zast-akce{min-height:2rem;padding:.2rem .8rem;border-color:var(--akcent);color:var(--akcent);background:none}#zast-akce:hover{background:var(--akcent);color:var(--na-akcentu)}
+#panel-btn[aria-expanded=true]{border-color:var(--akcent);color:var(--akcent)}#zast-poradi{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tlumeny);margin:0}
+#zast-nazev{font-size:1.2rem;margin:0}#zast-text{margin:.15rem 0 0;max-width:86ch;text-wrap:pretty}
+#ovladac{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.5rem .8rem;border-top:1px solid var(--cara)}
+#hrat{min-width:7.2rem}#cas{font-size:1.35rem;font-weight:600;min-width:6.4rem}#den{display:none}#okamziky button{white-space:nowrap;padding-inline:.8rem}
+.dily{display:flex}.dily button{border-radius:0;margin-left:-1px;min-width:3.6rem;padding:.45rem .5rem}.dily button:first-child{border-radius:8px 0 0 8px;margin:0}.dily button:last-child{border-radius:0 8px 8px 0}
+#okamzik,#stav{flex:1 1 22rem;margin:0;font-size:.88rem;line-height:1.35;color:var(--tlumeny);text-wrap:pretty}#okamzik{color:var(--inkoust)}
+#zaznam{flex:1 1 100%;display:flex;align-items:center;gap:.7rem}#zaznam input{flex:1;accent-color:var(--akcent)}#zaznam output{font-size:.88rem;color:var(--tlumeny)}
+/* laboratory */
+aside{grid-area:1/2/3/3;width:var(--sirka);background:var(--plna);border-left:1px solid var(--cara);display:flex;flex-direction:column;min-height:0;z-index:4}
+.bez-panelu aside{display:none}
+.hlava{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1rem .5rem}.hlava h2{font-size:1.25rem;margin:0}
+#zalozky{display:flex;gap:.25rem;padding:0 1rem .7rem;border-bottom:1px solid var(--cara)}#zalozky button{flex:1;padding:.4rem .3rem;font-size:.92rem}
+.list{overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:1.2rem;flex:1}
+h3{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tlumeny);font-weight:600;margin:0 0 .5rem}
+.rada{display:flex;gap:.4rem;flex-wrap:wrap}.rada button{flex:1 1 auto}
+dl.cisla{display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;margin:.7rem 0 0}dl.cisla dt{color:var(--tlumeny)}dl.cisla dd{margin:0;font-weight:600;text-align:right}
+#prubeh{width:100%;height:8rem;display:block}
+.legenda{display:flex;gap:1rem;font-size:.85rem;color:var(--tlumeny)}.legenda i{display:inline-block;width:1rem;height:3px;vertical-align:middle;margin-right:.35rem;background:var(--c)}
+table.cisla{width:100%;border-collapse:collapse}table.cisla th{font-weight:400;color:var(--tlumeny);text-align:left;padding:.15rem 0}table.cisla thead th,table.cisla td{text-align:right;font-weight:600;padding-left:.8rem}
+.drah{height:.5rem;background:var(--cara);border-radius:3px;overflow:hidden;margin-top:.3rem}#draha{height:100%;background:var(--kolo);transform-origin:left}
+fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:1.2rem}fieldset:disabled{opacity:.45}
+label.posuv{display:grid;grid-template-columns:1fr auto;gap:0 .5rem;margin-top:.55rem}label.posuv input{grid-column:1/-1;width:100%;accent-color:var(--akcent);height:1.7rem}label.posuv output{font-weight:600}
+label.volba{display:flex;gap:.6rem;align-items:center;min-height:2.2rem}label.volba input{width:1.15rem;height:1.15rem;accent-color:var(--akcent)}
+p.pozn{margin:.5rem 0 0;font-size:.87rem;color:var(--tlumeny);text-wrap:pretty}
+#nazev{position:fixed;left:0;top:0;z-index:7;background:var(--plna);color:var(--inkoust);border:1px solid var(--okraj);box-shadow:var(--stin);padding:.45rem .7rem .5rem;border-radius:8px;font-size:.92rem;line-height:1.38;pointer-events:none;width:max-content;max-width:min(19rem,100vw - 1rem);text-wrap:pretty}#nazev b,#nazev span{display:block}#nazev .jistota{margin-top:.25rem;font-size:.84rem;color:var(--tlumeny)}#nazev[data-kind=tlacitko]{padding:.25rem .6rem;font-size:.87rem}#nazev[data-kind=tlacitko] b{font-weight:500}
+#nacitam{position:absolute;inset:0;display:grid;place-items:center}
+dialog{border:1px solid var(--cara);border-radius:14px;background:var(--plna);color:var(--inkoust);max-width:34rem;padding:1.2rem 1.4rem;box-shadow:var(--stin)}dialog::backdrop{background:rgba(10,12,14,.45)}
+dialog h2{margin:0 0 .6rem;font-size:1.3rem}dialog dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:0 0 1rem}dialog dt{font-weight:600}dialog dd{margin:0}
+kbd{font:inherit;font-size:.85rem;border:1px solid var(--cara);border-bottom-width:2px;border-radius:5px;padding:0 .35rem;background:var(--plocha)}
+@media(pointer:coarse){button,#zast-akce{min-height:2.75rem}.ikona{width:2.75rem}#zastavky button{min-height:2.75rem}#nahore{max-width:calc(100% - 28rem)}label.volba{min-height:2.75rem}label.posuv input{height:2.5rem}}
+/* a narrow window with the panel open: the buttons stand in a column, so that the card with the name keeps its room */
+@media(min-width:801px) and (max-width:1100px) and (min-height:521px){body:not(.bez-panelu) #vpravo{flex-direction:column;align-items:flex-end}body:not(.bez-panelu) #nahore{max-width:calc(100% - 10.4rem)}}
+@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s,color .15s}}
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){
+body{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}#prohlidka{width:100%;margin:0;gap:0;background:var(--plna);padding-bottom:env(safe-area-inset-bottom)}
+#zastavky{order:2;justify-content:flex-start;padding:.5rem .8rem;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}#zastavky button{white-space:nowrap}
+.sklo{border-radius:0;border-width:1px 0 0;box-shadow:none}#karta{padding:.6rem .6rem .4rem;gap:.5rem}#zastavka{min-height:8.6rem}#zast-nazev{font-size:1.1rem}#zast-text{font-size:.93rem}
+#ovladac{gap:.4rem;padding:.4rem .6rem}#okamzik,#stav{flex-basis:100%}#hrat{min-width:0;flex:1 1 auto;padding-inline:.3rem}#okamziky{flex:1 1 auto}#okamziky button{flex:1 1 auto;padding-inline:.35rem}#hrat,#okamziky button{font-size:.92rem}/* a phone: Pause and the two moments, below them the date, the hour and the speeds */
+#cas{min-width:5.6rem;font-size:1.15rem;line-height:1.15}#den{display:block;font-size:.8rem;font-weight:400;color:var(--tlumeny);white-space:nowrap}#hodina{display:block}#rychlost{flex:1}#rychlost button{flex:1;min-width:2.9rem}
+#nahore{left:.9rem;top:.8rem}h1{font-size:1.45rem}.nad{font-size:.7rem}#hud{gap:1rem;margin-top:.4rem}#hud dd{font-size:.95rem}
+#vpravo{right:.6rem;top:.6rem;flex-direction:column;align-items:flex-end}
+aside{position:fixed;inset:auto 0 0 0;width:auto;height:min(80dvh,40rem);border:1px solid var(--cara);border-radius:16px 16px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.3);z-index:6;padding-bottom:env(safe-area-inset-bottom)}}
+#h-datum{font-size:1.05rem;font-weight:600;margin:.5rem 0 0}
+#zastavky{justify-content:flex-start}#zastavky button{flex:none;white-space:nowrap}
+.pole{display:grid;grid-template-columns:auto 1fr;gap:.5rem .8rem;align-items:center}.pole input{font:inherit;color:inherit;background:var(--plocha);border:1px solid var(--okraj);border-radius:8px;padding:.35rem .6rem;min-height:2.4rem;width:100%}
+.mrizka{display:grid;grid-template-columns:repeat(8,1fr);gap:.25rem}.mrizka label{position:relative}.mrizka input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.mrizka span{display:grid;place-items:center;height:2.2rem;border:1px solid var(--okraj);border-radius:7px}.mrizka input:checked+span{background:var(--akcent);border-color:var(--akcent);color:var(--na-akcentu)}.mrizka input:focus-visible+span{outline:3px solid var(--akcent);outline-offset:2px}
+.ctyri{display:grid;grid-template-columns:repeat(4,1fr)}.ctyri button{padding-inline:.2rem;white-space:nowrap}
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){#nahore{max-width:calc(100% - 7.9rem)}#nahore .nad,#cela{display:none}#zpet:not([hidden])~h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}h1{font-size:1.2rem}#h-datum{display:none}/* it stands with the hour */#hud{gap:.7rem}#hud dd{white-space:nowrap}#hud dt{font-size:.7rem;line-height:1.15}#hud>div{display:flex;flex-direction:column;justify-content:flex-end}}
+#jazyk{display:flex;background:var(--plocha);border-radius:8px}#jazyk button{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;min-width:2.4rem;font-size:.85rem;letter-spacing:.04em;color:var(--tlumeny);text-underline-offset:4px}
+#jazyk button:hover{color:var(--akcent)}#jazyk button[aria-pressed=true]{color:var(--inkoust);text-decoration:underline}@media(pointer:coarse){#jazyk button{min-width:2.75rem}}@media(max-width:800px),(max-height:520px) and (orientation:landscape){#jazyk button{min-width:2.3rem}}
+/* a phone on its side: the model on the left, the card and the controls on the right */
+@media(max-height:520px) and (orientation:landscape){
+body{grid-template:minmax(0,1fr)/minmax(0,1fr) auto}#nahore{left:max(.9rem,env(safe-area-inset-left))}#hud{display:none}
+#prohlidka{grid-area:1/2;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:100dvh;overflow-y:auto;overscroll-behavior:contain;align-content:start;grid-auto-rows:max-content;border-left:1px solid var(--cara);padding-right:env(safe-area-inset-right)}
+#zastavky{order:0;padding-block:.35rem}/* the arrows beside the heading, the text over the whole width */#karta #zastavka{display:contents}.zahlavi{grid-area:1/2}#dalsi{grid-area:1/3}body #zast-text{grid-area:2/1/3/4;max-height:none;margin:0}#karta{align-content:start}
+aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));height:auto;border-width:0 0 0 1px;border-radius:0;box-shadow:-10px 0 40px rgba(0,0,0,.3);padding-right:env(safe-area-inset-right)}}
+/* what the plain models have on top of the viewer of 1881 */
+#nacitam{background:var(--plocha);place-self:center;inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);padding:.7rem 1.1rem;border-radius:10px;border:1px solid var(--cara)}
+#pozor{display:flex;gap:.5rem;align-items:flex-start;pointer-events:auto;margin:.7rem 0 0;padding:.5rem .3rem .5rem .8rem;max-width:21rem;border-left:3px solid var(--akcent);background:var(--plna);border-radius:0 8px 8px 0;font-size:.87rem;line-height:1.42;text-wrap:pretty}#pozor[hidden]{display:none}
+#pozor button{flex:none;border:0;background:none;padding:.2rem;min-height:0;width:1.9rem;height:1.9rem;backdrop-filter:none;-webkit-backdrop-filter:none}#pozor svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;display:block;margin:auto}#pozor p{margin:0;flex:1}
+#fotky{margin-top:.8rem}#fotky ul{margin:.4rem 0;padding-left:1.1rem}#fotky li{margin:.25rem 0;overflow-wrap:anywhere}#fotky p{margin:.5rem 0 0}#fotky a{color:inherit}
+[data-stoji] :is(#hrat,#cas,#rychlost,#h-datum,#zalozky,.klid){display:none}[data-stoji] #stav{flex-basis:100%}[data-stoji] h1{max-width:21rem;text-wrap:balance}/* a long name must not push the card over the front */
+@media(min-width:801px) and (max-width:1100px) and (min-height:521px){body:not(.bez-panelu) #hud{display:none}}/* the open panel shows them */
+#barvy{margin:.3rem 0 0}#legenda{list-style:none;margin:.7rem 0 0;padding:0;font-size:.87rem}#legenda li{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}#legenda i{flex:none;width:.95rem;height:.95rem;border-radius:3px;border:1px solid var(--cara)}
+@media(max-width:800px),(max-height:520px) and (orientation:landscape){#hud{display:none!important}/* the controls show it too */#pozor{max-width:none;margin:0 0 .5rem;padding-block:.35rem}#zastavka{min-height:9.6rem}/* at most five lines and a half: a longer text scrolls and the model keeps its room */#zast-text{max-height:min(7.4rem,15dvh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
+/* the noon play: its speeds, the way to the next part and the sound stand by the button that starts it */
+.zahlavi>div:first-child{margin-right:auto}#hra button{min-width:2.7rem;padding:.2rem .55rem}#hra button:last-child{min-width:0}#zvuk{min-height:2rem;padding:.2rem .7rem}#zvuk small{opacity:.75}#zvuk[aria-pressed=true]{border-color:var(--akcent)}#hra button{white-space:nowrap}
+@media(max-width:760px){[data-hraje] #zast-text{display:none}#hra button{min-width:2.35rem;padding-inline:.45rem}}/* on a phone the figures need the room more than the text does */
+</style></head><body>
+<main id="scena"><div id="nacitam" data-t="loading" role="status"></div>
+<header id="nahore"><a id="zpet" href="../" data-t="back"></a><p class="nad" data-t="over"></p><h1 id="jmeno"></h1><p id="h-datum"></p>
+<div id="pozor" role="note"><p></p><button data-l="hideNotice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+<div id="vpravo"><button id="panel-btn" aria-expanded="true" data-t="controls"></button><div id="jazyk" role="group" aria-label="Jazyk, Language, Sprache"><button lang="cs" aria-label="Čeština">CS</button><button lang="en" aria-label="English">EN</button><button lang="de" aria-label="Deutsch">DE</button></div>
+<button id="vzhled" class="ikona" data-l="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+<button id="cela" class="ikona" data-l="full"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+<button id="napoveda-btn" class="ikona" data-l="help"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 9a3 3 0 1 1 4.6 2.5c-1 .7-1.8 1.3-1.8 2.7M12 18v.01"/></svg></button></div>
+<div id="nazev" role="tooltip" hidden></div></main>
+<section id="prohlidka" data-l="tour">
+<nav id="zastavky" data-l="stops"></nav>
+<div class="sklo"><div id="karta"><button id="predchozi" data-l="prev">‹</button>
+<div id="zastavka" aria-live="polite"><div class="zahlavi"><div><p id="zast-poradi"></p><h2 id="zast-nazev"></h2></div><button id="zast-akce" hidden></button></div><p id="zast-text"></p></div>
+<button id="dalsi" class="hlavni" data-l="next">›</button></div>
+<div id="ovladac"><p id="stav"></p></div></div>
+</section>
+<aside data-l="controls"><div class="hlava"><h2 data-t="controls"></h2><button id="lab-zavrit" class="ikona" data-l="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div id="zalozky" role="tablist" data-l="parts"><button role="tab" data-tab="cas" aria-selected="true" data-t="tabTime"></button><button role="tab" data-tab="model" aria-selected="false" data-t="tabModel"></button></div>
+<div class="list" role="tabpanel" data-panel="cas">
+<section id="kdy"></section>
+<section><h3 data-t="shows"></h3><dl class="cisla" id="udaje" style="margin:0"></dl></section></div>
+<div class="list" role="tabpanel" data-panel="model" hidden>
+<section id="podle" hidden><h3 id="barvy-nadpis"></h3><div class="dily" id="barvy" role="group"><button data-barvy="0"></button><button data-barvy="1"></button></div><ul id="legenda"></ul></section>
+<section><h3 data-t="whatis"></h3><p class="pozn" id="zverejneni" style="margin-top:0"></p></section>
+<section id="vyklad" hidden><h3></h3></section><section><h3 data-t="moves"></h3><p class="pozn" id="hyba" style="margin-top:0"></p><p class="pozn" id="stoji"></p></section>
+<section><h3 data-t="credits"></h3><p class="pozn" id="autor" style="margin-top:0"></p><div id="fotky" class="pozn" hidden><b></b><ul></ul><p></p></div><p class="pozn" data-t="lib"></p></section></div></aside>
+<dialog id="napoveda"><h2></h2><dl></dl><form method="dialog"><button class="hlavni"></button></form></dialog>
+<script type="module">window.MODEL={"base":"../modely/","version":{"1866-koule":"04bf6a3191","1866-stroj":"b4ab911a93","1866":"302000c1ba","1881-gotika":"7d9795eb81","1955-stroj":"7d1ca890ac","1955":"b0eb4bd846","2027":"f4353bc951"},"pictures":"520e07b566"};await import("../modely/app.js?v=c506416b00")</script><style>
+#navod{position:absolute;z-index:3;left:50%;bottom:.7rem;transform:translateX(-50%);display:flex;align-items:center;gap:.3rem 1.3rem;padding:.55rem .5rem .55rem 1rem;border:1px solid var(--cara);border-radius:14px;background:var(--plna);box-shadow:var(--stin);width:max-content;max-width:calc(100% - 1.6rem)}
+#navod ul{display:flex;gap:.3rem 1.3rem;margin:0;padding:0;list-style:none}#navod li{display:flex;align-items:center;gap:.55rem;font-size:.87rem;line-height:1.3}#navod li b{display:block;font-size:.95rem}#navod li svg{flex:none;width:1.5rem;height:1.5rem;stroke:var(--akcent)}
+#navod svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#navod button{flex:none;border:0;background:none;padding:0;width:2.4rem;height:2.4rem;display:grid;place-items:center;backdrop-filter:none;-webkit-backdrop-filter:none}#navod button svg{width:1.15rem;height:1.15rem}
+#napoveda{max-width:min(46rem,calc(100% - 1.6rem))}#napoveda .mys{display:none}/* dragging and the wheel in short, ovladani.js */#ovladani{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.8rem;margin:0 0 1rem;padding:0 0 1rem;border-bottom:1px solid var(--cara)}#ovladani h3{margin:0 0 .35rem;font-size:1.02rem}#ovladani dl{margin:0;gap:.25rem .8rem;align-content:start;font-size:.93rem;line-height:1.4}
+#napoveda form{position:sticky;bottom:-1.2rem;margin:0 0 -1.2rem;padding:.6rem 0 1.2rem;background:var(--plna)}
+@media(max-width:800px){#ovladani{grid-template-columns:1fr}#navod{bottom:.4rem;gap:.2rem;padding:.4rem .1rem .4rem .6rem;width:calc(100% - .8rem);max-width:none}#navod ul{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}#navod li{flex-direction:column;align-items:flex-start;gap:.15rem;font-size:.8rem;line-height:1.25}#navod li b{font-size:.87rem}#navod li svg{width:1.25rem;height:1.25rem}#napoveda{max-height:calc(100dvh - 2rem)}}
+</style>
+<script>
+// How to turn, zoom and move the model: a strip over the model until it is closed, and the first part of the help, one box for each device. The same for every viewer; it needs only #scena, #napoveda and the language of the document.
+addEventListener('DOMContentLoaded', () => {
+  const touch = matchMedia('(pointer:coarse)').matches, L = { cs: 0, en: 1, de: 2 }, scene = document.querySelector('#scena');
+  const rows = [      // icon, name, what the strip says about a mouse and about a touch screen
+    ['M20 12a8 8 0 1 1-2.6-5.9M20 3v4.5h-4.5', ['Otáčení', 'Turn', 'Drehen'], ['táhněte levým tlačítkem', 'drag with the left button', 'mit der linken Taste ziehen'], ['táhněte jedním prstem', 'drag with one finger', 'mit einem Finger ziehen']],
+    ['M16 16l5 5M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0zM10.5 7.5v6M7.5 10.5h6', ['Zvětšení', 'Zoom', 'Zoomen'], ['otáčejte kolečkem myši', 'use the mouse wheel', 'das Mausrad drehen'], ['roztáhněte dva prsty', 'spread two fingers', 'zwei Finger spreizen']],
+    ['M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5', ['Posun', 'Move', 'Verschieben'], ['táhněte pravým tlačítkem', 'drag with the right button', 'mit der rechten Taste ziehen'], ['táhněte dvěma prsty', 'drag with two fingers', 'mit zwei Fingern ziehen']]];
+  const slide = ['Posouvejte dva prsty nahoru a dolů, nebo je roztáhněte a stáhněte.', 'Slide two fingers up and down, or spread and pinch them.', 'Zwei Finger nach oben und unten schieben oder spreizen und zusammenziehen.'],
+    shift = ['Držte klávesu Shift a táhněte stejně jako při otáčení.', 'Hold down Shift and drag as you do to turn.', 'Die Umschalttaste halten und wie beim Drehen ziehen.'];
+  const devices = [   // name, then turning, zooming and moving
+    [['Myš', 'Mouse', 'Maus'], ['Táhněte levým tlačítkem.', 'Drag with the left button.', 'Mit der linken Taste ziehen.'], ['Otáčejte kolečkem.', 'Use the wheel.', 'Das Mausrad drehen.'],
+      ['Táhněte pravým tlačítkem, nebo levým se stisknutou klávesou Shift.', 'Drag with the right button, or with the left one while holding Shift.', 'Mit der rechten Taste ziehen oder mit der linken bei gedrückter Umschalttaste.']],
+    [['Dotyková obrazovka', 'Touch screen', 'Touchscreen'], ['Táhněte jedním prstem.', 'Drag with one finger.', 'Mit einem Finger ziehen.'], ['Dva prsty roztáhněte, zmenšíte jejich stažením.', 'Spread two fingers; pinch them to zoom out.', 'Zwei Finger spreizen, zum Verkleinern zusammenziehen.'], ['Táhněte dvěma prsty.', 'Drag with two fingers.', 'Mit zwei Fingern ziehen.']],
+    [['Touchpad ve Windows', 'Touchpad on Windows', 'Touchpad unter Windows'], ['Stiskněte touchpad vlevo dole a táhněte. Nebo dvakrát klepněte, při druhém klepnutí prst nezvedejte a táhněte.', 'Press the touchpad at the bottom left and drag. Or tap twice, keep your finger down on the second tap and drag.', 'Das Touchpad links unten drücken und ziehen. Oder zweimal tippen, den Finger beim zweiten Mal liegen lassen und ziehen.'], slide, shift],
+    [['Touchpad na Macu', 'Trackpad on a Mac', 'Trackpad am Mac'], ['Stiskněte touchpad a táhněte.', 'Press the trackpad and drag.', 'Das Trackpad drücken und ziehen.'], slide, shift]];
+  if (touch) devices.unshift(devices.splice(1, 1)[0]);
+  const back = [['Návrat', 'Reset', 'Zurück'], ['Klepněte na název zastávky pod modelem, pohled se vrátí na začátek.', 'Click the name of a stop below the model to return to its original view.', 'Auf den Namen einer Station unter dem Modell klicken, dann kehrt die Ansicht zum Anfang zurück.']];
+  const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`, list = document.querySelector('#napoveda>dl'), strip = document.createElement('div'), box = document.createElement('div'), said = [];
+  const put = (parent, tag, text) => { const e = document.createElement(tag); parent.append(e); said.push([e, text]); return e; };
+  box.id = 'ovladani'; list.before(box);
+  for (const [name, ...how] of devices) { const part = box.appendChild(document.createElement('section')); put(part, 'h3', name); const dl = part.appendChild(document.createElement('dl')); how.forEach((h, i) => { put(dl, 'dt', rows[i][1]); put(dl, 'dd', h); }); }
+  const first = document.createDocumentFragment(); put(first, 'dt', back[0]); put(first, 'dd', back[1]); list.prepend(first);
+  strip.id = 'navod'; strip.setAttribute('role', 'note'); strip.innerHTML = `<ul>${rows.map(r => `<li>${icon(r[0])}<span><b></b><span></span></span></li>`).join('')}</ul><button>${icon('M6 6l12 12M18 6L6 18')}</button>`;
+  const words = () => {
+    const l = L[document.documentElement.lang] || 0;
+    for (const [e, text] of said) e.textContent = text[l];
+    strip.querySelectorAll('li').forEach((e, i) => { e.querySelector('b').textContent = rows[i][1][l]; e.querySelector('span span').textContent = rows[i][touch ? 3 : 2][l]; });
+    strip.querySelector('button').setAttribute('aria-label', ['Skrýt návod', 'Hide the guide', 'Anleitung ausblenden'][l]);
+  };
+  words(); new MutationObserver(words).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  let seen; try { seen = localStorage.navod; } catch {}
+  if (!seen) scene.append(strip);
+  strip.querySelector('button').onclick = () => { strip.remove(); try { localStorage.navod = 1; } catch {} };
+  // Safari on a Mac tells of a pinch on the trackpad by events of its own and would enlarge the whole page. The model gets the same wheel with Ctrl that the other browsers send.
+  let fingers = 0, last = 1;
+  for (const k of ['touchstart', 'touchend', 'touchcancel']) scene.addEventListener(k, e => { fingers = e.touches.length; }, { passive: true, capture: true });
+  for (const k of ['gesturestart', 'gesturechange', 'gestureend']) scene.addEventListener(k, e => {
+    if (fingers) return;        // a touch screen, the viewer reads the fingers itself
+    e.preventDefault(); const by = k === 'gesturestart' ? 1 : e.scale / last; last = k === 'gesturestart' ? 1 : e.scale;
+    if (by > 0 && by !== 1 && e.target.tagName === 'CANVAS') e.target.dispatchEvent(new WheelEvent('wheel', { deltaY: -100 * Math.log(by), ctrlKey: true, clientX: e.clientX, clientY: e.clientY, bubbles: true, cancelable: true }));
+  });
+});
+</script></body></html>
