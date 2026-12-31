@@ -15,7 +15,7 @@ Rozcestník k patnácti podobám orloje na olomoucké radnici: osm jich tam stá
 - [návrh Jana Holuba z podzimu 1881](https://dknespl.github.io/olomoucky-orloj/1881/), i s pohledem do strojovny
 - [novogotický orloj z roku 1898](https://dknespl.github.io/olomoucky-orloj/1898/)
 - [tentýž orloj po úpravě z let 1925–1927](https://dknespl.github.io/olomoucky-orloj/1926/) s malbami podle Jano Köhlera
-- [dnešní orloj z roku 1955](https://dknespl.github.io/olomoucky-orloj/1955/) s mozaikou, figurami, náměstím z let 1955 až 1958 a strojem Korfhage z roku 1898 za lícem
+- [dnešní orloj z roku 1955](https://dknespl.github.io/olomoucky-orloj/1955/) s mozaikou, figurami, které se v poledne hýbou podle záznamu z roku 2019, náměstím z let 1955 až 1958 a strojem Korfhage z roku 1898 za lícem
 
 Jde o pracovní rekonstrukce. Když najedete na část orloje myší nebo na ni na telefonu klepnete, řekne vám, co ukazuje a jak je doložená.
 
