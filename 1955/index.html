@@ -15,7 +15,7 @@ h1,h2,.pismo{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book An
 #nahore{position:absolute;z-index:2;left:1.5rem;top:1.25rem;pointer-events:none;padding:.6rem .9rem .7rem;margin:-.6rem -.9rem;border-radius:14px;background:var(--plocha);max-width:calc(100% - 24.4rem)/* never below the buttons on the right */}
 #zpet{pointer-events:auto;position:relative;display:inline-block;padding-left:.9rem;line-height:2rem;margin:-.3rem 0 0;color:var(--akcent);font-size:.9rem;font-weight:600;text-underline-offset:3px}#zpet::before{content:"‹";position:absolute;left:0;top:-.1rem;font-size:1.3rem}
 .nad{margin:0;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tlumeny)}
-h1{font-size:2rem;line-height:1.1;margin:.1rem 0 0;text-wrap:balance}
+h1{font-size:2rem;line-height:1.1;margin:.1rem 0 0;text-wrap:balance;width:var(--radek,auto)/* snug() */}
 #hud{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:.7rem 0 0}#hud dt{font-size:.78rem;color:var(--tlumeny)}#hud dd{margin:0;font-size:1.05rem;font-weight:600}
 #vpravo{position:absolute;z-index:3;right:1rem;top:1rem;display:flex;gap:.4rem}
 button{font:inherit;color:inherit;background:var(--plocha);border:1px solid var(--okraj);border-radius:8px;padding:.45rem .8rem;cursor:pointer;min-height:2.4rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -91,6 +91,9 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 .skladba svg{width:1.1rem;height:1.1rem;fill:var(--akcent);grid-row:1/span 2}.skladba span{line-height:1.3;text-wrap:balance}.skladba small{grid-column:2;font-size:.84rem;line-height:1.3;color:var(--tlumeny)}.skladba i{position:absolute;left:0;bottom:0;height:3px;background:currentColor}
 .skladba[aria-pressed=true] small{color:inherit}.skladba[aria-pressed=true] svg{fill:currentColor}
 @media(min-width:801px) and (min-height:521px){[data-skladby] #nahore{max-width:calc(100% - 27.2rem)}}@media(min-width:801px) and (min-height:521px) and (pointer:coarse){[data-skladby] #nahore{max-width:calc(100% - 31.2rem)}}/* one button more on the right */
+/* a phone held upright: the button of the stop floats beside its number and the heading runs round it, so that the picture keeps the line; the sound and the speeds of a performance need a line of their own */
+.zahlavi>div:last-child{order:-1}@media(max-width:800px) and (min-height:521px){.zahlavi:not(:has(#zvuk:not([hidden]),#hra:not([hidden]))){display:flow-root}.zahlavi:not(:has(#zvuk:not([hidden]),#hra:not([hidden])))>#zast-akce{float:right;margin-left:.5rem;padding-inline:.6rem;font-size:.9rem}#zast-poradi{letter-spacing:.03em;text-wrap:balance}
+/* the buttons with a picture stand side by side: under one another they would reach below the card of a long text */#vpravo{flex-flow:row wrap;justify-content:flex-end;width:7.4rem}}
 /* what the plain models have on top of the viewer of 1881 */
 #nacitam{background:var(--plocha);place-self:center;inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);padding:.7rem 1.1rem;border-radius:10px;border:1px solid var(--cara)}
 #pozor{display:flex;gap:.5rem;align-items:flex-start;pointer-events:auto;margin:.7rem 0 0;padding:.5rem .3rem .5rem .8rem;max-width:21rem;border-left:3px solid var(--akcent);background:var(--plna);border-radius:0 8px 8px 0;font-size:.87rem;line-height:1.42;text-wrap:pretty}#pozor[hidden]{display:none}
@@ -101,7 +104,7 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 #barvy{margin:.3rem 0 0}#legenda{list-style:none;margin:.7rem 0 0;padding:0;font-size:.87rem}#legenda li{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}#legenda i{flex:none;width:.95rem;height:.95rem;border-radius:3px;border:1px solid var(--cara)}
 @media(max-width:800px),(max-height:520px) and (orientation:landscape){#hud{display:none!important}/* the controls show it too */#pozor{max-width:none;margin:0 0 .5rem;padding-block:.35rem}#zastavka{min-height:9.6rem}/* at most five lines and a half: a longer text scrolls and the model keeps its room */#zast-text{max-height:min(7.4rem,15dvh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 /* the noon play: its speeds, the way to the next part and the sound stand by the button that starts it */
-.zahlavi>div:first-child{margin-right:auto}#hra button{min-width:2.7rem;padding:.2rem .55rem}#hra button:last-child{min-width:0}#zvuk{min-height:2rem;padding:.2rem .7rem}#zvuk small{opacity:.75}#zvuk[aria-pressed=true]{border-color:var(--akcent)}#hra button{white-space:nowrap}
+.zahlavi>div:last-child{margin-right:auto}#hra button{min-width:2.7rem;padding:.2rem .55rem}#hra button:last-child{min-width:0}#zvuk{min-height:2rem;padding:.2rem .7rem}#zvuk small{opacity:.75}#zvuk[aria-pressed=true]{border-color:var(--akcent)}#hra button{white-space:nowrap}
 @media(max-width:760px){[data-hraje] #zast-text{display:none}#hra button{min-width:2.35rem;padding-inline:.45rem}}/* on a phone the figures need the room more than the text does */
 </style></head><body>
 <main id="scena"><div id="nacitam" data-t="loading" role="status"></div>
@@ -115,7 +118,7 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 <section id="prohlidka" data-l="tour">
 <nav id="zastavky" data-l="stops"></nav>
 <div class="sklo"><div id="karta"><button id="predchozi" data-l="prev">‹</button>
-<div id="zastavka" aria-live="polite"><div class="zahlavi"><div><p id="zast-poradi"></p><h2 id="zast-nazev"></h2></div><button id="zast-akce" hidden></button></div><p id="zast-text"></p></div>
+<div id="zastavka" aria-live="polite"><div class="zahlavi"><button id="zast-akce" hidden></button><div><p id="zast-poradi"></p><h2 id="zast-nazev"></h2></div></div><p id="zast-text"></p></div>
 <button id="dalsi" class="hlavni" data-l="next">›</button></div>
 <div id="ovladac"><p id="stav"></p></div></div>
 </section>
@@ -130,7 +133,7 @@ aside{inset:0 0 0 auto;width:calc(min(24rem,48vw) + env(safe-area-inset-right));
 <section id="vyklad" hidden><h3></h3></section><section><h3 data-t="moves"></h3><p class="pozn" id="hyba" style="margin-top:0"></p><p class="pozn" id="stoji"></p></section>
 <section><h3 data-t="credits"></h3><p class="pozn" id="autor" style="margin-top:0"></p><div id="fotky" class="pozn" hidden><b></b><ul></ul><p></p></div><p class="pozn" data-t="lib"></p></section></div></aside>
 <dialog id="napoveda"><h2></h2><dl></dl><form method="dialog"><button class="hlavni"></button></form></dialog>
-<script type="module">window.MODEL={"base":"../modely/","version":{"1866-koule":"04bf6a3191","1866-stroj":"b4ab911a93","1866":"bb81cd72e4","1881-gotika":"fa769a959b","1955-stroj":"7d1ca890ac","1955":"7f94eb369c","2027":"a3f8d7960a"},"pictures":"520e07b566"};await import("../modely/app.js?v=1694ab85ec")</script><style>
+<script type="module">window.MODEL={"base":"../modely/","version":{"1866-koule":"04bf6a3191","1866-stroj":"b4ab911a93","1866":"bb81cd72e4","1881-gotika":"fa769a959b","1955-stroj":"7d1ca890ac","1955":"7f94eb369c","2027":"a3f8d7960a"},"pictures":"520e07b566"};await import("../modely/app.js?v=fb5fbf1f94")</script><style>
 #navod{position:absolute;z-index:3;left:50%;bottom:.7rem;transform:translateX(-50%);display:flex;align-items:center;gap:.3rem 1.3rem;padding:.55rem .5rem .55rem 1rem;border:1px solid var(--cara);border-radius:14px;background:var(--plna);box-shadow:var(--stin);width:max-content;max-width:calc(100% - 1.6rem)}
 #navod ul{display:flex;gap:.3rem 1.3rem;margin:0;padding:0;list-style:none}#navod li{display:flex;align-items:center;gap:.55rem;font-size:.87rem;line-height:1.3}#navod li b{display:block;font-size:.95rem}#navod li svg{flex:none;width:1.5rem;height:1.5rem;stroke:var(--akcent)}
 #navod svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#navod button{flex:none;border:0;background:none;padding:0;width:2.4rem;height:2.4rem;display:grid;place-items:center;backdrop-filter:none;-webkit-backdrop-filter:none}#navod button svg{width:1.15rem;height:1.15rem}
