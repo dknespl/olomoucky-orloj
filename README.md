@@ -27,4 +27,4 @@ Karel Svolinský (mozaika a výzdoba), Marie Svolinská (předlohy figur): olomo
 
 Výkresy a zápisy soukolí ve složce `soukoli` © 2026 David Knespl / Český spolek horologický, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Prohlížeč výkresů (`diagram-view.js`) je upravený soubor z projektu [horonotace](https://github.com/csh-cz/horonotace), licence EUPL-1.2, jeho styl CC BY 4.0. Texty obou licencí jsou v `soukoli/licence`.
 
-© 2026 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), písmo Yfrak od Yannise Haralambouse (SIL OFL 1.1) a knihovna [three.js](https://threejs.org/) (licence MIT).
+© 2026–2027 David Knespl. V 3D modelu jsou mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), písmo Yfrak od Yannise Haralambouse (SIL OFL 1.1) a knihovna [three.js](https://threejs.org/) (licence MIT).

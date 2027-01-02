@@ -21,14 +21,15 @@ header h2{font-size:21px;margin:26px 0 10px;color:var(--gold)}
 .vzhled{border:0;background:none;cursor:pointer}.vzhled svg{width:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .zpet{position:relative;padding-left:18px;line-height:44px;color:#fbf3e6;text-underline-offset:4px}.zpet::before{content:"‹";position:absolute;left:0;top:-2px;font-size:24px}
 .rada,.dva{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.dva>:first-child{grid-column:1/6}.dva>:last-child{grid-column:7/9}#papir{grid-template-columns:repeat(5,minmax(0,1fr))}#smysleny{grid-template-columns:repeat(2,minmax(0,1fr))}
-.v{display:block;color:inherit;text-decoration:none;text-align:center;-webkit-tap-highlight-color:transparent}
+.v{display:flex;flex-direction:column;text-align:center}.v>a{color:inherit;-webkit-tap-highlight-color:transparent}.v>a:first-child{flex:1;text-decoration:none}
+.popis{display:none;line-height:44px;font-size:14px;text-underline-offset:4px;text-decoration-color:#b98a80}@media(any-pointer:coarse),(hover:none){.popis{display:block}}/* nothing points at a niche there */
 .nika{display:block;width:100%;position:relative;aspect-ratio:564/1323;background:linear-gradient(#260b0d,#3b1214)}
 .nika img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .rok{display:block;font-size:20px;margin-top:8px}.kdo{display:block;hyphens:auto;overflow-wrap:break-word;margin-top:3px;font-size:14px;line-height:1.3;color:#f0dcc8}
-.v:hover .rok,.v[aria-current] .rok{color:var(--gold)}.v[aria-current] .rok{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.tip{position:fixed;left:0;top:0;z-index:7;background:#faf8f3;color:#22282b;border:1px solid #8a8272;box-shadow:0 8px 28px rgba(46,38,22,.16);padding:.45rem .7rem .5rem;border-radius:8px;font-size:.92rem;line-height:1.38;pointer-events:none;width:max-content;max-width:min(19rem,100vw - 1rem);text-wrap:pretty}
-.tip b,.tip span{display:block}.tip span+span{margin-top:.25rem;font-size:.875rem;color:#5b6468}
-[data-vzhled=tmavy] .tip{background:#1c2125;color:#ece7da;border-color:#7a8489;box-shadow:0 10px 34px rgba(0,0,0,.5)}[data-vzhled=tmavy] .tip span+span{color:#a3aaa9}
+.v>a:first-child:hover .rok,.vybrana .rok{color:var(--gold)}.vybrana .rok{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.tip{position:fixed;left:0;top:0;z-index:7;background:#faf8f3;color:#22282b;border:1px solid #8a8272;box-shadow:0 8px 28px rgba(46,38,22,.16);padding:.45rem .7rem .5rem;border-radius:8px;font-size:.92rem;line-height:1.38;pointer-events:none;width:max-content;max-width:min(24rem,100vw - 1rem);text-wrap:pretty}
+.tip b,.tip span{display:block}.tip .nazev{font:600 1.15rem/1.2 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}.tip p{margin:.45rem 0 0}.tip .pod{margin:.1rem 0 0}.tip :is(.pod,span){font-size:.875rem;color:#5b6468}.tip span{margin-top:.5rem}
+[data-vzhled=tmavy] .tip{background:#1c2125;color:#ece7da;border-color:#7a8489;box-shadow:0 10px 34px rgba(0,0,0,.5)}[data-vzhled=tmavy] .tip :is(.pod,span){color:#a3aaa9}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}main :focus-visible,footer :focus-visible{outline-color:var(--btn)}
 .detail{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:34px 44px;scroll-margin-top:8px}
 .nazev{font-size:clamp(27px,3.4vw,36px)}main p{max-width:66ch;margin:.8rem 0 0}.pod{color:var(--mut)}
@@ -43,42 +44,55 @@ figure{margin:0}figure+figure{margin-top:34px}figcaption{margin-top:12px;font-si
 .podoba dl{margin-top:28px;max-width:44rem}
 .dal{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-block:18px 34px}.dal a{color:inherit;text-decoration:none;padding:8px 0}.dal a:last-child{text-align:right}.dal small{display:block;font-size:14px;color:var(--mut)}.dal b{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.dal a:hover b{text-decoration-color:currentColor}
 footer{border-top:1px solid var(--line);padding-block:20px 40px;font-size:14px;color:var(--mut)}footer p{margin:0 0 .6rem;max-width:80ch}
+/* the description in a window of its own, on a phone a sheet from below */
+#popis{width:min(62rem,calc(100% - 32px));max-width:none;max-height:min(44rem,calc(100dvh - 32px));padding:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);box-shadow:0 12px 44px rgba(20,14,8,.35)}#popis[open]{display:flex;flex-direction:column}#popis::backdrop{background:rgba(10,12,14,.55)}
+#popis>div{overflow:auto;overscroll-behavior:contain;padding-inline:clamp(18px,3vw,32px)}#popis .detail{padding-block:24px 28px}#popis .nazev{padding-right:44px}#popis dl{border-top:0}#popis :focus-visible{outline-color:var(--btn)}
+.zavrit{position:absolute;right:8px;top:8px;z-index:1;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg);color:inherit;display:grid;place-items:center;cursor:pointer}.zavrit svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media(max-width:760px){#popis{width:100%;max-height:86dvh;margin:auto 0 0;border-width:1px 0 0;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}}
 @media(max-width:760px){.jazyk a,.vzhled{width:40px}.volby{margin-inline:-11px}.uzky .top{gap:0 8px}.dva{display:block}.rada,#papir,#smysleny{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(16px,4vw,40px));padding:4px clamp(16px,4vw,40px) 10px}.v{flex:0 0 116px;scroll-snap-align:center}
 .detail,.podoba{grid-template-columns:minmax(0,1fr)}.podoba .text{order:-1}.podoba figure{max-width:23rem;margin-inline:auto}}
-.nika{clip-path:url(#oblouk)}</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="oblouk" clipPathUnits="objectBoundingBox"><path d="M0 1V.264A.633 .27 0 0 1 .5 0A.633 .27 0 0 1 1 .264V1Z"/></clipPath></svg>
+.nika{clip-path:url(#oblouk)}</style><link rel="icon" href="../ikona-32.png" sizes="32x32"><link rel="icon" href="../ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../ikona-180.png"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="oblouk" clipPathUnits="objectBoundingBox"><path d="M0 1V.264A.633 .27 0 0 1 .5 0A.633 .27 0 0 1 1 .264V1Z"/></clipPath></svg>
 <header class="uzky"><div class="in top"><a class="zpet" href="../#v1519">Všechny podoby orloje</a><div class="volby"><nav class="jazyk" aria-label="Jazyk"><a href="../1519/" lang="cs" hreflang="cs" aria-label="Čeština" title="Čeština" aria-current=true>CS</a><a href="../en/1519/" lang="en" hreflang="en" aria-label="English" title="English">EN</a><a href="../de/1519/" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav><button class="vzhled" aria-label="Světlý nebo tmavý vzhled"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button></div></div></header>
 <main class="in"><article class="podoba"><div><figure><span class="nika"></span><figcaption>Podobu neznáme, výklenek proto zůstává prázdný.</figcaption></figure></div><div class="text"><h1 class="nazev">Nejstarší orloj</h1><p class="pod">před 1519, stál na radnici</p><p>Tištěná zmínka z roku 1519 dokládá, že v Olomouci už stál obdivovaný stroj s pohyblivými znameními. Rok 1422 a mistr Pohl patří k pozdější tradici, archivní doklad pro ně není. Podobu neznáme.</p><dl><div><dt>Autoři</dt><dd>neznámý</dd></div><div><dt>Z čeho podobu známe</dt><dd>zmínka v tisku 1519, verše z roku 1550</dd></div><div><dt>Stav modelu</dt><dd>Model zatím není</dd></div></dl></div></article>
 <nav class="dal"><span></span><a href="../1575/#cs"><small>Další podoba</small><b>Renesanční přestavba</b>, 1573–1575</a></nav></main>
-<footer><div class="in"><p>© 2026 David Knespl</p></div></footer>
-<script>// remembers the theme and the language, shows the version picked in the signpost
+<footer><div class="in"><p>© 2026–2027 David Knespl</p></div></footer>
+<script>// remembers the theme and the language; in the signpost a niche opens its model and its description shows itself beside it
 const R = document.documentElement, keep = (k, v) => { try { localStorage[k] = v; } catch {} };
 document.querySelector('.vzhled').onclick = () => keep('vzhled', R.dataset.vzhled = R.dataset.vzhled === 'tmavy' ? 'svetly' : 'tmavy');
 for (const a of document.querySelectorAll('.jazyk a')) a.addEventListener('click', () => { keep('jazyk', a.lang); if (document.querySelector('.rada')) a.href = a.href.split('#')[0] + (location.hash.startsWith('#v') ? location.hash : a.lang === 'cs' ? '#cs' : ''); });
 if (document.querySelector('.rada')) {
-  const V = [...document.querySelectorAll('.v')], show = (id, move) => {
-    const d = document.getElementById(id); if (!d?.matches('.detail')) return;
-    for (const e of document.querySelectorAll('.detail')) e.hidden = e !== d;
-    for (const a of V) a.hash.slice(1) === id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
-    const r = d.getBoundingClientRect(); if (move && r.top + 190 > innerHeight) d.scrollIntoView({ block: r.height > innerHeight ? 'start' : 'end' });
+  const V = [...document.querySelectorAll('.v')], note = id => history.replaceState(null, '', '#' + id);
+  /** The description at the foot of the page belongs to the version looked at last. */
+  const show = id => {
+    const d = document.getElementById(id); if (!d?.matches('.detail')) return false;
+    for (const e of document.querySelectorAll('main .detail')) e.hidden = e !== d; for (const v of V) v.classList.toggle('vybrana', v.dataset.v === id); return true;
   };
-  for (const a of V) a.onclick = e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); history.replaceState(null, '', a.hash); show(a.hash.slice(1), true); };
-  const go = () => { show(location.hash.slice(1), false); const a = V.find(a => a.ariaCurrent); a?.parentElement.scrollTo({ left: a.offsetLeft - a.parentElement.offsetLeft - (a.parentElement.clientWidth - a.offsetWidth) / 2 }); };
+  const go = () => { show(location.hash.slice(1)); const v = V.find(v => v.matches('.vybrana')); v?.parentElement.scrollTo({ left: v.offsetLeft - v.parentElement.offsetLeft - (v.parentElement.clientWidth - v.offsetWidth) / 2 }); };
   addEventListener('hashchange', go); go();
-  // help at the pointer and with the keyboard; a finger picks the version at once and needs none
-  let tip = null, timer = 0, keys = null; const hide = () => { clearTimeout(timer); if (tip) tip.hidden = true; tip = keys = null; };
-  const tell = a => {
+  // the same description in a window of its own: on a touch screen, where nothing points at a niche, its button stands under each of them; a niche without a model opens it as well
+  const box = document.querySelector('#popis'), tell = id => { away(); if (!show(id)) return; const d = document.getElementById(id).cloneNode(true); d.removeAttribute('id'); d.querySelector('.nazev').id = 'popis-nazev'; box.lastElementChild.replaceChildren(d); note(id); box.showModal(); box.lastElementChild.scrollTop = 0; };
+  box.onclick = e => { if (e.target === box || e.target.closest('.zavrit')) box.close(); };
+  // beside the niche at the pointer and with the keyboard; a finger opens the model at once
+  let tip = null, timer = 0, rest = 0, keys = null, over = null, x = NaN, y = NaN; const hide = () => { clearTimeout(timer); if (tip) tip.hidden = true; tip = keys = null; }, away = () => { clearTimeout(rest); hide(); };
+  const beside = a => {
     hide(); tip = document.getElementById(a.getAttribute('aria-describedby')); tip.hidden = false;
     const n = a.querySelector('.nika').getBoundingClientRect(), v = a.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, W = R.clientWidth, H = innerHeight, m = 8, g = 10;
-    const right = n.right + g + w <= W - m, left = n.left - g - w >= m, side = right || left;      // beside the niche, never over it
-    const x = right ? n.right + g : left ? n.left - g - w : n.left + n.width / 2 - w / 2, y = side ? n.top + n.height * .3 : v.bottom + g + h <= H - m ? v.bottom + g : n.top - g - h;
-    tip.style.left = Math.round(Math.max(m, Math.min(x, W - w - m))) + 'px'; tip.style.top = Math.round(side ? Math.max(m, Math.min(y, H - h - m)) : y) + 'px';
+    const right = n.right + g + w <= W - m, left = n.left - g - w >= m, side = right || left, below = v.bottom + g + h <= H - m; if (!side && !below && n.top - g - h < m) return hide();      // beside the niche, never over it
+    const at = right ? n.right + g : left ? n.left - g - w : n.left + n.width / 2 - w / 2, top = side ? n.top + n.height * .15 : below ? v.bottom + g : n.top - g - h;
+    tip.style.left = Math.round(Math.max(m, Math.min(at, W - w - m))) + 'px'; tip.style.top = Math.round(side ? Math.max(m, Math.min(top, H - h - m)) : top) + 'px';
   };
-  for (const a of V) {
-    a.addEventListener('pointerenter', e => { if (e.pointerType !== 'mouse') return; clearTimeout(timer); timer = setTimeout(tell, tip ? 60 : 200, a); });
-    a.addEventListener('focus', () => { if (a.matches(':focus-visible')) { tell(a); keys = a; } });
-    for (const k of ['pointerleave', 'blur', 'click']) a.addEventListener(k, hide);
+  for (const v of V) {
+    const a = v.firstElementChild, id = v.dataset.v, plain = e => !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey);
+    a.addEventListener('pointermove', e => {
+      const moved = e.clientX !== x || e.clientY !== y; x = e.clientX; y = e.clientY; if (e.pointerType !== 'mouse' || !moved || over === v) return;      // a niche that only scrolled under a resting pointer changes nothing
+      over = v; const quick = tip; clearTimeout(timer); clearTimeout(rest); timer = setTimeout(beside, quick ? 80 : 250, a); rest = setTimeout(show, 450, id);      // who only passes by on the way down to the description keeps it
+    });
+    a.addEventListener('pointerleave', () => { over = null; away(); }); a.addEventListener('blur', hide);
+    a.addEventListener('focus', () => { if (a.matches(':focus-visible')) { beside(a); keys = a; show(id); } });
+    a.addEventListener('click', e => { away(); if (!plain(e)) return; if (a.hash === '#' + id) { e.preventDefault(); tell(id); } else { show(id); note(id); } });      // the way back from the model leads to the same niche
+    v.lastElementChild.onclick = e => { if (!plain(e)) return; e.preventDefault(); tell(id); };
   }
-  addEventListener('scroll', () => { const a = keys; if (a) { tell(a); keys = a; } else hide(); }, { passive: true, capture: true }); addEventListener('resize', hide); addEventListener('blur', hide); addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  addEventListener('scroll', () => { const a = keys; if (a) { beside(a); keys = a; } else away(); }, { passive: true, capture: true }); addEventListener('resize', away); addEventListener('blur', away); addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
 }</script><style>
 #rozcestnik{--r-akc:var(--akcent,var(--btn));--r-na:var(--na-akcentu,var(--onbtn));--r-pap:#faf8f3;--r-ink:#22282b;--r-mut:#5b6468;--r-cara:#d3cdbf;width:min(70rem,calc(100% - 1.6rem));max-width:none;max-height:calc(100dvh - 1.6rem);padding:0;overflow:hidden;border:1px solid var(--r-cara);border-radius:14px;background:var(--r-pap);color:var(--r-ink);box-shadow:0 12px 44px rgba(20,14,8,.35);font:15px/1.35 "Avenir Next","Segoe UI",system-ui,sans-serif}
 [data-vzhled=tmavy] #rozcestnik{--r-pap:#1c2125;--r-ink:#ece7da;--r-mut:#a3aaa9;--r-cara:#3a4247}
